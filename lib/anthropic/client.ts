@@ -9,15 +9,22 @@ const anthropic = new Anthropic({
 
 const MODEL = 'claude-opus-5-5';
 
+// 안전 분류기가 거절하면 같은 호출 안에서 서버가 대체 모델로 다시 돌린다(거절 유형별 자동 선택).
+// 체인 전체가 거절하면 stop_reason 이 'refusal' 로 남는다 → extractText 에서 에러 처리.
+const FALLBACK = {
+  betas: ['server-side-fallback-2026-07-01'] as Anthropic.Beta.AnthropicBeta[],
+  fallbacks: 'default' as const,
+};
+
 // Opus 5.5 는 thinking 이 항상 켜져 있어 응답 앞에 thinking 블록이 올 수 있다.
 // content[0] 대신 text 블록만 모아서 읽는다.
-function extractText(response: Anthropic.Message, label: string): string {
+function extractText(response: Anthropic.Beta.BetaMessage, label: string): string {
   if (response.stop_reason === 'refusal') {
     console.error(`[Claude/${label}] refusal:`, response.stop_details);
     throw new Error('AI 가 요청을 거절했습니다.');
   }
   return response.content
-    .filter((b): b is Anthropic.TextBlock => b.type === 'text')
+    .filter((b): b is Anthropic.Beta.BetaTextBlock => b.type === 'text')
     .map((b) => b.text)
     .join('')
     .trim();
@@ -170,7 +177,8 @@ export async function generateFreeResult(
   answers: TestAnswers,
   colorType: PersonalColorType,
 ): Promise<string> {
-  const response = await anthropic.messages.create({
+  const response = await anthropic.beta.messages.create({
+    ...FALLBACK,
     model: MODEL,
     max_tokens: 2000, // thinking 토큰 포함 — 300 이면 thinking 만으로 잘릴 수 있다
     output_config: { effort: 'low' },
@@ -275,7 +283,8 @@ ${section7}`;
     : userText;
 
   // thinking 토큰까지 max_tokens 에 포함되므로 여유를 두고, 큰 max_tokens 는 스트리밍으로 받는다.
-  const response = await anthropic.messages.stream({
+  const response = await anthropic.beta.messages.stream({
+    ...FALLBACK,
     model: MODEL,
     max_tokens: 32000,
     output_config: { effort: 'medium' },
@@ -593,7 +602,8 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
       ]
     : prompt;
 
-  const response = await anthropic.messages.stream({
+  const response = await anthropic.beta.messages.stream({
+    ...FALLBACK,
     model: MODEL,
     max_tokens: 32000,
     output_config: { effort: 'medium' },
