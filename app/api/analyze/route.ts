@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { generateReportData } from '@/lib/anthropic/client';
-import { getTestSession, saveReportContent } from '@/lib/utils/session';
+import { getTestSession, saveReportContent, recordPhotoConsent } from '@/lib/utils/session';
 import { getEmailBySessionId } from '@/lib/utils/payment';
 import { sendReport } from '@/lib/email/sendReport';
 import { TYPE_EN } from '@/lib/colorData';
@@ -40,6 +40,10 @@ export async function POST(request: Request) {
     if (!(imageFile instanceof File)) {
       return NextResponse.json({ error: 'image file is required' }, { status: 400 });
     }
+    // 사진 정책: 명시적 동의 없이는 사진을 받지 않는다
+    if (formData.get('photo_consent') !== 'yes') {
+      return NextResponse.json({ error: 'Photo consent is required' }, { status: 400 });
+    }
 
     const session = await getTestSession(sessionId);
     if (!session.is_paid) {
@@ -59,6 +63,8 @@ export async function POST(request: Request) {
         { status: 413 },
       );
     }
+
+    await recordPhotoConsent(sessionId);
 
     // 서버 메모리에서만 base64 변환 (파일 저장 없음)
     const arrayBuffer = await imageFile.arrayBuffer();

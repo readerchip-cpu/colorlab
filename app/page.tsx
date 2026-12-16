@@ -183,7 +183,7 @@ export default function LandingPage() {
               🔒 Analyzed by AI
             </span>
             <span className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 text-xs font-medium rounded-full border border-purple-200 dark:border-purple-800">
-              ⚡ Photo not saved
+              ⚡ We don&apos;t save your photo
             </span>
           </div>
           <p className="text-xs text-gray-400 dark:text-gray-500 text-center mt-2">Free quiz · full report ${PRICE_USD}</p>
@@ -262,7 +262,7 @@ export default function LandingPage() {
               <div className="flex-1">
                 <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">We don&apos;t save your photo</p>
                 <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Your photo is used only for your analysis. It isn&apos;t stored on our servers or reused.
+                  ColorLab never saves your photo. It&apos;s sent to our AI provider (Anthropic) only for the analysis, which deletes it within 30 days and doesn&apos;t train on it.
                 </p>
               </div>
             </div>
@@ -405,7 +405,7 @@ export default function LandingPage() {
               },
               {
                 q: 'What happens to my photo?',
-                a: 'It is used only for your AI analysis. Nobody on our team opens it, and it isn\'t stored on our servers.',
+                a: 'It\'s used only for your color analysis. ColorLab never saves it and nobody on our team opens it. It\'s sent to our AI provider, Anthropic, which deletes it within 30 days (longer only if flagged for misuse or required by law) and doesn\'t use it to train models. We don\'t use it to identify you.',
               },
               {
                 q: 'Do I need a selfie ready in advance?',

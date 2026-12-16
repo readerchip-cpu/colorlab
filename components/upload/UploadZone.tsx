@@ -31,6 +31,7 @@ export default function UploadZone({ sessionId }: Props) {
   const [apiError, setApiError] = useState<string | null>(null);
   const [freeConcern, setFreeConcern] = useState('');
   const [customerName, setCustomerName] = useState('');
+  const [photoConsent, setPhotoConsent] = useState(false);
 
   // 분석 중 페이지 이탈 경고
   useEffect(() => {
@@ -85,6 +86,7 @@ export default function UploadZone({ sessionId }: Props) {
       form.append('image', file);
       form.append('free_concern', freeConcern);
       form.append('customer_name', customerName);
+      form.append('photo_consent', photoConsent ? 'yes' : 'no');
 
       const res = await fetch('/api/analyze', { method: 'POST', body: form });
 
@@ -241,15 +243,34 @@ export default function UploadZone({ sessionId }: Props) {
         </div>
       </div>
 
+      {/* 사진 처리 동의 (필수) — 사진 정책 2026-12-16 */}
+      <label className="mt-5 flex cursor-pointer items-start gap-3 rounded-2xl border-2 border-gray-100 bg-gray-50 p-4">
+        <input
+          type="checkbox"
+          checked={photoConsent}
+          onChange={(e) => setPhotoConsent(e.target.checked)}
+          className="mt-0.5 h-4 w-4 flex-shrink-0 accent-[#7C3AED]"
+        />
+        <span className="text-xs leading-relaxed text-gray-600">
+          I agree that my photo will be sent to Anthropic, our AI provider, only to analyze my colors.
+          ColorLab doesn&apos;t save the photo, and nobody on our team looks at it. Anthropic deletes it within
+          30 days (longer only if it&apos;s flagged for misuse or the law requires it) and doesn&apos;t use it to
+          train models. We don&apos;t use it to identify you or to make a face scan.{' '}
+          <a href="/privacy#photos" target="_blank" className="font-semibold text-[#7C3AED] underline">
+            Privacy Policy
+          </a>
+        </span>
+      </label>
+
       {/* 소요 시간 안내 */}
       <p className="mt-3 text-center text-xs text-gray-400">
-        The analysis takes about 1½–2 minutes. Your photo is analyzed by AI.
+        The analysis takes about 1½–2 minutes.
       </p>
 
       {/* 분석 버튼 */}
       <button
         onClick={handleAnalyze}
-        disabled={!file || !customerName.trim() || isAnalyzing}
+        disabled={!file || !customerName.trim() || !photoConsent || isAnalyzing}
         className="mt-3 w-full rounded-2xl bg-[#7C3AED] py-4 text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
       >
         Start my analysis →

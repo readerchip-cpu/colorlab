@@ -68,7 +68,7 @@ export default async function UploadPage({ params }: Props) {
                   🔒 Analyzed by AI
                 </span>
                 <span className="inline-flex items-center gap-1 px-2 py-1 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-md">
-                  ⚡ Not saved
+                  ⚡ We don&apos;t save it
                 </span>
                 <span className="inline-flex items-center gap-1 px-2 py-1 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-md">
                   📸 Take it now

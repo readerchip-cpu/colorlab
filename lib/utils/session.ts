@@ -47,6 +47,16 @@ export async function updateSessionPaid(id: string): Promise<void> {
   if (error) throw error;
 }
 
+/** 사진 처리 동의 시각 기록 (동의 증빙). 사진 자체는 저장하지 않는다. */
+export async function recordPhotoConsent(id: string): Promise<void> {
+  const { error } = await adminClient
+    .from('test_sessions')
+    .update({ photo_consent_at: new Date().toISOString() })
+    .eq('id', id);
+
+  if (error) throw error;
+}
+
 export async function saveReportContent(
   id: string,
   content: string,
