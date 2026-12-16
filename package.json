@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.21.0",
+    "@mediapipe/tasks-vision": "^1.4.0",
     "@portone/browser-sdk": "^0.1.8",
     "@react-pdf/renderer": "^4.5.1",
     "@supabase/ssr": "^0.10.3",

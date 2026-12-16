@@ -4,6 +4,7 @@ import Script from 'next/script';
 import { CoverSection } from './sections/CoverSection';
 import { ImpressionSection } from './sections/ImpressionSection';
 import { PaletteSection } from './sections/PaletteSection';
+import { CompareSection } from './sections/CompareSection';
 import { MakeupSection } from './sections/MakeupSection';
 import { HairFashionSection } from './sections/HairFashionSection';
 import { CelebritySection } from './sections/CelebritySection';
@@ -38,6 +39,9 @@ export function WebReport({ data, pdfPageHref, customerName, sessionId }: WebRep
           <SectionDivider />
 
           <ImpressionSection data={data} customerName={customerName} />
+          <SectionDivider />
+
+          <CompareSection data={data} sessionId={sessionId} />
           <SectionDivider />
 
           <PaletteSection data={data} customerName={customerName} />

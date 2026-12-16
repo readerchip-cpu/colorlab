@@ -5,18 +5,20 @@ import { getTestSession } from '@/lib/utils/session';
 import UploadZone from '@/components/upload/UploadZone';
 import KarrotPixelEvent from '@/components/KarrotPixelEvent';
 import MetaPixelEvent from '@/components/MetaPixelEvent';
+import type { ReportData } from '@/types/report';
 
 export const dynamic = 'force-dynamic';
 
 interface Props {
   params: { id: string };
+  searchParams: { retake?: string };
 }
 
 export const metadata: Metadata = {
   title: 'Upload your selfie',
 };
 
-export default async function UploadPage({ params }: Props) {
+export default async function UploadPage({ params, searchParams }: Props) {
   let session;
   try {
     session = await getTestSession(params.id);
@@ -28,10 +30,22 @@ export default async function UploadPage({ params }: Props) {
 
   if (!session.is_paid) redirect(`/pay/${params.id}`);
 
+  // 리포트가 이미 있으면 업로드 화면을 다시 보여 주지 않는다(재분석 비용 방지).
+  // 예외: 확신도 낮음 → 무료 재촬영 1회(?retake=1)
+  let retake = false;
+  if (session.report_content) {
+    let retakeAvailable = false;
+    try {
+      retakeAvailable = Boolean((JSON.parse(session.report_content) as ReportData).photoCheck?.retakeAvailable);
+    } catch { /* 깨진 리포트 */ }
+    if (searchParams.retake === '1' && retakeAvailable && (session.analysis_count ?? 0) <= 1) retake = true;
+    else redirect(`/report/${params.id}`);
+  }
+
   return (
     <main className="min-h-screen bg-gray-50 pb-16">
-      <KarrotPixelEvent event="Purchase" />
-      <MetaPixelEvent event="Purchase" />
+      {!retake && <KarrotPixelEvent event="Purchase" />}
+      {!retake && <MetaPixelEvent event="Purchase" />}
       <div className="mx-auto max-w-lg px-5 pt-10">
 
         {/* 헤더 */}
@@ -123,7 +137,7 @@ export default async function UploadPage({ params }: Props) {
 
         {/* ── 3 & 4. 업로드 영역 + 분석 버튼 ── */}
         <div className="rounded-3xl bg-white p-6 shadow-sm">
-          <UploadZone sessionId={params.id} />
+          <UploadZone sessionId={params.id} retake={retake} defaultName={retake ? session.customer_name ?? '' : ''} />
         </div>
       </div>
     </main>

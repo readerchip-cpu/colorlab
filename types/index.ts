@@ -69,6 +69,7 @@ export interface TestSession {
   paywall_reached_at: string | null;
   paid_at: string | null;
   analysis_completed_at: string | null;
+  analysis_count?: number;
   referrer: string | null;
   utm_source: string | null;
   utm_medium: string | null;

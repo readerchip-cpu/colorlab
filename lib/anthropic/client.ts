@@ -414,13 +414,17 @@ export interface ReportData {
   };
 }
 
+export interface ReportImage {
+  data: string; // base64
+  mediaType: 'image/jpeg' | 'image/png' | 'image/webp';
+}
+
 export async function generateReportData(
   answers: TestAnswers,
   colorType: PersonalColorType,
-  customerName?: string,
-  imageBase64?: string,
+  customerName: string | undefined,
+  images: ReportImage[],
   freeConcern?: string,
-  imageMediaType: 'image/jpeg' | 'image/png' | 'image/webp' = 'image/jpeg',
 ): Promise<ReportData> {
   const today = new Date().toISOString().slice(0, 10);
   const reportId = `CL-${Date.now().toString(36).toUpperCase()}`;
@@ -435,9 +439,13 @@ export async function generateReportData(
     blusher:    getProductsByType(colorType, 'blusher',    2),
   };
 
-  const photoInstruction = imageBase64
-    ? `A photo is attached. Analyze the skin's hue, value, chroma and overall mood, and reflect it in personalIntro.photoImpression and the analysis data.`
-    : 'No photo was provided. Base everything on the quiz answers and say so in personalIntro.photoImpression.';
+  const photoInstruction = images.length > 1
+    ? `${images.length} photos of the same person are attached (Photo 1 … Photo ${images.length}, in order), taken in different light.
+Judge each photo ON ITS OWN first and fill "photoCheck.photos" (one entry per photo, in order). Do not copy one photo's answer to another: if the light changes the read, say so.
+Then analyze the skin's hue, value, chroma and overall mood across all photos, and reflect it in personalIntro.photoImpression and the analysis data. Mention it in photoImpression if the photos disagree.`
+    : images.length === 1
+      ? `A photo is attached (Photo 1). Fill "photoCheck.photos" with one entry for it. Analyze the skin's hue, value, chroma and overall mood, and reflect it in personalIntro.photoImpression and the analysis data.`
+      : 'No photo was provided. Base everything on the quiz answers and say so in personalIntro.photoImpression. "photoCheck.photos" must be [].';
 
   const customAdviceInstruction = freeConcern
     ? `Include the "customAdvice" field.
@@ -518,6 +526,17 @@ Use the color terms (hue/value/chroma/clarity, Yellow/Pink/Neutral Base, contras
     "contrast": "one of High / Medium / Low Contrast",
     "keyInsight": "the most important color trait in one sentence"
   },
+  "photoCheck": {
+    "photos": [
+      {
+        "season": "one of Spring / Summer / Autumn / Winter: the season THIS photo alone suggests",
+        "undertone": "one of Warm / Cool / Neutral: as seen in THIS photo",
+        "confidence": number 0–100 (how clearly this photo shows the undertone; low for colored light, heavy filters, shadows, heavy makeup),
+        "lightingNote": "under 12 words on the light in this photo (e.g. 'Even daylight, true to skin' or 'Warm bulb adds yellow')"
+      }
+      (one per photo, in order)
+    ]
+  },
   "palette": {
     "best": [
       {"name": "color name", "hex": "#RRGGBB"},
@@ -597,12 +616,15 @@ Those four arrays must be []. Real products are filled in from our database afte
   }
 }`;
 
-  const userContent: Anthropic.MessageParam['content'] = imageBase64
+  const userContent: Anthropic.MessageParam['content'] = images.length
     ? [
-        {
-          type: 'image',
-          source: { type: 'base64', media_type: imageMediaType, data: imageBase64 },
-        },
+        ...images.flatMap((img, i) => [
+          { type: 'text' as const, text: `Photo ${i + 1}:` },
+          {
+            type: 'image' as const,
+            source: { type: 'base64' as const, media_type: img.mediaType, data: img.data },
+          },
+        ]),
         { type: 'text', text: prompt },
       ]
     : prompt;

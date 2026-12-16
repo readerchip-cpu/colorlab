@@ -17,6 +17,24 @@ export interface Celebrity {
   signatureColors?: string[];
 }
 
+export interface PhotoRead {
+  season: 'Spring' | 'Summer' | 'Autumn' | 'Winter';
+  undertone: 'Warm' | 'Cool' | 'Neutral';
+  confidence: number;
+  lightingNote?: string;
+  /** 브라우저 조명 점검 경고 코드(서버가 붙인다) */
+  deviceWarnings?: string[];
+}
+
+export interface PhotoCheck {
+  photos: PhotoRead[];
+  /** 아래는 서버가 계산 — AI 가 쓰지 않는다 */
+  agreement: 'single' | 'consistent' | 'mixed' | 'none';
+  matchesQuiz: boolean;
+  confidence: 'high' | 'medium' | 'low';
+  retakeAvailable: boolean;
+}
+
 export interface ReportData {
   meta: {
     typeName: string;
@@ -72,6 +90,8 @@ export interface ReportData {
     winter: SeasonalLook;
   };
   celebrities?: Celebrity[];
+  /** 사진별 판정(AI) + 서버가 계산한 일치 여부·확신도. 2026-12-16 이전 리포트엔 없다 */
+  photoCheck?: PhotoCheck;
   customAdvice?: {
     isRelated: boolean;
     answer: string;
