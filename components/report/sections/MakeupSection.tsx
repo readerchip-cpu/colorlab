@@ -74,9 +74,9 @@ export function MakeupSection({ data, customerName }: SectionProps) {
 
       <div className="mt-6 text-center">
         <p className="text-xs leading-relaxed text-gray-400 dark:text-gray-500">
-          Swatch in person when you can before buying.
+          Shop links go to regular store pages. We don&apos;t earn a commission.
           <br />
-          Product details may change.
+          Prices were checked when we built this list and may change.
         </p>
       </div>
     </section>
@@ -116,7 +116,12 @@ function MakeupCategory({
                 {item.brand} {item.product}
               </p>
               <p className="text-sm text-gray-500 dark:text-gray-400">{item.shade}</p>
-              <p className="font-mono text-xs text-gray-400">{item.hex}</p>
+              {item.shadeRange && (
+                <p className="text-xs text-gray-400">Shade range: {item.shadeRange}. Pick the depth that matches your skin.</p>
+              )}
+              <p className="text-xs text-gray-400">
+                ${item.price.toFixed(2)}{item.retailer ? ` · ${item.retailer}` : ''}
+              </p>
             </div>
             {item.purchaseLink && (
               <a
@@ -126,7 +131,7 @@ function MakeupCategory({
                 className="flex-shrink-0 rounded-xl px-3 py-1.5 text-xs font-bold text-white"
                 style={{ backgroundColor: accent }}
               >
-                Shop
+                Shop →
               </a>
             )}
           </div>

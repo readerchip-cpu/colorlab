@@ -123,7 +123,7 @@ export default function ProductsPreviewPage() {
                     </td>
                     <td className="px-4 py-3 text-xs text-gray-600">{CATEGORY_LABEL[p.category]}</td>
                     <td className="px-4 py-3 text-xs font-medium text-gray-700">
-                      ₩{p.price.toLocaleString('ko-KR')}
+                      ${p.price.toFixed(2)}
                     </td>
                     <td className="px-4 py-3">
                       <div className="flex flex-wrap gap-1">

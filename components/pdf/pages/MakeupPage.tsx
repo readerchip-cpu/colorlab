@@ -93,7 +93,7 @@ export default function MakeupPage({ data, accent, customerName }: Props) {
             <IconLabel icon="shop" label="Where to buy" fontSize={8} />
           </View>
           <Text style={{ fontSize: 8.5, color: '#555', lineHeight: 1.6 }}>
-            Most of these K-beauty products are sold online (for example Olive Young Global, YesStyle, Amazon). When ordering, pick the exact shade listed here.
+            Tap a product's shop link to open the store page. When ordering, pick the exact shade listed here. Prices are the store's regular price when we last checked and may change. We don't earn a commission on these links.
           </Text>
         </View>
 

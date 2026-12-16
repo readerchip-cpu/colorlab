@@ -1,16 +1,16 @@
 'use client';
 
-import { View, Text } from '@react-pdf/renderer';
+import { View, Text, Link } from '@react-pdf/renderer';
 import type { CosmeticProduct } from '@/lib/data/cosmetics';
 
-// DB 가격은 원화. 영어판에서는 1 USD = 1,400 KRW 기준 대략값으로 표시
+// DB 가격은 USD(판매처 정가)
 function formatPrice(price: number): string {
-  return `≈ $${Math.max(1, Math.round(price / 1400))}`;
+  return `$${price.toFixed(2)}`;
 }
 
 function getUsage(price: number): string {
-  if (price <= 15000) return 'Everyday';
-  if (price <= 40000) return 'Statement';
+  if (price <= 15) return 'Everyday';
+  if (price <= 35) return 'Statement';
   return 'Special occasion';
 }
 
@@ -53,6 +53,14 @@ export function ProductRecommendation({ product, accentColor = '#7C3AED' }: Prod
           {product.product}
         </Text>
         <Text style={{ fontSize: 9, color: '#777' }}>{product.shade}</Text>
+        {product.shadeRange && (
+          <Text style={{ fontSize: 7.5, color: '#999', marginTop: 1 }}>Range: {product.shadeRange}. Match your own depth.</Text>
+        )}
+        {product.purchaseLink && (
+          <Link src={product.purchaseLink} style={{ fontSize: 7.5, color: accentColor, marginTop: 2, textDecoration: 'none' }}>
+            Shop at {product.retailer ?? 'store'} →
+          </Link>
+        )}
       </View>
 
       {/* Price + tag badge */}
