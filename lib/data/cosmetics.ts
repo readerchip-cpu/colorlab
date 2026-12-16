@@ -41,6 +41,9 @@ export const cosmeticDatabase: CosmeticProduct[] = [
   { id: 'clio_cushion_23', brand: '클리오', product: '킬커버 파운웨어 쿠션', shade: '3호 린넨', hex: '#DEB887', price: 28000, category: 'foundation', colorTypes: ['봄 라이트', '가을 뮤트', '가을 딥'], tags: ['고커버', '옐로우베이스'], verified: true },
   { id: 'espoir_cushion_ivory', brand: '에스쁘아', product: '프로 테일러 비글로우 쿠션', shade: '1N1 아이보리', hex: '#FAF0E6', price: 35000, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트'], tags: ['자연스러운', '글로우'], verified: true },
   { id: 'missha_m21', brand: '미샤', product: 'M 퍼펙트 커버 BB크림', shade: '#21 밝은 베이지', hex: '#F0D9B5', price: 12000, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트'], tags: ['데일리', '가성비'], verified: true },
+  // 2026-12-16 추가: 판매처(Target·Soko Glam·YesStyle)에서 제품·색상 실재 확인. hex 는 대략값
+  { id: 'missha_m27', brand: '미샤', product: 'M 퍼펙트 커버 BB크림', shade: '#27 허니 베이지', hex: '#D9A980', price: 12000, category: 'foundation', colorTypes: ['가을 딥', '가을 뮤트'], tags: ['옐로우베이스', '가성비'], verified: true },
+  { id: 'hera_cushion_23c1', brand: '헤라', product: '블랙 쿠션 파운데이션', shade: '23C1 핑크 베이지', hex: '#E3BFA8', price: 60000, category: 'foundation', colorTypes: ['겨울 딥', '여름 뮤트'], tags: ['핑크베이스', '쿨톤'], verified: true },
 
   { id: 'hera_cushion_13', brand: '헤라', product: '블랙 쿠션 파운데이션', shade: '13C 쿨 아이보리', hex: '#F5E6D3', price: 60000, category: 'foundation', colorTypes: ['여름 라이트', '여름 뮤트', '겨울 브라이트'], tags: ['핑크베이스', '쿨톤'], verified: true },
   { id: 'lancome_21', brand: '랑콤', product: '떵드 이돌 쿠션', shade: '21C 쿨 베이지', hex: '#E8D5C0', price: 78000, category: 'foundation', colorTypes: ['여름 뮤트', '겨울 브라이트', '겨울 딥'], tags: ['핑크베이스', '고급'], verified: true },
@@ -61,6 +64,8 @@ export const cosmeticDatabase: CosmeticProduct[] = [
   { id: 'etude_blusher_or201', brand: '에뛰드', product: '러블리쿠키 블러셔', shade: 'OR201 코코넛 라떼', hex: '#E8B890', price: 11000, category: 'blusher', colorTypes: ['봄 라이트', '가을 뮤트'], tags: ['코랄', '자연스러운'], verified: true },
   { id: 'clio_nudism_02', brand: '클리오', product: '누디즘 블러셔', shade: '#02 피치 블룸', hex: '#FFB5A0', price: 18000, category: 'blusher', colorTypes: ['봄 브라이트', '여름 라이트'], tags: ['생기', '데일리'], verified: true },
   { id: 'amuse_blusher_rose', brand: '어뮤즈', product: '듀 블러셔', shade: '#03 로즈 모닝', hex: '#E8A0B0', price: 16000, category: 'blusher', colorTypes: ['여름 라이트', '여름 뮤트', '겨울 브라이트'], tags: ['로즈', '쿨톤'], verified: true },
+  // 2026-12-16 추가: 판매처(YesStyle·Dodoskin·컬리)에서 실재 확인, 가격은 컬리 할인 전 기준. hex 는 대략값
+  { id: '3ce_blush_rose_beige', brand: '3CE', product: '무드 레시피 페이스 블러쉬', shade: '로즈 베이지', hex: '#D98B6F', price: 20000, category: 'blusher', colorTypes: ['가을 딥', '가을 뮤트'], tags: ['웜톤', '오렌지빛'], verified: true },
   { id: 'daisy_blusher_02', brand: '데이지크', product: '블러리 무드 블러셔', shade: '#02 테라코타 선셋', hex: '#C07850', price: 18000, category: 'blusher', colorTypes: ['가을 뮤트', '가을 딥'], tags: ['어스', '내추럴'], verified: true },
   { id: 'peripera_blusher_12', brand: '페리페라', product: '잉크 무드 드롭퍼 블러셔', shade: '#12 베리 초크', hex: '#B06080', price: 14000, category: 'blusher', colorTypes: ['겨울 딥', '겨울 브라이트', '여름 뮤트'], tags: ['베리', '시크'], verified: true },
   { id: 'rom_blusher_mauve', brand: '롬앤', product: '베터 댄 치크', shade: '#07 더스티 모브', hex: '#B08098', price: 13000, category: 'blusher', colorTypes: ['겨울 딥', '여름 뮤트'], tags: ['모브', '차분'], verified: true },

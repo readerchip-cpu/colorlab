@@ -1,16 +1,9 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { REVIEWS } from '@/lib/data/reviews';
 
-const REVIEWS = [
-  { text: '내가 봄 라이트라니! 매번 칙칙해 보였던 이유를 알았어요.', name: '김**' },
-  { text: '10년간 의문이었던 색감 고민이 풀렸어요.', name: '이**' },
-  { text: '친구도 결과 보고 자기도 해본대요.', name: '박**' },
-  { text: '메이크업 가이드가 진짜 도움됐어요.', name: '최**' },
-  { text: '립스틱 색 고르기가 이렇게 쉬울 줄이야.', name: '정**' },
-];
-
-const VISIBLE_MS = 2500; // 리뷰 노출 시간
+const VISIBLE_MS = 7000; // 리뷰 노출 시간 (실제 후기가 길어서 읽을 시간을 준다)
 const FADE_MS = 500;     // 페이드 전환 시간
 
 export default function ReviewSlider() {
@@ -44,7 +37,7 @@ export default function ReviewSlider() {
       >
         {/* 별점 */}
         <div className="mb-3 flex gap-0.5">
-          {Array.from({ length: 5 }).map((_, i) => (
+          {Array.from({ length: review.rating }).map((_, i) => (
             <svg
               key={i}
               width="14"
@@ -65,7 +58,7 @@ export default function ReviewSlider() {
 
         {/* 작성자 */}
         <p className="mt-3 text-xs font-semibold text-gray-400 dark:text-gray-500">
-          {review.name}
+          {review.name} · {review.source} 후기
         </p>
       </div>
 

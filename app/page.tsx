@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Camera, Palette, BookOpen, Star } from 'lucide-react';
+import { REVIEWS, REVIEW_AVERAGE, REVIEW_COUNT } from '@/lib/data/reviews';
 import BusinessInfo from '@/components/BusinessInfo';
 import { TYPE_PALETTE } from '@/lib/colorData';
 import type { PersonalColorType } from '@/types';
@@ -61,29 +62,6 @@ const SHOWCASE: ShowcaseItem[] = [
   },
 ];
 
-const REVIEWS = [
-  {
-    name: '김**',
-    type: '봄 라이트',
-    rating: 5,
-    date: '2024.12',
-    text: '드디어 쇼핑할 때 뭘 고를지 알게 됐어요. 리포트 내용이 진짜 구체적이에요!',
-  },
-  {
-    name: '이**',
-    type: '겨울 브라이트',
-    rating: 5,
-    date: '2024.11',
-    text: '사진 분석 결과가 신기하게 맞았어요. 평소 피하던 색이 오히려 잘 어울린다는 걸 알았어요.',
-  },
-  {
-    name: '박**',
-    type: '가을 뮤트',
-    rating: 5,
-    date: '2024.12',
-    text: '메이크업 추천이 정말 실용적이에요. 파운데이션 쉐이드 고민이 한 번에 해결됐어요.',
-  },
-];
 
 // ────────────────────────────────────────────────────────────
 // 서브 컴포넌트
@@ -390,10 +368,14 @@ export default function LandingPage() {
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-semibold text-gray-600 dark:text-gray-400">{review.name}</span>
                   <div className="flex items-center gap-2">
-                    <span className="rounded-full bg-violet-50 px-2 py-0.5 text-[10px] font-bold text-violet-600 dark:bg-violet-900/40 dark:text-purple-400">
-                      {review.type}
+                    {review.type && (
+                      <span className="rounded-full bg-violet-50 px-2 py-0.5 text-[10px] font-bold text-violet-600 dark:bg-violet-900/40 dark:text-purple-400">
+                        {review.type}
+                      </span>
+                    )}
+                    <span className="text-[10px] text-gray-400 dark:text-gray-500">
+                      {review.source} · {review.date}
                     </span>
-                    <span className="text-[10px] text-gray-400 dark:text-gray-500">{review.date}</span>
                   </div>
                 </div>
               </div>
@@ -402,8 +384,8 @@ export default function LandingPage() {
 
           <div className="mt-5 flex items-center justify-center gap-3">
             <StarRow count={5} />
-            <span className="text-sm font-bold text-gray-800 dark:text-gray-200">4.9 / 5.0</span>
-            <span className="text-sm text-gray-400 dark:text-gray-500">· 누적 후기 127개</span>
+            <span className="text-sm font-bold text-gray-800 dark:text-gray-200">{REVIEW_AVERAGE.toFixed(1)} / 5.0</span>
+            <span className="text-sm text-gray-400 dark:text-gray-500">· 당근 후기 {REVIEW_COUNT}개</span>
           </div>
         </div>
       </section>
