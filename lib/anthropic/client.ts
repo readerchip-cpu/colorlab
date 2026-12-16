@@ -7,7 +7,8 @@ const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 });
 
-const MODEL = 'claude-opus-5-5';
+// 모델 비교용: .env.local 에 ANTHROPIC_MODEL=claude-sonnet-5-5 를 넣으면 바뀐다. 없으면 Opus 5.5.
+const MODEL = process.env.ANTHROPIC_MODEL || 'claude-opus-5-5';
 
 // 안전 분류기가 거절하면 같은 호출 안에서 서버가 대체 모델로 다시 돌린다(거절 유형별 자동 선택).
 // 체인 전체가 거절하면 stop_reason 이 'refusal' 로 남는다 → extractText 에서 에러 처리.
