@@ -40,7 +40,7 @@ TOSS_SECRET_KEY=test_sk_...             # 서버 전용, 절대 노출 금지
 # ── Resend ────────────────────────────────────────────────
 # https://resend.com/api-keys
 RESEND_API_KEY=re_...
-FROM_EMAIL=noreply@colorlab.kr          # Resend에서 인증된 도메인만 가능
+FROM_EMAIL=noreply@colorlab.ai.kr          # Resend에서 인증된 도메인만 가능
 
 # ── 앱 설정 ───────────────────────────────────────────────
 NEXT_PUBLIC_BASE_URL=http://localhost:3000  # 배포 시 실제 URL로 변경
@@ -152,7 +152,7 @@ Vercel 대시보드 > Settings > Environment Variables에서 모든 변수 입�
 
 ### 3. 배포 체크리스트
 
-- [ ] `NEXT_PUBLIC_BASE_URL` → 실제 도메인 (예: `https://colorlab.kr`)
+- [ ] `NEXT_PUBLIC_BASE_URL` → 실제 도메인 (예: `https://colorlab.ai.kr`)
 - [ ] 토스페이먼츠 **라이브 키**로 교체
 - [ ] Resend 도메인 인증 완료
 - [ ] Vercel **Pro 플랜** 사용 (AI 분석 함수 타임아웃 60초 필요)

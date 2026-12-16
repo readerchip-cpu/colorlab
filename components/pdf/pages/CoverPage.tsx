@@ -82,7 +82,7 @@ export default function CoverPage({ data, sessionId, createdAt, accent, customer
             <Text style={{ fontSize: 7, color: '#CCC', letterSpacing: 2 }}>MADE BY COLORLAB</Text>
             <View style={{ height: 0.5, flex: 1, backgroundColor: '#E8E4DC' }} />
           </View>
-          <Text style={{ fontSize: 6.5, color: '#DDD', marginTop: 3, letterSpacing: 1 }}>AI PERSONAL COLOR ANALYSIS · colorlab.kr</Text>
+          <Text style={{ fontSize: 6.5, color: '#DDD', marginTop: 3, letterSpacing: 1 }}>AI PERSONAL COLOR ANALYSIS · colorlab.ai.kr</Text>
         </View>
       </View>
 

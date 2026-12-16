@@ -12,7 +12,7 @@ interface Props {
   colorType: PersonalColorType;
 }
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.kr';
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.ai.kr';
 
 export default function ShareModal({ sessionId, colorType }: Props) {
   const [isOpen, setIsOpen] = useState(false);

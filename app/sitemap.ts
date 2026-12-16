@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.kr';
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.ai.kr';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

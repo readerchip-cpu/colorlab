@@ -24,7 +24,7 @@ const geistMono = localFont({
   display: 'swap',
 });
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.kr';
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.ai.kr';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
