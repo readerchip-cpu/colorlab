@@ -3,20 +3,21 @@
 import { View, Text } from '@react-pdf/renderer';
 import type { CosmeticProduct } from '@/lib/data/cosmetics';
 
+// DB 가격은 원화. 영어판에서는 1 USD = 1,400 KRW 기준 대략값으로 표시
 function formatPrice(price: number): string {
-  return price.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '원';
+  return `≈ $${Math.max(1, Math.round(price / 1400))}`;
 }
 
 function getUsage(price: number): string {
-  if (price <= 15000) return '데일리';
-  if (price <= 40000) return '포인트';
-  return '특별한 날';
+  if (price <= 15000) return 'Everyday';
+  if (price <= 40000) return 'Statement';
+  return 'Special occasion';
 }
 
 const USAGE_COLOR: Record<string, string> = {
-  '데일리':    '#4CAF80',
-  '포인트':    '#7C3AED',
-  '특별한 날': '#E87040',
+  'Everyday':         '#4CAF80',
+  'Statement':        '#7C3AED',
+  'Special occasion': '#E87040',
 };
 
 interface ProductRecommendationProps {
@@ -57,14 +58,14 @@ export function ProductRecommendation({ product, accentColor = '#7C3AED' }: Prod
       {/* Price + tag badge */}
       <View style={{ alignItems: 'flex-end', gap: 4, flexShrink: 0 }}>
         <Text style={{ fontSize: 9.5, fontWeight: 700, color: accentColor }}>
-          ₩{product.price.toLocaleString('ko-KR')}
+          {formatPrice(product.price)}
         </Text>
         <View style={{
           backgroundColor: usageColor + '18', borderRadius: 3,
           paddingHorizontal: 5, paddingVertical: 2,
         }}>
           <Text style={{ fontSize: 7, fontWeight: 700, color: usageColor }}>
-            {product.tags?.[0] ?? usage}
+            {usage}
           </Text>
         </View>
       </View>

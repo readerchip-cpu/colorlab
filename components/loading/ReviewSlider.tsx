@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { REVIEWS } from '@/lib/data/reviews';
+import { REVIEWS, REVIEW_LABEL } from '@/lib/data/reviews';
 
 const VISIBLE_MS = 7000; // 리뷰 노출 시간 (실제 후기가 길어서 읽을 시간을 준다)
 const FADE_MS = 500;     // 페이드 전환 시간
@@ -58,7 +58,7 @@ export default function ReviewSlider() {
 
         {/* 작성자 */}
         <p className="mt-3 text-xs font-semibold text-gray-400 dark:text-gray-500">
-          {review.name} · {review.source} 후기
+          {review.name} · {REVIEW_LABEL}
         </p>
       </div>
 

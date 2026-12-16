@@ -23,15 +23,15 @@ export default function ReviewForm() {
     return (
       <div className="py-6 text-center">
         <p className="mb-2 text-3xl">💜</p>
-        <p className="font-bold text-gray-800">소중한 후기 감사해요!</p>
-        <p className="mt-1 text-sm text-gray-500">더 좋은 서비스로 보답할게요.</p>
+        <p className="font-bold text-gray-800">Thanks for your feedback!</p>
+        <p className="mt-1 text-sm text-gray-500">It helps us make ColorLab better.</p>
       </div>
     );
   }
 
   return (
     <div className="space-y-4">
-      <h3 className="font-bold text-gray-800">컬러랩 분석은 어떠셨나요?</h3>
+      <h3 className="font-bold text-gray-800">How was your ColorLab analysis?</h3>
 
       {/* 별점 */}
       <div className="flex gap-1.5">
@@ -44,7 +44,7 @@ export default function ReviewForm() {
               onMouseLeave={() => setHovered(0)}
               onClick={() => setRating(star)}
               className="text-3xl transition-transform hover:scale-110 active:scale-95"
-              aria-label={`${star}점`}
+              aria-label={`${star} star${star > 1 ? 's' : ''}`}
             >
               {filled ? '⭐' : '☆'}
             </button>
@@ -59,7 +59,7 @@ export default function ReviewForm() {
             type="text"
             value={comment}
             onChange={(e) => setComment(e.target.value)}
-            placeholder="한줄 후기를 남겨주세요 (선택)"
+            placeholder="Leave a short review (optional)"
             maxLength={100}
             className="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none transition-colors focus:border-violet-400"
           />
@@ -71,7 +71,7 @@ export default function ReviewForm() {
               'w-full rounded-xl bg-gray-900 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-80 disabled:opacity-50',
             )}
           >
-            {isLoading ? '제출 중...' : '후기 남기기'}
+            {isLoading ? 'Sending...' : 'Submit review'}
           </button>
         </div>
       )}

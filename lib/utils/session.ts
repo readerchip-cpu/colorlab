@@ -52,7 +52,7 @@ export async function saveReportContent(
   content: string,
   customerName?: string,
 ): Promise<void> {
-  const safeName = customerName?.trim() || '고객';
+  const safeName = customerName?.trim() || '';
 
   const { error } = await adminClient
     .from('test_sessions')

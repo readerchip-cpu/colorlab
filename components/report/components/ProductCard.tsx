@@ -25,7 +25,7 @@ export function ProductCard({ brand, name, shade, price, colorHex, accentColor =
       </div>
       {price && (
         <p className="flex-shrink-0 text-sm font-bold text-gray-700 dark:text-gray-300">
-          ₩{price.toLocaleString()}
+          ≈ ${Math.max(1, Math.round(price / 1400))}
         </p>
       )}
     </div>

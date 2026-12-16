@@ -6,10 +6,10 @@ import { SeasonIcon } from './SeasonIcon';
 export { SeasonIcon } from './SeasonIcon';
 
 const SEASON_CONFIG = {
-  spring: { bg: '#FFF0F5', stripe: '#F098B0', label: 'SPRING 봄' },
-  summer: { bg: '#F4F0FF', stripe: '#9878D8', label: 'SUMMER 여름' },
-  autumn: { bg: '#FFF5EB', stripe: '#C87838', label: 'AUTUMN 가을' },
-  winter: { bg: '#EEF4FF', stripe: '#5878C8', label: 'WINTER 겨울' },
+  spring: { bg: '#FFF0F5', stripe: '#F098B0', label: 'SPRING' },
+  summer: { bg: '#F4F0FF', stripe: '#9878D8', label: 'SUMMER' },
+  autumn: { bg: '#FFF5EB', stripe: '#C87838', label: 'AUTUMN' },
+  winter: { bg: '#EEF4FF', stripe: '#5878C8', label: 'WINTER' },
 } as const;
 
 interface MustHaveItem { icon?: string; label: string }

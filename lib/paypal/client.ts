@@ -14,7 +14,7 @@ async function getAccessToken(): Promise<string> {
   const clientId = process.env.NEXT_PUBLIC_PAYPAL_CLIENT_ID;
   const secret = process.env.PAYPAL_CLIENT_SECRET;
   if (!clientId || !secret) {
-    throw new Error('PayPal 자격 증명(NEXT_PUBLIC_PAYPAL_CLIENT_ID / PAYPAL_CLIENT_SECRET)이 설정되지 않았습니다.');
+    throw new Error('PayPal credentials (NEXT_PUBLIC_PAYPAL_CLIENT_ID / PAYPAL_CLIENT_SECRET) are not set.');
   }
 
   const auth = Buffer.from(`${clientId}:${secret}`).toString('base64');
@@ -29,7 +29,7 @@ async function getAccessToken(): Promise<string> {
   });
   if (!res.ok) {
     const body = await res.text();
-    throw new Error(`PayPal 토큰 발급 실패 ${res.status}: ${body}`);
+    throw new Error(`PayPal token request failed ${res.status}: ${body}`);
   }
   const data = (await res.json()) as { access_token: string };
   return data.access_token;
@@ -58,7 +58,7 @@ export async function createPaypalOrder(sessionId: string): Promise<string> {
   });
   if (!res.ok) {
     const body = await res.text();
-    throw new Error(`PayPal 주문 생성 실패 ${res.status}: ${body}`);
+    throw new Error(`PayPal create order failed ${res.status}: ${body}`);
   }
   const data = (await res.json()) as { id: string };
   return data.id;
@@ -87,7 +87,7 @@ export async function capturePaypalOrder(orderId: string): Promise<{
   );
   if (!res.ok) {
     const body = await res.text();
-    throw new Error(`PayPal 캡처 실패 ${res.status}: ${body}`);
+    throw new Error(`PayPal capture failed ${res.status}: ${body}`);
   }
   const data = (await res.json()) as {
     status: string;

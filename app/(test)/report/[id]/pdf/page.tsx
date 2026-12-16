@@ -10,7 +10,7 @@ interface Props {
 }
 
 export const metadata = {
-  title: 'PDF 리포트 | 컬러랩',
+  title: 'PDF Report | ColorLab',
 };
 
 export default async function PdfPage({ params }: Props) {

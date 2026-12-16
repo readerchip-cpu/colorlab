@@ -29,34 +29,34 @@ const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://colorlab.kr';
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: '컬러랩 | AI 퍼스널컬러 진단',
-    template: '%s | 컬러랩',
+    default: 'ColorLab | Korean-Style Personal Color Analysis',
+    template: '%s | ColorLab',
   },
   description:
-    '화장 지울 필요 없이 OK. AI가 90초만에 분석하는 퍼스널컬러 진단. 사진은 즉시 삭제, 사람은 안 봐요. 4,900원.',
-  keywords: ['퍼스널컬러', '퍼스널컬러 진단', 'AI 퍼스널컬러', '봄여름가을겨울', '웜톤 쿨톤', '컬러랩'],
-  authors: [{ name: '컬러랩' }],
-  creator: '컬러랩',
+    'Find your season with the Korean 8-season method. Free 10-question quiz, then a full AI report from one selfie with K-beauty product picks. $6.99.',
+  keywords: ['personal color analysis', 'korean color analysis', 'seasonal color analysis', 'what season am I', 'warm or cool undertone', 'k-beauty', 'ColorLab'],
+  authors: [{ name: 'ColorLab' }],
+  creator: 'ColorLab',
   openGraph: {
     type: 'website',
-    locale: 'ko_KR',
+    locale: 'en_US',
     url: BASE_URL,
-    siteName: '컬러랩',
-    title: '컬러랩 | AI 퍼스널컬러 진단',
-    description: '나에게 진짜 어울리는 색, 10분 만에 알아보세요.',
+    siteName: 'ColorLab',
+    title: 'ColorLab | Korean-Style Personal Color Analysis',
+    description: 'Find the colors that actually suit you, the Korean 8-season way.',
     images: [
       {
         url: '/og-image.svg',
         width: 1200,
         height: 630,
-        alt: '컬러랩 AI 퍼스널컬러 진단',
+        alt: 'ColorLab personal color analysis',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: '컬러랩 | AI 퍼스널컬러 진단',
-    description: '나에게 진짜 어울리는 색, 10분 만에 알아보세요.',
+    title: 'ColorLab | Korean-Style Personal Color Analysis',
+    description: 'Find the colors that actually suit you, the Korean 8-season way.',
     images: ['/og-image.svg'],
   },
   robots: {
@@ -78,7 +78,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ko" className={`${notoSansKR.variable} ${geistMono.variable} scroll-smooth`} suppressHydrationWarning>
+    <html lang="en" className={`${notoSansKR.variable} ${geistMono.variable} scroll-smooth`} suppressHydrationWarning>
       <body className="font-[family-name:var(--font-noto)] antialiased">
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
           <SessionTracker />

@@ -15,7 +15,7 @@ export function PaletteSection({ data, customerName }: SectionProps) {
       {/* Best Colors */}
       <SectionHeader
         number="03"
-        title={`${customerName}님께 어울리는 컬러`}
+        title={`Colors that suit ${customerName}`}
         subtitle="Best Colors"
         accentColor={accent}
       />
@@ -36,7 +36,7 @@ export function PaletteSection({ data, customerName }: SectionProps) {
       {/* Colors to Avoid */}
       <SectionHeader
         number="04"
-        title="피해야 할 컬러"
+        title="Colors to avoid"
         subtitle="Colors to Avoid"
         accentColor={accent}
       />
@@ -60,7 +60,7 @@ export function PaletteSection({ data, customerName }: SectionProps) {
         <>
           <SectionHeader
             number="05"
-            title="스타일링 가이드"
+            title="Styling guide"
             subtitle="Styling Notes"
             accentColor={accent}
           />

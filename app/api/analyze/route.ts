@@ -32,7 +32,7 @@ export async function POST(request: Request) {
     const freeConcernRaw = formData.get('free_concern');
     const freeConcern = typeof freeConcernRaw === 'string' ? freeConcernRaw.trim() : undefined;
     const customerNameRaw = formData.get('customer_name');
-    const customerName = typeof customerNameRaw === 'string' ? customerNameRaw.trim().slice(0, 10) : '';
+    const customerName = typeof customerNameRaw === 'string' ? customerNameRaw.trim().slice(0, 30) : '';
 
     if (typeof sessionId !== 'string' || !sessionId) {
       return NextResponse.json({ error: 'session_id is required' }, { status: 400 });

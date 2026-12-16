@@ -15,7 +15,7 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
       {/* 헤어 컬러 추천 */}
       <SectionHeader
         number="10"
-        title={`${customerName}님의 헤어 컬러`}
+        title={`Hair colors for ${customerName}`}
         subtitle="Hair Color Recommendations"
         accentColor={accent}
       />
@@ -37,7 +37,7 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
       {hair.avoid && hair.avoid.length > 0 && (
         <div className="mb-10 rounded-2xl border-l-4 border-red-400 bg-red-50 p-4 dark:bg-red-950/20">
           <p className="mb-2 text-sm font-bold text-red-700 dark:text-red-400">
-            피해야 할 헤어 컬러
+            Hair colors to avoid
           </p>
           <ul className="space-y-1">
             {hair.avoid.map((item, i) => (
@@ -53,7 +53,7 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
       {/* 패션 컬러 가이드 */}
       <SectionHeader
         number="11"
-        title="패션 컬러 가이드"
+        title="Fashion color guide"
         subtitle="Fashion Color Guide"
         accentColor={accent}
       />
@@ -61,23 +61,23 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
       <div className="mb-4 space-y-3">
         <ColorGroupCard
           label="MAIN"
-          korean="메인 컬러"
+          korean="Main colors"
           colors={fashion.main}
-          description="기본이 되는 베이스 컬러"
+          description="Your base colors"
           accent={accent}
         />
         <ColorGroupCard
           label="SUB"
-          korean="서브 컬러"
+          korean="Supporting colors"
           colors={fashion.sub}
-          description="자연스럽게 어우러지는 컬러"
+          description="Colors that blend in naturally"
           accent={accent}
         />
         <ColorGroupCard
           label="ACCENT"
-          korean="포인트 컬러"
+          korean="Accent colors"
           colors={fashion.accent}
-          description="포인트로 활용하는 컬러"
+          description="Colors for a pop of contrast"
           accent={accent}
         />
       </div>
@@ -89,7 +89,7 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
           style={{ backgroundColor: accent + '10', borderLeftColor: accent }}
         >
           <p className="mb-3 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
-            {customerName}님을 위한 코디 팁
+            Outfit tips for {customerName}
           </p>
           <ul className="space-y-2">
             {fashion.tips.map((tip, i) => (
@@ -105,16 +105,16 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
       {/* 시즌별 스타일링 */}
       <SectionHeader
         number="12"
-        title="시즌별 스타일링"
+        title="Styling through the seasons"
         subtitle="Seasonal Styling Guide"
         accentColor={accent}
       />
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <SeasonCard season="SPRING" korean="봄" color="#E89B8C" data={seasonalStyling.spring} />
-        <SeasonCard season="SUMMER" korean="여름" color="#6FA8DC" data={seasonalStyling.summer} />
-        <SeasonCard season="AUTUMN" korean="가을" color="#C68642" data={seasonalStyling.fall} />
-        <SeasonCard season="WINTER" korean="겨울" color="#4A5568" data={seasonalStyling.winter} />
+        <SeasonCard season="SPRING" korean="Spring" color="#E89B8C" data={seasonalStyling.spring} />
+        <SeasonCard season="SUMMER" korean="Summer" color="#6FA8DC" data={seasonalStyling.summer} />
+        <SeasonCard season="AUTUMN" korean="Autumn" color="#C68642" data={seasonalStyling.fall} />
+        <SeasonCard season="WINTER" korean="Winter" color="#4A5568" data={seasonalStyling.winter} />
       </div>
     </section>
   );

@@ -11,17 +11,17 @@ const BIZ = {
 export default function BusinessInfo() {
   return (
     <address className="not-italic text-xs leading-relaxed text-gray-400 dark:text-gray-500">
-      <span>상호: {BIZ.name}</span>
+      <span>Business name: {BIZ.name} (ColorLab)</span>
       <span className="mx-1.5 opacity-40">|</span>
-      <span>대표자: {BIZ.ceo}</span>
+      <span>Representative: {BIZ.ceo}</span>
       <br />
-      <span>사업자등록번호: {BIZ.regNo}</span>
+      <span>Business registration no. (Korea): {BIZ.regNo}</span>
       <br />
-      <span>통신판매업 신고번호: {BIZ.mailOrder}</span>
+      <span>Online business registration no. (Korea): {BIZ.mailOrder}</span>
       <br />
-      <span>주소: {BIZ.address}</span>
+      <span>Address (Republic of Korea): {BIZ.address}</span>
       <br />
-      <span>이메일: </span>
+      <span>Email: </span>
       <a
         href={`mailto:${BIZ.email}`}
         className="hover:text-violet-500 dark:hover:text-purple-400 transition-colors"
@@ -29,7 +29,7 @@ export default function BusinessInfo() {
         {BIZ.email}
       </a>
       <span className="mx-1.5 opacity-40">|</span>
-      <span>전화: {BIZ.phone}</span>
+      <span>Phone: {BIZ.phone}</span>
     </address>
   );
 }

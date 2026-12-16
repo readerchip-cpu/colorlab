@@ -4,6 +4,8 @@ import { Page, View, Text } from '@react-pdf/renderer';
 import { S, Footer, PageHeader, SectionHead } from '@/components/pdf/pdfShared';
 import { QuadrantChart } from '@/components/pdf/QuadrantChart';
 import type { ReportData } from '@/types/report';
+import { TYPE_EN } from '@/lib/colorData';
+import type { PersonalColorType } from '@/types';
 
 interface Props {
   data: ReportData;
@@ -14,37 +16,37 @@ interface Props {
 export default function AnalysisPage({ data, accent, customerName }: Props) {
   const { analysis, personalIntro } = data;
   const { fourAttributes, quadrant, base, contrast, keyInsight } = analysis;
-  const name = customerName || '고객';
+  const name = customerName || 'you';
 
   const contrastLevel = contrast.includes('High') ? 3 : contrast.includes('Medium') ? 2 : 1;
   const contrastLabel = contrastLevel === 3 ? 'High' : contrastLevel === 2 ? 'Medium' : 'Low';
   const contrastDesc = contrastLevel === 1
-    ? '비슷한 명도끼리 매칭이 자연스러움'
+    ? 'Pairing similar lightness levels looks most natural'
     : contrastLevel === 2
-    ? '적당한 명도 차이로 세련된 스타일링 가능'
-    : '강한 명도 차이로 선명한 스타일링 적합';
+    ? 'A moderate light–dark mix gives a polished look'
+    : 'Strong light–dark contrast suits crisp, bold styling';
   const baseToneDesc = base.includes('Yellow')
-    ? '옐로우 베이스의 따뜻한 피부 톤'
-    : '핑크 베이스의 시원한 피부 톤';
+    ? 'Warm skin tone with a yellow undertone'
+    : 'Cool skin tone with a pink undertone';
 
   const attrCards = [
-    { key: 'HUE',     label: '색상', val: fourAttributes.hue },
-    { key: 'VALUE',   label: '명도', val: fourAttributes.value },
-    { key: 'CHROMA',  label: '채도', val: fourAttributes.chroma },
-    { key: 'CLARITY', label: '청탁', val: fourAttributes.clarity },
+    { key: 'HUE',     label: 'Hue', val: fourAttributes.hue },
+    { key: 'VALUE',   label: 'Value', val: fourAttributes.value },
+    { key: 'CHROMA',  label: 'Chroma', val: fourAttributes.chroma },
+    { key: 'CLARITY', label: 'Clarity', val: fourAttributes.clarity },
   ];
 
   return (
     <Page size="A4" style={S.page}>
       <View wrap={false} style={{ flex: 1 }}>
-        <PageHeader label="타입 분석" page={2} />
+        <PageHeader label="Type Analysis" page={2} />
 
         {/* 01. 첫인상 + 차트 */}
         <View style={{ flexDirection: 'row', gap: 14, marginBottom: 10 }}>
           <View style={{ flex: 1 }}>
-            <SectionHead num="01" title={`${name}님의 첫인상`} accent={accent} />
+            <SectionHead num="01" title={`First impression — ${name}`} accent={accent} />
             <Text style={[S.body, { marginBottom: 7 }]}>
-              {personalIntro.photoImpression || `${name}님은 ${base}을 가진 ${data.meta.typeNameKr} 타입으로, ${fourAttributes.value} 명도와 ${fourAttributes.chroma} 채도의 특성을 지니고 있습니다.`}
+              {personalIntro.photoImpression || `${TYPE_EN[data.meta.typeNameKr as PersonalColorType] ?? data.meta.typeName} with a ${base}: ${fourAttributes.value} value and ${fourAttributes.chroma} chroma.`}
             </Text>
             {personalIntro.keyFinding ? (
               <View style={S.keyFindingBox}>
@@ -68,7 +70,7 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
         <View style={S.sectionDivider} />
 
         {/* 02. 정밀 분석 */}
-        <SectionHead num="02" title="정밀 분석" accent={accent} />
+        <SectionHead num="02" title="In-depth analysis" accent={accent} />
 
         {/* 색의 4속성 카드 */}
         <View style={{
@@ -77,7 +79,7 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
           padding: 12,
         }}>
           <Text style={{ fontSize: 7, fontWeight: 700, letterSpacing: 1, color: accent, marginBottom: 8, fontFamily: 'Pretendard' }}>
-            색의 4속성 (Four Attributes)
+            The Four Color Attributes
           </Text>
           <View style={{ flexDirection: 'row' }}>
             {attrCards.map(({ key, label, val }, i) => (
@@ -103,14 +105,14 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
         }}>
           <View style={{ flex: 1, padding: 12, borderRightWidth: 0.5, borderRightColor: '#E0DCCC', borderRightStyle: 'solid' }}>
             <Text style={{ fontSize: 7.5, fontWeight: 700, letterSpacing: 1.5, color: accent, fontFamily: 'Pretendard' }}>BASE TONE</Text>
-            <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>베이스 톤</Text>
+            <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>Undertone</Text>
             <View style={{ height: 1, width: '60%', backgroundColor: accent + '4D', marginBottom: 6 }} />
             <Text style={{ fontSize: 15, fontWeight: 700, color: '#2A2A2A', lineHeight: 1.2, fontFamily: 'Pretendard' }}>{base}</Text>
             <Text style={{ fontSize: 8, color: '#666', marginTop: 5, lineHeight: 1.5, fontFamily: 'Pretendard' }}>{baseToneDesc}</Text>
           </View>
           <View style={{ flex: 1, padding: 12 }}>
             <Text style={{ fontSize: 7.5, fontWeight: 700, letterSpacing: 1.5, color: accent, fontFamily: 'Pretendard' }}>CONTRAST</Text>
-            <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>컨트라스트</Text>
+            <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>Contrast</Text>
             <View style={{ height: 1, width: '60%', backgroundColor: accent + '4D', marginBottom: 6 }} />
             <Text style={{ fontSize: 15, fontWeight: 700, color: '#2A2A2A', lineHeight: 1.2, fontFamily: 'Pretendard' }}>{contrastLabel} Contrast</Text>
             <View style={{ flexDirection: 'row', gap: 4, marginTop: 7, marginBottom: 3 }}>
@@ -136,7 +138,7 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
             padding: 10, marginBottom: 8,
           }}>
             <Text style={{ fontSize: 7, fontWeight: 700, letterSpacing: 1, color: accent, marginBottom: 5, fontFamily: 'Pretendard' }}>
-              {name}님의 핵심 인사이트
+              Key insight for {name}
             </Text>
             <Text style={{ fontSize: 9, color: '#444', lineHeight: 1.65, fontFamily: 'Pretendard' }}>
               {keyInsight}

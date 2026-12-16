@@ -12,10 +12,10 @@ export interface TypeExtra {
 }
 
 export const TYPE_EN: Record<PersonalColorType, string> = {
-  '봄 라이트':    'Spring Light',   '봄 브라이트':  'Spring Bright',
-  '여름 라이트':  'Summer Light',   '여름 뮤트':    'Summer Muted',
-  '가을 뮤트':    'Autumn Muted',   '가을 딥':      'Autumn Deep',
-  '겨울 브라이트': 'Winter Bright', '겨울 딥':      'Winter Deep',
+  '봄 라이트':    'Light Spring',   '봄 브라이트':  'Bright Spring',
+  '여름 라이트':  'Light Summer',   '여름 뮤트':    'Muted Summer',
+  '가을 뮤트':    'Muted Autumn',   '가을 딥':      'Deep Autumn',
+  '겨울 브라이트': 'Bright Winter', '겨울 딥':      'Deep Winter',
 };
 
 export const CHART_POS: Record<PersonalColorType, [number, number]> = {
@@ -25,205 +25,208 @@ export const CHART_POS: Record<PersonalColorType, [number, number]> = {
   '겨울 브라이트': [-0.48, 0.18], '겨울 딥':      [-0.65,-0.58],
 };
 
+// 한국어 이름(기존 데이터)과 영어 이름(영어판 AI 출력) 둘 다 맞춘다
 export function hairHex(name: string): string {
-  if (name.includes('블루블랙') || name.includes('블루 블랙')) return '#1A1A2E';
-  if (name.includes('블랙') || name.includes('검정')) return '#252525';
-  if (name.includes('플래티넘') || name.includes('실버')) return '#C8C0BC';
-  if (name.includes('에스프레소')) return '#3C1810';
-  if (name.includes('버건디')) return '#800020';
-  if (name.includes('올리브')) return '#4A4818';
-  if (name.includes('골든') || name.includes('골드')) return '#C89010';
-  if (name.includes('카라멜') || name.includes('카퍼')) return '#C87A3C';
-  if (name.includes('오렌지')) return '#D4600A';
-  if (name.includes('애쉬 그레이') || name.includes('그레이 브라운')) return '#8A8880';
-  if (name.includes('애쉬')) return '#7A7468';
-  if (name.includes('다크') || name.includes('초코') || name.includes('딥')) return '#3C2010';
-  if (name.includes('라이트') || name.includes('밝')) return '#A87840';
+  const n = name.toLowerCase();
+  const has = (...keys: string[]) => keys.some((k) => n.includes(k));
+  if (has('블루블랙', '블루 블랙', 'blue black', 'blue-black')) return '#1A1A2E';
+  if (has('블랙', '검정', 'black', 'jet')) return '#252525';
+  if (has('플래티넘', '실버', 'platinum', 'silver')) return '#C8C0BC';
+  if (has('에스프레소', 'espresso')) return '#3C1810';
+  if (has('버건디', 'burgundy')) return '#800020';
+  if (has('올리브', 'olive')) return '#4A4818';
+  if (has('골든', '골드', 'golden', 'gold')) return '#C89010';
+  if (has('카라멜', '카퍼', 'caramel', 'copper')) return '#C87A3C';
+  if (has('오렌지', 'orange')) return '#D4600A';
+  if (has('애쉬 그레이', '그레이 브라운', 'ash gray', 'ash grey', 'gray brown', 'grey brown')) return '#8A8880';
+  if (has('애쉬', 'ash')) return '#7A7468';
+  if (has('다크', '초코', '딥', 'dark', 'choco', 'deep')) return '#3C2010';
+  if (has('라이트', '밝', 'light')) return '#A87840';
   return '#6B4423';
 }
 
 export const SEASON_TEXT_META = [
-  { key: 'spring' as const, color: '#E89B8C', label: 'SPRING', labelKo: '봄' },
-  { key: 'summer' as const, color: '#6FA8DC', label: 'SUMMER', labelKo: '여름' },
-  { key: 'autumn' as const, color: '#C68642', label: 'AUTUMN', labelKo: '가을' },
-  { key: 'winter' as const, color: '#4A5568', label: 'WINTER', labelKo: '겨울' },
+  { key: 'spring' as const, color: '#E89B8C', label: 'SPRING', labelKo: 'Spring' },
+  { key: 'summer' as const, color: '#6FA8DC', label: 'SUMMER', labelKo: 'Summer' },
+  { key: 'autumn' as const, color: '#C68642', label: 'AUTUMN', labelKo: 'Autumn' },
+  { key: 'winter' as const, color: '#4A5568', label: 'WINTER', labelKo: 'Winter' },
 ];
 
 export const TYPE_EXTRA: Record<PersonalColorType, TypeExtra> = {
   '봄 라이트': {
     bestColors: [
-      { hex: '#FFB6C1', name: '베이비 핑크' }, { hex: '#FFDAB9', name: '피치 베이지' },
-      { hex: '#FFF0F0', name: '밀키 화이트' }, { hex: '#FFE4B5', name: '버터 옐로' },
-      { hex: '#B0E0E6', name: '파우더 블루' }, { hex: '#98D8C8', name: '민트 그린' },
-      { hex: '#F4A7B9', name: '코랄 핑크' },  { hex: '#FFECD2', name: '샴페인 베이지' },
+      { hex: '#FFB6C1', name: 'Baby Pink' }, { hex: '#FFDAB9', name: 'Peach Beige' },
+      { hex: '#FFF0F0', name: 'Milky White' }, { hex: '#FFE4B5', name: 'Butter Yellow' },
+      { hex: '#B0E0E6', name: 'Powder Blue' }, { hex: '#98D8C8', name: 'Mint Green' },
+      { hex: '#F4A7B9', name: 'Coral Pink' },  { hex: '#FFECD2', name: 'Champagne Beige' },
     ],
     worstColors: [
-      { hex: '#1A1A2E', name: '네이비 블랙' }, { hex: '#8B0000', name: '다크 레드' },
-      { hex: '#4B0082', name: '다크 퍼플' },  { hex: '#2F4F4F', name: '다크 슬레이트' },
+      { hex: '#1A1A2E', name: 'Navy Black' }, { hex: '#8B0000', name: 'Dark Red' },
+      { hex: '#4B0082', name: 'Dark Purple' },  { hex: '#2F4F4F', name: 'Dark Slate' },
     ],
     makeup: {
-      lip: [{ hex: '#F4A7B9', name: '코랄 핑크' }, { hex: '#FFB6C1', name: '라이트 핑크' }, { hex: '#FF8C69', name: '살몬 오렌지' }],
-      foundation: [{ hex: '#FDEBD0', name: '라이트 피치 N10' }, { hex: '#FAD5A5', name: '웜 아이보리 N20' }],
-      eyeshadow: [{ hex: '#F7CAC9', name: '로즈 쿼츠' }, { hex: '#C9B8A8', name: '샌드 베이지' }],
-      blush: [{ hex: '#FFB7B2', name: '코랄 핑크' }, { hex: '#FFD1DC', name: '피치 핑크' }],
+      lip: [{ hex: '#F4A7B9', name: 'Coral Pink' }, { hex: '#FFB6C1', name: 'Light Pink' }, { hex: '#FF8C69', name: 'Salmon Orange' }],
+      foundation: [{ hex: '#FDEBD0', name: 'Light Peach N10' }, { hex: '#FAD5A5', name: 'Warm Ivory N20' }],
+      eyeshadow: [{ hex: '#F7CAC9', name: 'Rose Quartz' }, { hex: '#C9B8A8', name: 'Sand Beige' }],
+      blush: [{ hex: '#FFB7B2', name: 'Coral Pink' }, { hex: '#FFD1DC', name: 'Peach Pink' }],
     },
-    hair: { recommended: [{ name: '골든 브라운', desc: '따뜻한 웜톤의 밝은 갈색' }, { name: '애쉬 브라운', desc: '자연스러운 중간 갈색' }, { name: '라이트 카라멜', desc: '밝고 따뜻한 카라멜 계열' }], avoid: '쿨 블랙, 블루 블랙, 애쉬 그레이 계열' },
-    fashion: { main: '아이보리, 피치, 살몬', sub: '코랄, 민트, 라이트 블루', accent: '골드, 옐로우 그린', tip: '밝고 맑은 파스텔 위에 코랄 포인트를 더하면 봄 라이트의 화사함이 살아납니다.' },
+    hair: { recommended: [{ name: 'Golden Brown', desc: 'A bright, warm brown' }, { name: 'Ash Brown', desc: 'A natural medium brown' }, { name: 'Light Caramel', desc: 'A bright, warm caramel shade' }], avoid: 'Cool black, blue black, ash gray' },
+    fashion: { main: 'Ivory, peach, salmon', sub: 'Coral, mint, light blue', accent: 'Gold, yellow-green', tip: 'Add a coral accent to soft, clear pastels to bring out Light Spring radiance.' },
     attributes: { hue: 'Warm Yellow-Red', value: 'Light', chroma: 'Soft', clarity: 'Clear', base: 'Yellow Base', contrast: 'Low' },
-    seasonal: { spring: '피치 블라우스 + 아이보리 슬랙스 + 골드 액세서리', summer: '민트 린넨 셔츠 + 화이트 쇼츠 + 살몬 샌들', autumn: '카멜 가디건 + 크림 팬츠 + 베이지 로퍼', winter: '아이보리 터틀넥 + 라이트 그레이 코트 + 골드 이어링' },
+    seasonal: { spring: 'Peach blouse + ivory slacks + gold accessories', summer: 'Mint linen shirt + white shorts + salmon sandals', autumn: 'Camel cardigan + cream pants + beige loafers', winter: 'Ivory turtleneck + light gray coat + gold earrings' },
   },
   '봄 브라이트': {
     bestColors: [
-      { hex: '#FFD700', name: '골든 옐로' }, { hex: '#FF8C69', name: '살몬 코랄' },
-      { hex: '#90EE90', name: '민트 그린' }, { hex: '#FF6F61', name: '코랄 레드' },
-      { hex: '#FFA500', name: '오렌지' },   { hex: '#FFFACD', name: '레몬 크림' },
-      { hex: '#40E0D0', name: '터키즈' },   { hex: '#FF69B4', name: '핫 핑크' },
+      { hex: '#FFD700', name: 'Golden Yellow' }, { hex: '#FF8C69', name: 'Salmon Coral' },
+      { hex: '#90EE90', name: 'Mint Green' }, { hex: '#FF6F61', name: 'Coral Red' },
+      { hex: '#FFA500', name: 'Orange' },   { hex: '#FFFACD', name: 'Lemon Cream' },
+      { hex: '#40E0D0', name: 'Turquoise' },   { hex: '#FF69B4', name: 'Hot Pink' },
     ],
     worstColors: [
-      { hex: '#708090', name: '슬레이트 그레이' }, { hex: '#4B0082', name: '인디고' },
-      { hex: '#A9A9A9', name: '뮤트 그레이' },    { hex: '#696969', name: '딤 그레이' },
+      { hex: '#708090', name: 'Slate Gray' }, { hex: '#4B0082', name: 'Indigo' },
+      { hex: '#A9A9A9', name: 'Muted Gray' },    { hex: '#696969', name: 'Dim Gray' },
     ],
     makeup: {
-      lip: [{ hex: '#FF6F61', name: '코랄 레드' }, { hex: '#FF8C69', name: '살몬 핑크' }, { hex: '#FFA500', name: '오렌지 코랄' }],
-      foundation: [{ hex: '#FDEBD0', name: '피치 라이트 N21' }, { hex: '#F5CBA7', name: '웜 베이지 W23' }],
-      eyeshadow: [{ hex: '#FFD580', name: '골드' }, { hex: '#A0522D', name: '테라코타' }],
-      blush: [{ hex: '#FF8C69', name: '살몬' }, { hex: '#FFA07A', name: '코랄' }],
+      lip: [{ hex: '#FF6F61', name: 'Coral Red' }, { hex: '#FF8C69', name: 'Salmon Pink' }, { hex: '#FFA500', name: 'Orange Coral' }],
+      foundation: [{ hex: '#FDEBD0', name: 'Peach Light N21' }, { hex: '#F5CBA7', name: 'Warm Beige W23' }],
+      eyeshadow: [{ hex: '#FFD580', name: 'Gold' }, { hex: '#A0522D', name: 'Terracotta' }],
+      blush: [{ hex: '#FF8C69', name: 'Salmon' }, { hex: '#FFA07A', name: 'Coral' }],
     },
-    hair: { recommended: [{ name: '오렌지 브라운', desc: '활기차고 따뜻한 오렌지 계열' }, { name: '골든 하이라이트', desc: '밝은 골드 하이라이트 믹스' }, { name: '라이트 카퍼', desc: '구리빛의 밝은 브라운' }], avoid: '쿨 애쉬, 블루 블랙, 무채색 계열' },
-    fashion: { main: '오렌지, 코랄, 옐로우', sub: '민트, 터키즈, 그린', accent: '골드, 레드', tip: '코랄 + 민트처럼 보색 대비를 활용하면 봄 브라이트의 생기가 극대화됩니다.' },
+    hair: { recommended: [{ name: 'Orange Brown', desc: 'A lively, warm orange-toned brown' }, { name: 'Golden Highlights', desc: 'Bright gold highlights blended in' }, { name: 'Light Copper', desc: 'A bright brown with a copper glow' }], avoid: 'Cool ash, blue black, colorless neutrals' },
+    fashion: { main: 'Orange, coral, yellow', sub: 'Mint, turquoise, green', accent: 'Gold, red', tip: 'Contrasting pairs like coral + mint make the most of Bright Spring energy.' },
     attributes: { hue: 'Warm Yellow-Orange', value: 'Light-Medium', chroma: 'Bright', clarity: 'Clear', base: 'Yellow Base', contrast: 'Medium-High' },
-    seasonal: { spring: '코랄 탑 + 화이트 데님 + 골드 스니커즈', summer: '옐로우 원피스 + 터키즈 액세서리', autumn: '머스타드 재킷 + 오렌지 이너 + 카멜 팬츠', winter: '레드 코트 + 아이보리 터틀넥 + 골드 벨트' },
+    seasonal: { spring: 'Coral top + white denim + gold sneakers', summer: 'Yellow dress + turquoise accessories', autumn: 'Mustard jacket + orange top + camel pants', winter: 'Red coat + ivory turtleneck + gold belt' },
   },
   '여름 라이트': {
     bestColors: [
-      { hex: '#E6C8D8', name: '로즈 라일락' }, { hex: '#B0C4DE', name: '라이트 스틸' },
-      { hex: '#D8BFD8', name: '씨슬 모브' },  { hex: '#C9B1D3', name: '소프트 라벤더' },
-      { hex: '#F0E6EF', name: '파우더 핑크' }, { hex: '#B0E0E6', name: '파우더 블루' },
-      { hex: '#E8E8E8', name: '라이트 실버' }, { hex: '#FFF5EE', name: '플로럴 화이트' },
+      { hex: '#E6C8D8', name: 'Rose Lilac' }, { hex: '#B0C4DE', name: 'Light Steel' },
+      { hex: '#D8BFD8', name: 'Thistle Mauve' },  { hex: '#C9B1D3', name: 'Soft Lavender' },
+      { hex: '#F0E6EF', name: 'Powder Pink' }, { hex: '#B0E0E6', name: 'Powder Blue' },
+      { hex: '#E8E8E8', name: 'Light Silver' }, { hex: '#FFF5EE', name: 'Floral White' },
     ],
     worstColors: [
-      { hex: '#FF6600', name: '오렌지' }, { hex: '#8B4513', name: '새들 브라운' },
-      { hex: '#B8860B', name: '다크 골든' }, { hex: '#228B22', name: '포레스트 그린' },
+      { hex: '#FF6600', name: 'Orange' }, { hex: '#8B4513', name: 'Saddle Brown' },
+      { hex: '#B8860B', name: 'Dark Goldenrod' }, { hex: '#228B22', name: 'Forest Green' },
     ],
     makeup: {
-      lip: [{ hex: '#E8ADC8', name: '모브 핑크' }, { hex: '#D8A0B8', name: '로즈 핑크' }, { hex: '#C8B0D0', name: '라일락 핑크' }],
-      foundation: [{ hex: '#F5E6EF', name: '쿨 아이보리 C10' }, { hex: '#E8D5DF', name: '핑크 베이지 C21' }],
-      eyeshadow: [{ hex: '#C9B1D3', name: '라벤더' }, { hex: '#B0C4DE', name: '스카이 블루' }],
-      blush: [{ hex: '#E6C8D8', name: '라이트 로즈' }, { hex: '#D8BFD8', name: '핑크 라일락' }],
+      lip: [{ hex: '#E8ADC8', name: 'Mauve Pink' }, { hex: '#D8A0B8', name: 'Rose Pink' }, { hex: '#C8B0D0', name: 'Lilac Pink' }],
+      foundation: [{ hex: '#F5E6EF', name: 'Cool Ivory C10' }, { hex: '#E8D5DF', name: 'Pink Beige C21' }],
+      eyeshadow: [{ hex: '#C9B1D3', name: 'Lavender' }, { hex: '#B0C4DE', name: 'Sky Blue' }],
+      blush: [{ hex: '#E6C8D8', name: 'Light Rose' }, { hex: '#D8BFD8', name: 'Pink Lilac' }],
     },
-    hair: { recommended: [{ name: '애쉬 브라운', desc: '차갑고 세련된 애쉬 계열 갈색' }, { name: '라이트 애쉬 블론드', desc: '밝고 쿨한 금발 계열' }, { name: '베이지 브라운', desc: '쿨한 베이지 갈색' }], avoid: '오렌지 브라운, 골든 블론드, 구리빛 계열' },
-    fashion: { main: '라벤더, 파우더 블루, 로즈 핑크', sub: '소프트 화이트, 실버 그레이', accent: '딥 버건디, 네이비', tip: '라벤더 + 소프트 블루처럼 동계색을 레이어링하면 우아하고 시원한 분위기가 연출됩니다.' },
+    hair: { recommended: [{ name: 'Ash Brown', desc: 'A cool, polished ash brown' }, { name: 'Light Ash Blonde', desc: 'A bright, cool blonde' }, { name: 'Beige Brown', desc: 'A cool beige brown' }], avoid: 'Orange brown, golden blonde, copper' },
+    fashion: { main: 'Lavender, powder blue, rose pink', sub: 'Soft white, silver gray', accent: 'Deep burgundy, navy', tip: 'Layering related shades like lavender + soft blue creates an elegant, cool look.' },
     attributes: { hue: 'Cool Pink-Blue', value: 'Light', chroma: 'Soft', clarity: 'Muted', base: 'Pink Base', contrast: 'Low' },
-    seasonal: { spring: '라벤더 블라우스 + 화이트 스커트 + 실버 플랫', summer: '소프트 블루 린넨 + 파우더 핑크 액세서리', autumn: '로즈 그레이 니트 + 딥 버건디 팬츠', winter: '실버 화이트 코트 + 라이트 블루 터틀넥' },
+    seasonal: { spring: 'Lavender blouse + white skirt + silver flats', summer: 'Soft blue linen + powder pink accessories', autumn: 'Rose gray knit + deep burgundy pants', winter: 'Silvery white coat + light blue turtleneck' },
   },
   '여름 뮤트': {
     bestColors: [
-      { hex: '#C4A0A0', name: '모브 로즈' }, { hex: '#A0B4C8', name: '스틸 블루' },
-      { hex: '#B8A8C8', name: '그레이 라벤더' }, { hex: '#9EB8B8', name: '틸 그레이' },
-      { hex: '#B8B0C8', name: '그레이 퍼플' }, { hex: '#C8B8B8', name: '로즈 그레이' },
-      { hex: '#A8B8C8', name: '뮤트 스틸' }, { hex: '#D8CCC8', name: '핑키 베이지' },
+      { hex: '#C4A0A0', name: 'Mauve Rose' }, { hex: '#A0B4C8', name: 'Steel Blue' },
+      { hex: '#B8A8C8', name: 'Gray Lavender' }, { hex: '#9EB8B8', name: 'Teal Gray' },
+      { hex: '#B8B0C8', name: 'Gray Purple' }, { hex: '#C8B8B8', name: 'Rose Gray' },
+      { hex: '#A8B8C8', name: 'Muted Steel' }, { hex: '#D8CCC8', name: 'Pinkish Beige' },
     ],
     worstColors: [
-      { hex: '#FF4500', name: '오렌지 레드' }, { hex: '#FFD700', name: '브라이트 옐로' },
-      { hex: '#00FF00', name: '라임 그린' },  { hex: '#FF69B4', name: '핫 핑크' },
+      { hex: '#FF4500', name: 'Orange Red' }, { hex: '#FFD700', name: 'Bright Yellow' },
+      { hex: '#00FF00', name: 'Lime Green' },  { hex: '#FF69B4', name: 'Hot Pink' },
     ],
     makeup: {
-      lip: [{ hex: '#C4A0A0', name: '모브 로즈' }, { hex: '#B8A8C8', name: '로즈 모브' }, { hex: '#A89098', name: '뮤트 로즈' }],
-      foundation: [{ hex: '#E8D5DF', name: '쿨 베이지 C22' }, { hex: '#DCC8D5', name: '핑크 베이지 C31' }],
-      eyeshadow: [{ hex: '#B8A8C8', name: '라일락 그레이' }, { hex: '#A0B4C8', name: '뮤트 블루' }],
-      blush: [{ hex: '#C4A0A0', name: '로즈 뮤트' }, { hex: '#B8A8B8', name: '모브' }],
+      lip: [{ hex: '#C4A0A0', name: 'Mauve Rose' }, { hex: '#B8A8C8', name: 'Rose Mauve' }, { hex: '#A89098', name: 'Muted Rose' }],
+      foundation: [{ hex: '#E8D5DF', name: 'Cool Beige C22' }, { hex: '#DCC8D5', name: 'Pink Beige C31' }],
+      eyeshadow: [{ hex: '#B8A8C8', name: 'Lilac Gray' }, { hex: '#A0B4C8', name: 'Muted Blue' }],
+      blush: [{ hex: '#C4A0A0', name: 'Muted Rose' }, { hex: '#B8A8B8', name: 'Mauve' }],
     },
-    hair: { recommended: [{ name: '애쉬 그레이 브라운', desc: '차갑고 뮤트한 회갈색' }, { name: '쿨 다크 브라운', desc: '깊고 차가운 어두운 갈색' }, { name: '라이트 애쉬', desc: '밝은 재색 계열' }], avoid: '오렌지 브라운, 구리빛, 레드 브라운' },
-    fashion: { main: '그레이 블루, 뮤트 라일락, 로즈 그레이', sub: '딥 네이비, 차콜 그레이', accent: '버건디, 다크 퍼플', tip: '그레이 블루 + 뮤트 로즈처럼 유사한 채도 레벨을 유지하면 세련된 분위기가 나옵니다.' },
+    hair: { recommended: [{ name: 'Ash Gray Brown', desc: 'A cool, muted gray-brown' }, { name: 'Cool Dark Brown', desc: 'A deep, cool dark brown' }, { name: 'Light Ash', desc: 'A light ash shade' }], avoid: 'Orange brown, copper, red brown' },
+    fashion: { main: 'Gray blue, muted lilac, rose gray', sub: 'Deep navy, charcoal gray', accent: 'Burgundy, dark purple', tip: 'Keeping colors at a similar softness, like gray blue + muted rose, looks refined.' },
     attributes: { hue: 'Cool Pink-Gray', value: 'Medium', chroma: 'Muted', clarity: 'Muted', base: 'Pink Base', contrast: 'Low-Medium' },
-    seasonal: { spring: '뮤트 라벤더 블라우스 + 그레이 슬랙스', summer: '그레이 블루 린넨 셔츠 + 로즈 스커트', autumn: '차콜 니트 + 로즈 그레이 팬츠 + 버건디 스카프', winter: '딥 네이비 코트 + 뮤트 핑크 이너' },
+    seasonal: { spring: 'Muted lavender blouse + gray slacks', summer: 'Gray blue linen shirt + rose skirt', autumn: 'Charcoal knit + rose gray pants + burgundy scarf', winter: 'Deep navy coat + muted pink top' },
   },
   '가을 뮤트': {
     bestColors: [
-      { hex: '#C8A882', name: '카멜 베이지' }, { hex: '#8B7355', name: '토프 브라운' },
-      { hex: '#A0785A', name: '테라코타 브라운' }, { hex: '#D4A574', name: '샌드 베이지' },
-      { hex: '#8B6914', name: '올리브 골드' }, { hex: '#B89878', name: '모카 베이지' },
-      { hex: '#C4A87A', name: '머스타드 베이지' }, { hex: '#9A7B5A', name: '카키 브라운' },
+      { hex: '#C8A882', name: 'Camel Beige' }, { hex: '#8B7355', name: 'Taupe Brown' },
+      { hex: '#A0785A', name: 'Terracotta Brown' }, { hex: '#D4A574', name: 'Sand Beige' },
+      { hex: '#8B6914', name: 'Olive Gold' }, { hex: '#B89878', name: 'Mocha Beige' },
+      { hex: '#C4A87A', name: 'Mustard Beige' }, { hex: '#9A7B5A', name: 'Khaki Brown' },
     ],
     worstColors: [
-      { hex: '#FF69B4', name: '핫 핑크' }, { hex: '#00BFFF', name: '딥 스카이 블루' },
-      { hex: '#9400D3', name: '다크 바이올렛' }, { hex: '#FF4500', name: '오렌지 레드' },
+      { hex: '#FF69B4', name: 'Hot Pink' }, { hex: '#00BFFF', name: 'Deep Sky Blue' },
+      { hex: '#9400D3', name: 'Dark Violet' }, { hex: '#FF4500', name: 'Orange Red' },
     ],
     makeup: {
-      lip: [{ hex: '#C8A882', name: '카멜' }, { hex: '#A0785A', name: '테라코타' }, { hex: '#8B6914', name: '머스타드 브라운' }],
-      foundation: [{ hex: '#F5CBA7', name: '웜 베이지 W23' }, { hex: '#EDBB99', name: '카멜 베이지 W31' }],
-      eyeshadow: [{ hex: '#C4A87A', name: '골든 베이지' }, { hex: '#8B6914', name: '올리브 골드' }],
-      blush: [{ hex: '#C8A882', name: '피치 베이지' }, { hex: '#E5AA70', name: '살몬 베이지' }],
+      lip: [{ hex: '#C8A882', name: 'Camel' }, { hex: '#A0785A', name: 'Terracotta' }, { hex: '#8B6914', name: 'Mustard Brown' }],
+      foundation: [{ hex: '#F5CBA7', name: 'Warm Beige W23' }, { hex: '#EDBB99', name: 'Camel Beige W31' }],
+      eyeshadow: [{ hex: '#C4A87A', name: 'Golden Beige' }, { hex: '#8B6914', name: 'Olive Gold' }],
+      blush: [{ hex: '#C8A882', name: 'Peach Beige' }, { hex: '#E5AA70', name: 'Salmon Beige' }],
     },
-    hair: { recommended: [{ name: '다크 카라멜 브라운', desc: '깊고 따뜻한 카라멜 갈색' }, { name: '올리브 브라운', desc: '녹빛이 감도는 어두운 갈색' }, { name: '다크 초코', desc: '뮤트한 깊은 초콜릿 브라운' }], avoid: '애쉬 블론드, 플래티넘, 밝은 쿨 계열' },
-    fashion: { main: '카멜, 베이지, 테라코타', sub: '올리브, 머스타드, 카키', accent: '버건디, 다크 브라운', tip: '카멜 + 올리브처럼 따뜻하면서도 채도 낮은 조합이 가을 뮤트의 성숙미를 살립니다.' },
+    hair: { recommended: [{ name: 'Dark Caramel Brown', desc: 'A deep, warm caramel brown' }, { name: 'Olive Brown', desc: 'A dark brown with a hint of green' }, { name: 'Dark Chocolate', desc: 'A soft, deep chocolate brown' }], avoid: 'Ash blonde, platinum, bright cool shades' },
+    fashion: { main: 'Camel, beige, terracotta', sub: 'Olive, mustard, khaki', accent: 'Burgundy, dark brown', tip: 'Warm, low-chroma pairs like camel + olive bring out the grown-up warmth of Muted Autumn.' },
     attributes: { hue: 'Warm Yellow-Brown', value: 'Medium', chroma: 'Muted', clarity: 'Muted', base: 'Yellow Base', contrast: 'Medium' },
-    seasonal: { spring: '베이지 재킷 + 화이트 이너 + 카멜 팬츠', summer: '올리브 린넨 셔츠 + 카키 쇼츠', autumn: '테라코타 니트 + 머스타드 스커트 + 브라운 부츠', winter: '카멜 울코트 + 버건디 터틀넥 + 다크 브라운 팬츠' },
+    seasonal: { spring: 'Beige jacket + white top + camel pants', summer: 'Olive linen shirt + khaki shorts', autumn: 'Terracotta knit + mustard skirt + brown boots', winter: 'Camel wool coat + burgundy turtleneck + dark brown pants' },
   },
   '가을 딥': {
     bestColors: [
-      { hex: '#7B3F00', name: '다크 초코' }, { hex: '#8B4513', name: '새들 브라운' },
-      { hex: '#4A3728', name: '에스프레소' }, { hex: '#6B3A2A', name: '딥 테라코타' },
-      { hex: '#556B2F', name: '다크 올리브' }, { hex: '#704214', name: '버번 브라운' },
-      { hex: '#8B6914', name: '다크 골드' }, { hex: '#5C4033', name: '딥 코코아' },
+      { hex: '#7B3F00', name: 'Dark Chocolate' }, { hex: '#8B4513', name: 'Saddle Brown' },
+      { hex: '#4A3728', name: 'Espresso' }, { hex: '#6B3A2A', name: 'Deep Terracotta' },
+      { hex: '#556B2F', name: 'Dark Olive' }, { hex: '#704214', name: 'Bourbon Brown' },
+      { hex: '#8B6914', name: 'Dark Gold' }, { hex: '#5C4033', name: 'Deep Cocoa' },
     ],
     worstColors: [
-      { hex: '#FFB6C1', name: '라이트 핑크' }, { hex: '#E0E0FF', name: '라이트 라벤더' },
-      { hex: '#B0E0E6', name: '파우더 블루' }, { hex: '#98FB98', name: '페일 그린' },
+      { hex: '#FFB6C1', name: 'Light Pink' }, { hex: '#E0E0FF', name: 'Light Lavender' },
+      { hex: '#B0E0E6', name: 'Powder Blue' }, { hex: '#98FB98', name: 'Pale Green' },
     ],
     makeup: {
-      lip: [{ hex: '#7B3F00', name: '브릭 레드' }, { hex: '#8B0000', name: '딥 레드' }, { hex: '#A0522D', name: '테라코타' }],
-      foundation: [{ hex: '#EDBB99', name: '카멜 베이지 W31' }, { hex: '#E0A080', name: '딥 웜 W41' }],
-      eyeshadow: [{ hex: '#556B2F', name: '다크 올리브' }, { hex: '#7B3F00', name: '다크 브라운' }],
-      blush: [{ hex: '#8B4513', name: '테라코타' }, { hex: '#A0522D', name: '브릭' }],
+      lip: [{ hex: '#7B3F00', name: 'Brick Red' }, { hex: '#8B0000', name: 'Deep Red' }, { hex: '#A0522D', name: 'Terracotta' }],
+      foundation: [{ hex: '#EDBB99', name: 'Camel Beige W31' }, { hex: '#E0A080', name: 'Deep Warm W41' }],
+      eyeshadow: [{ hex: '#556B2F', name: 'Dark Olive' }, { hex: '#7B3F00', name: 'Dark Brown' }],
+      blush: [{ hex: '#8B4513', name: 'Terracotta' }, { hex: '#A0522D', name: 'Brick' }],
     },
-    hair: { recommended: [{ name: '딥 에스프레소', desc: '진하고 깊은 에스프레소 블랙' }, { name: '다크 올리브 브라운', desc: '녹색기의 매우 어두운 갈색' }, { name: '버건디 브라운', desc: '레드기의 깊은 갈색' }], avoid: '라이트 브라운, 블론드, 밝은 하이라이트' },
-    fashion: { main: '다크 브라운, 에스프레소, 버건디', sub: '다크 올리브, 카키', accent: '딥 골드, 레드', tip: '에스프레소 + 버건디처럼 명도 차이가 적은 조합이 가을 딥의 카리스마를 극대화합니다.' },
+    hair: { recommended: [{ name: 'Deep Espresso', desc: 'A rich, deep espresso black' }, { name: 'Dark Olive Brown', desc: 'A very dark brown with a green cast' }, { name: 'Burgundy Brown', desc: 'A deep brown with a red cast' }], avoid: 'Light brown, blonde, bright highlights' },
+    fashion: { main: 'Dark brown, espresso, burgundy', sub: 'Dark olive, khaki', accent: 'Deep gold, red', tip: 'Pairs with little difference in lightness, like espresso + burgundy, maximize Deep Autumn intensity.' },
     attributes: { hue: 'Warm Deep Brown-Red', value: 'Deep', chroma: 'Muted-Rich', clarity: 'Muted', base: 'Yellow Base', contrast: 'Medium-High' },
-    seasonal: { spring: '버건디 재킷 + 카멜 이너 + 다크 브라운 팬츠', summer: '다크 올리브 셔츠 + 카키 팬츠', autumn: '딥 브라운 코트 + 에스프레소 터틀넥 + 가죽 부츠', winter: '다크 버건디 울코트 + 블랙 이너 + 골드 액세서리' },
+    seasonal: { spring: 'Burgundy jacket + camel top + dark brown pants', summer: 'Dark olive shirt + khaki pants', autumn: 'Deep brown coat + espresso turtleneck + leather boots', winter: 'Dark burgundy wool coat + black top + gold accessories' },
   },
   '겨울 브라이트': {
     bestColors: [
-      { hex: '#CC0000', name: '트루 레드' },  { hex: '#0000CD', name: '로얄 블루' },
-      { hex: '#FFFFFF', name: '퓨어 화이트' }, { hex: '#111111', name: '트루 블랙' },
-      { hex: '#9400D3', name: '바이올렛' },   { hex: '#00CED1', name: '다크 터키즈' },
-      { hex: '#FF00FF', name: '마젠타' },     { hex: '#006400', name: '다크 그린' },
+      { hex: '#CC0000', name: 'True Red' },  { hex: '#0000CD', name: 'Royal Blue' },
+      { hex: '#FFFFFF', name: 'Pure White' }, { hex: '#111111', name: 'True Black' },
+      { hex: '#9400D3', name: 'Violet' },   { hex: '#00CED1', name: 'Dark Turquoise' },
+      { hex: '#FF00FF', name: 'Magenta' },     { hex: '#006400', name: 'Dark Green' },
     ],
     worstColors: [
-      { hex: '#C8A882', name: '카멜 베이지' }, { hex: '#FFDAB9', name: '피치' },
-      { hex: '#C4A0A0', name: '뮤트 로즈' },  { hex: '#D4A574', name: '샌드 베이지' },
+      { hex: '#C8A882', name: 'Camel Beige' }, { hex: '#FFDAB9', name: 'Peach' },
+      { hex: '#C4A0A0', name: 'Muted Rose' },  { hex: '#D4A574', name: 'Sand Beige' },
     ],
     makeup: {
-      lip: [{ hex: '#CC0000', name: '트루 레드' }, { hex: '#9400D3', name: '베리 퍼플' }, { hex: '#FF1493', name: '딥 핑크' }],
-      foundation: [{ hex: '#F5E6EF', name: '쿨 아이보리 C10' }, { hex: '#E8D5DF', name: '핑크 페어 C21' }],
-      eyeshadow: [{ hex: '#111111', name: '블랙' }, { hex: '#0000CD', name: '네이비 블루' }],
-      blush: [{ hex: '#CC4488', name: '핑크 마젠타' }, { hex: '#9B2335', name: '딥 로즈' }],
+      lip: [{ hex: '#CC0000', name: 'True Red' }, { hex: '#9400D3', name: 'Berry Purple' }, { hex: '#FF1493', name: 'Deep Pink' }],
+      foundation: [{ hex: '#F5E6EF', name: 'Cool Ivory C10' }, { hex: '#E8D5DF', name: 'Pink Fair C21' }],
+      eyeshadow: [{ hex: '#111111', name: 'Black' }, { hex: '#0000CD', name: 'Navy Blue' }],
+      blush: [{ hex: '#CC4488', name: 'Pink Magenta' }, { hex: '#9B2335', name: 'Deep Rose' }],
     },
-    hair: { recommended: [{ name: '블루 블랙', desc: '차갑고 선명한 블루 기반 블랙' }, { name: '플래티넘 실버', desc: '밝고 차가운 은발 계열' }, { name: '내추럴 블랙', desc: '순수하고 선명한 블랙' }], avoid: '오렌지 브라운, 골든 블론드, 레드 브라운, 카라멜' },
-    fashion: { main: '트루 화이트, 트루 블랙, 트루 레드', sub: '로얄 블루, 바이올렛', accent: '마젠타, 실버', tip: '블랙 + 레드처럼 명도 대비가 강한 컬러 조합이 겨울 브라이트의 카리스마를 살립니다.' },
+    hair: { recommended: [{ name: 'Blue Black', desc: 'A cool, crisp blue-based black' }, { name: 'Platinum Silver', desc: 'A bright, cool silver' }, { name: 'Natural Black', desc: 'A pure, crisp black' }], avoid: 'Orange brown, golden blonde, red brown, caramel' },
+    fashion: { main: 'True white, true black, true red', sub: 'Royal blue, violet', accent: 'Magenta, silver', tip: 'High-contrast pairs like black + red bring out Bright Winter boldness.' },
     attributes: { hue: 'Cool Blue-Pink', value: 'Light-Deep', chroma: 'Bright', clarity: 'Clear', base: 'Pink Base', contrast: 'High' },
-    seasonal: { spring: '화이트 블라우스 + 네이비 팬츠 + 레드 포인트 백', summer: '블루+화이트 스트라이프 마린 룩', autumn: '블랙 코트 + 레드 이너 + 실버 액세서리', winter: '퓨어 화이트 코트 + 블랙 터틀넥 + 바이올렛 스카프' },
+    seasonal: { spring: 'White blouse + navy pants + red statement bag', summer: 'Blue and white striped nautical look', autumn: 'Black coat + red top + silver accessories', winter: 'Pure white coat + black turtleneck + violet scarf' },
   },
   '겨울 딥': {
     bestColors: [
-      { hex: '#1C1C2E', name: '블랙 퍼플' }, { hex: '#003366', name: '다크 네이비' },
-      { hex: '#2C3E50', name: '미드나이트 블루' }, { hex: '#800020', name: '버건디' },
-      { hex: '#006060', name: '딥 틸' }, { hex: '#4B0082', name: '인디고' },
-      { hex: '#1A1A1A', name: '딥 블랙' }, { hex: '#36013F', name: '딥 퍼플' },
+      { hex: '#1C1C2E', name: 'Black Purple' }, { hex: '#003366', name: 'Dark Navy' },
+      { hex: '#2C3E50', name: 'Midnight Blue' }, { hex: '#800020', name: 'Burgundy' },
+      { hex: '#006060', name: 'Deep Teal' }, { hex: '#4B0082', name: 'Indigo' },
+      { hex: '#1A1A1A', name: 'Deep Black' }, { hex: '#36013F', name: 'Deep Purple' },
     ],
     worstColors: [
-      { hex: '#FFDAB9', name: '피치' }, { hex: '#FFD580', name: '골든 옐로' },
-      { hex: '#C8A882', name: '카멜' }, { hex: '#98FB98', name: '페일 그린' },
+      { hex: '#FFDAB9', name: 'Peach' }, { hex: '#FFD580', name: 'Golden Yellow' },
+      { hex: '#C8A882', name: 'Camel' }, { hex: '#98FB98', name: 'Pale Green' },
     ],
     makeup: {
-      lip: [{ hex: '#800020', name: '버건디' }, { hex: '#4B0082', name: '플럼' }, { hex: '#CC0000', name: '딥 레드' }],
-      foundation: [{ hex: '#DCC8D5', name: '핑크 베이지 C31' }, { hex: '#CCB8C8', name: '쿨 딥 C41' }],
-      eyeshadow: [{ hex: '#2C3E50', name: '스모키 네이비' }, { hex: '#4B0082', name: '딥 퍼플' }],
-      blush: [{ hex: '#800020', name: '딥 로즈' }, { hex: '#9B2335', name: '다크 베리' }],
+      lip: [{ hex: '#800020', name: 'Burgundy' }, { hex: '#4B0082', name: 'Plum' }, { hex: '#CC0000', name: 'Deep Red' }],
+      foundation: [{ hex: '#DCC8D5', name: 'Pink Beige C31' }, { hex: '#CCB8C8', name: 'Cool Deep C41' }],
+      eyeshadow: [{ hex: '#2C3E50', name: 'Smoky Navy' }, { hex: '#4B0082', name: 'Deep Purple' }],
+      blush: [{ hex: '#800020', name: 'Deep Rose' }, { hex: '#9B2335', name: 'Dark Berry' }],
     },
-    hair: { recommended: [{ name: '블루 블랙', desc: '가장 깊고 차가운 블루 블랙' }, { name: '내추럴 블랙', desc: '깊고 선명한 블랙' }, { name: '다크 버건디', desc: '매우 어두운 버건디 계열' }], avoid: '브라운 계열, 골든 계열, 밝은 색 전반' },
-    fashion: { main: '딥 블랙, 미드나이트 네이비, 버건디', sub: '인디고, 딥 틸', accent: '실버, 딥 골드', tip: '블랙 + 버건디 또는 네이비 + 인디고처럼 어두운 계열 안에서 명도 차이를 활용하면 겨울 딥의 강렬미가 완성됩니다.' },
+    hair: { recommended: [{ name: 'Blue Black', desc: 'The deepest, coolest blue black' }, { name: 'Natural Black', desc: 'A deep, crisp black' }, { name: 'Dark Burgundy', desc: 'A very dark burgundy' }], avoid: 'Browns, golden shades, light colors in general' },
+    fashion: { main: 'Deep black, midnight navy, burgundy', sub: 'Indigo, deep teal', accent: 'Silver, deep gold', tip: 'Playing with lightness inside dark shades, like black + burgundy or navy + indigo, completes the drama of Deep Winter.' },
     attributes: { hue: 'Cool Blue-Red', value: 'Deep', chroma: 'Clear-Rich', clarity: 'Clear', base: 'Pink Base', contrast: 'High' },
-    seasonal: { spring: '네이비 블레이저 + 화이트 이너 + 블랙 팬츠', summer: '딥 버건디 셔츠 + 블랙 팬츠', autumn: '블랙 코트 + 버건디 터틀넥 + 다크 네이비 팬츠', winter: '미드나이트 네이비 코트 + 블랙 + 실버 액세서리' },
+    seasonal: { spring: 'Navy blazer + white top + black pants', summer: 'Deep burgundy shirt + black pants', autumn: 'Black coat + burgundy turtleneck + dark navy pants', winter: 'Midnight navy coat + black + silver accessories' },
   },
 };

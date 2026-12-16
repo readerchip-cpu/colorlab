@@ -18,19 +18,19 @@ export default function GlobalError({ error, reset }: Props) {
     <main className="flex min-h-screen flex-col items-center justify-center bg-white px-5 text-center">
       <div className="mb-6 text-5xl">😵</div>
       <h1 className="mb-2 text-xl font-black text-gray-900">
-        일시적인 오류가 발생했어요
+        Something went wrong
       </h1>
       <p className="mb-8 text-sm leading-relaxed text-gray-500">
-        잠시 후 다시 시도해주세요.
+        Please try again in a moment.
         <br />
-        문제가 계속되면{' '}
+        If it keeps happening, email us at{' '}
         <a
           href="mailto:readerchip@gmail.com"
           className="text-[#7C3AED] hover:underline"
         >
           readerchip@gmail.com
         </a>
-        으로 문의해주세요.
+        .
       </p>
 
       {process.env.NODE_ENV === 'development' && (
@@ -45,13 +45,13 @@ export default function GlobalError({ error, reset }: Props) {
           onClick={reset}
           className="rounded-xl bg-[#7C3AED] px-6 py-3 text-sm font-bold text-white transition-opacity hover:opacity-90"
         >
-          다시 시도
+          Try again
         </button>
         <Link
           href="/"
           className="rounded-xl border-2 border-gray-100 px-6 py-3 text-sm font-medium text-gray-600 transition-colors hover:border-gray-200"
         >
-          홈으로
+          Home
         </Link>
       </div>
     </main>

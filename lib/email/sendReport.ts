@@ -23,16 +23,16 @@ interface SendReportData {
 }
 
 function buildHtml(data: SendReportData): string {
-  const { typeName, typeNameKr, reportUrl, pdfUrl } = data;
+  const { typeName, reportUrl, pdfUrl } = data;
 
   return /* html */ `<!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>컬러랩 퍼스널컬러 분석 리포트</title>
+  <title>Your ColorLab personal color report</title>
 </head>
-<body style="margin:0;padding:0;background:${C.bg};font-family:'Apple SD Gothic Neo',Pretendard,-apple-system,sans-serif;color:${C.text};">
+<body style="margin:0;padding:0;background:${C.bg};font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:${C.text};">
 
   <table width="100%" cellpadding="0" cellspacing="0" style="background:${C.bg};padding:48px 16px;">
     <tr>
@@ -45,7 +45,7 @@ function buildHtml(data: SendReportData): string {
               <table cellpadding="0" cellspacing="0" style="display:inline-table;">
                 <tr>
                   <td style="width:9px;height:9px;border-radius:50%;background:${C.brand};vertical-align:middle;"></td>
-                  <td style="padding-left:7px;font-size:19px;font-weight:900;color:${C.brand};letter-spacing:-0.5px;vertical-align:middle;">컬러랩</td>
+                  <td style="padding-left:7px;font-size:19px;font-weight:900;color:${C.brand};letter-spacing:-0.5px;vertical-align:middle;">ColorLab</td>
                 </tr>
               </table>
             </td>
@@ -61,7 +61,7 @@ function buildHtml(data: SendReportData): string {
                   <td style="background:linear-gradient(135deg,${C.brand} 0%,${C.brandDark} 100%);padding:32px 40px;text-align:center;">
                     <p style="margin:0 0 6px;font-size:11px;font-weight:600;color:rgba(255,255,255,0.65);letter-spacing:0.15em;text-transform:uppercase;">Personal Color Analysis</p>
                     <h1 style="margin:0;font-size:22px;font-weight:900;color:#FFFFFF;line-height:1.35;">
-                      분석이 완료됐어요! 🎨
+                      Your report is ready 🎨
                     </h1>
                   </td>
                 </tr>
@@ -72,10 +72,10 @@ function buildHtml(data: SendReportData): string {
                 <tr>
                   <td style="padding:36px 40px 40px;">
 
-                    <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:${C.text};">안녕하세요!</p>
+                    <p style="margin:0 0 6px;font-size:15px;font-weight:700;color:${C.text};">Hi${data.customerName ? ` ${data.customerName}` : ''},</p>
                     <p style="margin:0 0 24px;font-size:14px;line-height:1.8;color:${C.muted};">
-                      컬러랩 AI 퍼스널컬러 정밀 분석이 완료됐어요.<br />
-                      나만의 컬러 리포트와 PDF를 확인해보세요.
+                      Your personal color analysis is complete.<br />
+                      View your color report online or download the PDF.
                     </p>
 
                     <!-- 타입 강조 박스 -->
@@ -83,8 +83,8 @@ function buildHtml(data: SendReportData): string {
                       <tr>
                         <td style="background:${C.bg};border:1.5px solid ${C.border};border-radius:14px;padding:20px 24px;text-align:center;">
                           <p style="margin:0 0 4px;font-size:11px;font-weight:600;color:${C.brand};letter-spacing:0.12em;text-transform:uppercase;">YOUR PERSONAL COLOR</p>
-                          <p style="margin:0 0 2px;font-size:28px;font-weight:900;color:${C.text};letter-spacing:-0.5px;">${typeNameKr}</p>
-                          <p style="margin:0;font-size:13px;font-weight:500;color:${C.muted};">${typeName}</p>
+                          <p style="margin:0 0 2px;font-size:28px;font-weight:900;color:${C.text};letter-spacing:-0.5px;">${typeName}</p>
+                          <p style="margin:0;font-size:13px;font-weight:500;color:${C.muted};">Korean 8-season method</p>
                         </td>
                       </tr>
                     </table>
@@ -96,15 +96,15 @@ function buildHtml(data: SendReportData): string {
                         <td width="48%" style="padding-right:6px;">
                           <a href="${reportUrl}"
                              style="display:block;background:${C.brand};color:#FFFFFF;font-size:14px;font-weight:700;padding:15px 8px;border-radius:12px;text-decoration:none;text-align:center;letter-spacing:0.01em;">
-                            웹에서 결과 보기
+                            View report
                           </a>
                         </td>
-                        <!-- PDF 다운로드 -->
+                        <!-- Download PDF -->
                         <td width="4%"></td>
                         <td width="48%" style="padding-left:6px;">
                           <a href="${pdfUrl}"
                              style="display:block;background:${C.bg};border:1.5px solid ${C.brand};color:${C.brand};font-size:14px;font-weight:700;padding:15px 8px;border-radius:12px;text-decoration:none;text-align:center;letter-spacing:0.01em;">
-                            PDF 다운로드
+                            Download PDF
                           </a>
                         </td>
                       </tr>
@@ -115,8 +115,8 @@ function buildHtml(data: SendReportData): string {
                       <tr>
                         <td style="background:${C.brandLight};border-radius:12px;padding:15px 18px;">
                           <p style="margin:0;font-size:12.5px;line-height:1.75;color:${C.brandDark};">
-                            🔗 이 링크들은 결제일로부터 3개월간 유효합니다.<br />
-                            📱 모바일·PC 어디서든 바로 확인할 수 있어요.
+                            🔗 These links stay active for 3 months from your purchase.<br />
+                            📱 Open them on any phone or computer.
                           </p>
                         </td>
                       </tr>
@@ -129,10 +129,10 @@ function buildHtml(data: SendReportData): string {
 
                     <!-- URL 텍스트 폴백 -->
                     <p style="margin:0 0 8px;font-size:11.5px;color:#9CA3AF;line-height:1.6;">
-                      버튼이 보이지 않는다면 아래 링크를 복사해 브라우저에 붙여넣으세요.
+                      If the buttons don't show, copy a link below into your browser.
                     </p>
                     <p style="margin:0 0 4px;font-size:11px;color:#9CA3AF;">
-                      결과 페이지: <a href="${reportUrl}" style="color:${C.brand};word-break:break-all;">${reportUrl}</a>
+                      Report: <a href="${reportUrl}" style="color:${C.brand};word-break:break-all;">${reportUrl}</a>
                     </p>
                     <p style="margin:0;font-size:11px;color:#9CA3AF;">
                       PDF: <a href="${pdfUrl}" style="color:${C.brand};word-break:break-all;">${pdfUrl}</a>
@@ -149,9 +149,9 @@ function buildHtml(data: SendReportData): string {
           <tr>
             <td style="padding:24px 8px 0;text-align:center;">
               <p style="margin:0 0 5px;font-size:11.5px;color:#9CA3AF;">
-                본 메일은 컬러랩 분석 완료 후 자동 발송됩니다.
+                This email was sent automatically when your ColorLab analysis finished.
               </p>
-              <p style="margin:0;font-size:11px;color:#D1D5DB;">© 2025 컬러랩. All rights reserved.</p>
+              <p style="margin:0;font-size:11px;color:#D1D5DB;">© 2026 ColorLab. All rights reserved.</p>
             </td>
           </tr>
 
@@ -171,7 +171,7 @@ export async function sendReport(
   const sendPromise = resend.emails.send({
     from: process.env.FROM_EMAIL!,
     to,
-    subject: `[컬러랩] ${data.customerName ? `${data.customerName}님의 ` : ''}${data.typeNameKr} 분석 리포트가 준비됐어요`,
+    subject: `Your ${data.typeName} color report is ready${data.customerName ? `, ${data.customerName}` : ''}`,
     html: buildHtml(data),
   });
 
@@ -183,7 +183,7 @@ export async function sendReport(
 
   if (result.error) {
     console.error('[sendReport] Resend 에러:', result.error);
-    throw new Error(result.error.message || 'Resend 발송 실패');
+    throw new Error(result.error.message || 'Resend send failed');
   }
 }
 

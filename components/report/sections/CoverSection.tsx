@@ -1,5 +1,7 @@
 import { ColorChip } from '@/components/report/components/ColorChip';
 import type { ReportData } from '@/types/report';
+import { TYPE_DISPLAY } from '@/lib/colorData';
+import type { PersonalColorType } from '@/types';
 
 interface CoverSectionProps {
   data: ReportData;
@@ -22,7 +24,7 @@ export function CoverSection({ data, customerName }: CoverSectionProps) {
 
       {/* 이름 + 타이틀 */}
       <h1 className="mb-1 text-3xl font-black text-gray-900 dark:text-white sm:text-4xl">
-        {customerName}님의
+        {customerName}&apos;s
       </h1>
       <h1 className="mb-6 text-3xl font-black text-gray-900 dark:text-white sm:text-4xl">
         Personal Color
@@ -35,7 +37,7 @@ export function CoverSection({ data, customerName }: CoverSectionProps) {
           className="text-4xl font-black sm:text-5xl"
           style={{ color: accent }}
         >
-          {meta.typeNameKr}
+          {TYPE_DISPLAY[meta.typeNameKr as PersonalColorType] ?? meta.typeName}
         </p>
         <p className="mt-2 text-sm text-gray-400 dark:text-gray-500">{meta.toneStrength}</p>
       </div>

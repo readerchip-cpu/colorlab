@@ -13,7 +13,7 @@ interface Props {
 
 export default function HairFashionSeasonPage({ data, accent, customerName }: Props) {
   const { hair, fashion, palette, seasonalStyling } = data;
-  const name = customerName || '고객';
+  const name = customerName || 'you';
   const bestColors = palette.best;
   const avoidList = (hair.avoid ?? []).slice(0, 4);
 
@@ -26,10 +26,10 @@ export default function HairFashionSeasonPage({ data, accent, customerName }: Pr
   return (
     <Page size="A4" style={S.page}>
       <View wrap={false} style={{ flex: 1 }}>
-        <PageHeader label="헤어 & 패션 & 시즌 스타일링" page={5} />
+        <PageHeader label="Hair, Fashion & Seasonal Styling" page={5} />
 
         {/* 09. 헤어 컬러 */}
-        <SectionHead num="09" title={`${name}님께 어울리는 헤어 컬러`} accent={accent} />
+        <SectionHead num="09" title={`Hair colors that suit ${name}`} accent={accent} />
 
         <View style={{ flexDirection: 'row', gap: 8, marginBottom: 6 }}>
           {hair.recommended.map(({ name: hName, description }) => (
@@ -68,7 +68,7 @@ export default function HairFashionSeasonPage({ data, accent, customerName }: Pr
         <View style={S.sectionDivider} />
 
         {/* 10. 패션 컬러 */}
-        <SectionHead num="10" title={`${name}님의 패션 컬러`} accent={accent} />
+        <SectionHead num="10" title={`Fashion colors for ${name}`} accent={accent} />
 
         <View style={{ flexDirection: 'row', gap: 8, marginBottom: 6 }}>
           {colorGroups.map(({ label, val, colors }) => (
@@ -103,7 +103,7 @@ export default function HairFashionSeasonPage({ data, accent, customerName }: Pr
         <View style={S.sectionDivider} />
 
         {/* 11. 시즌별 스타일링 — 2×2 카드 */}
-        <SectionHead num="11" title={`${name}님의 시즌별 스타일링`} accent={accent} />
+        <SectionHead num="11" title={`Styling through the seasons`} accent={accent} />
 
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
           {SEASON_TEXT_META.map(({ key, color, label, labelKo }) => {

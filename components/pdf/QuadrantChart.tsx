@@ -28,26 +28,26 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
 
   return (
     <View>
-      {/* 상단 축 라벨 — LIGHT (밝은 명도) */}
+      {/* 상단 축 라벨 — LIGHT (Light) */}
       <View style={{ alignItems: 'center', marginBottom: 5 }}>
         <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
           LIGHT
         </Text>
         <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
-          밝은 명도
+          Light
         </Text>
       </View>
 
       {/* 차트 행 — 좌우 라벨 + SVG */}
       <View style={{ flexDirection: 'row', alignItems: 'center' }}>
 
-        {/* 좌측 축 라벨 — WARM (따뜻한 색조) */}
+        {/* 좌측 축 라벨 — WARM (Warm) */}
         <View style={{ width: 38, alignItems: 'center', justifyContent: 'center' }}>
           <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
             WARM
           </Text>
           <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
-            따뜻한 색조
+            Warm
           </Text>
         </View>
 
@@ -99,24 +99,24 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
           <Circle cx={dotX} cy={dotY} r={2} fill="white" />
         </Svg>
 
-        {/* 우측 축 라벨 — COOL (차가운 색조) */}
+        {/* 우측 축 라벨 — COOL (Cool) */}
         <View style={{ width: 38, alignItems: 'center', justifyContent: 'center' }}>
           <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
             COOL
           </Text>
           <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
-            차가운 색조
+            Cool
           </Text>
         </View>
       </View>
 
-      {/* 하단 축 라벨 — DEEP (깊은 명도) */}
+      {/* 하단 축 라벨 — DEEP (Deep) */}
       <View style={{ alignItems: 'center', marginTop: 5 }}>
         <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
           DEEP
         </Text>
         <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
-          깊은 명도
+          Deep
         </Text>
       </View>
     </View>

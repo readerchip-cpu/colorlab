@@ -9,7 +9,7 @@ export default function ColorPalette({ palette, blurHex = false }: Props) {
   return (
     <section className="mx-auto max-w-xl px-5 py-8">
       <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500">
-        베스트 컬러
+        Best colors
       </p>
       <div className="flex justify-center gap-8">
         {palette.map((swatch) => (

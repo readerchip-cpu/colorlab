@@ -2,6 +2,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import type { PersonalColorType, TestAnswers } from '@/types';
 import { getProductsByType, type CosmeticProduct } from '@/lib/data/cosmetics';
 import { getCelebritiesByType } from '@/lib/data/celebrities';
+import { TYPE_EN } from '@/lib/colorData';
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
@@ -22,7 +23,7 @@ const FALLBACK = {
 function extractText(response: Anthropic.Beta.BetaMessage, label: string): string {
   if (response.stop_reason === 'refusal') {
     console.error(`[Claude/${label}] refusal:`, response.stop_details);
-    throw new Error('AI 가 요청을 거절했습니다.');
+    throw new Error('The analysis could not be generated for this request.');
   }
   return response.content
     .filter((b): b is Anthropic.Beta.BetaTextBlock => b.type === 'text')
@@ -31,57 +32,63 @@ function extractText(response: Anthropic.Beta.BetaMessage, label: string): strin
     .trim();
 }
 
-// ── 내부 응답 코드 → 한국어 레이블 ────────────────────────────
+// ── 내부 응답 코드 → 영어 레이블 (영어판 2026-12-16) ─────────
 
 const ANSWER_LABELS: Record<string, string> = {
-  burn_red: '금방 빨개졌다가 다시 하얘짐',
-  tan_dark: '까맣게 잘 타고 잘 안 돌아옴',
-  gradual_tan: '조금 붉어지다가 서서히 탐',
-  no_change: '거의 변화 없음',
-  blue_purple: '파란빛·보라빛이 강함',
-  green: '초록빛이 강함',
-  mix: '파란빛과 초록빛이 섞여 있음',
-  varies: '빛에 따라 달라 보임',
-  redness: '붉은기·홍조가 잘 올라옴',
-  dull_yellow: '칙칙하고 노란빛이 돎',
-  dark_circles: '다크서클이 심함',
-  none: '특별한 피부 고민 없음',
-  black_sharp: '진한 검정·테두리 선명',
-  dark_brown: '짙은 갈색·테두리 약간',
-  light_brown: '밝은 갈색·테두리 흐림',
-  golden_olive: '황갈색이나 올리브빛',
-  blue_black: '블루블랙·아주 진한 검정',
-  natural_black: '자연스러운 검정',
-  brown_black: '약간 갈빛이 도는 검정',
-  brown_light: '자연갈색 또는 밝은 갈색',
-  gold: '골드가 잘 어울림',
-  silver: '실버가 잘 어울림',
-  both: '골드·실버 비슷함',
-  no_jewelry: '주얼리를 잘 안 함',
-  warm_colors: '따뜻한 색(코랄·오렌지·카멜·머스타드)',
-  cool_colors: '차가운 색(라벤더·로즈·민트·아이시핑크)',
-  deep_colors: '깊은 색(버건디·네이비·올리브·초콜릿)',
-  bright_vivid: '밝고 선명한 색(빨강·로열블루·에메랄드)',
-  pink_rose: '핑크·로즈 계열',
-  yellow_beige: '옐로·베이지 계열',
-  neutral_shade: '뉴트럴(중간)',
-  no_foundation: '파운데이션 미사용',
-  looks_bad: '예쁜데 나한테만 안 어울림',
-  achromatic_only: '항상 무채색만 고르게 됨',
-  looks_floating: '색을 입으면 얼굴이 떠 보임',
-  cant_pull_trend: '트렌드 컬러 소화 어려움',
-  pure_soft: '청순하다·부드럽다는 말을 들음',
-  chic_urban: '세련됐다·도시적이라는 말을 들음',
-  warm_friendly: '따뜻하다·친근하다는 말을 들음',
-  strong_unique: '강렬하다·개성 있다는 말을 들음',
-  unknown: '잘 모르겠음',
+  burn_red: 'turns red quickly, then back to pale',
+  tan_dark: 'tans deeply, tan lasts',
+  gradual_tan: 'slightly red, then tans gradually',
+  no_change: 'hardly any change',
+  blue_purple: 'mostly blue/purple',
+  green: 'mostly green',
+  mix: 'mix of blue and green',
+  varies: 'looks different by light',
+  redness: 'redness/flushing',
+  dull_yellow: 'dull, yellowish',
+  dark_circles: 'noticeable dark circles',
+  none: 'no particular skin concerns',
+  black_sharp: 'very dark brown/black, crisp limbal ring',
+  dark_brown: 'dark brown, faint ring',
+  light_brown: 'light brown, soft edges',
+  golden_olive: 'amber/golden brown/olive',
+  green_hazel: 'green or hazel',
+  blue_gray: 'blue or gray',
+  blue_black: 'blue-black, very deep black',
+  natural_black: 'natural black',
+  brown_black: 'black with a hint of brown',
+  brown_light: 'medium or light brown',
+  golden_blonde: 'golden/honey blonde',
+  ash_blonde: 'ash/platinum blonde',
+  red_auburn: 'red/auburn',
+  gold: 'gold suits better',
+  silver: 'silver suits better',
+  both: 'gold and silver about the same',
+  no_jewelry: "doesn't wear much jewelry",
+  warm_colors: 'warm colors (coral, orange, camel, mustard)',
+  cool_colors: 'cool colors (lavender, rose, mint, icy pink)',
+  deep_colors: 'deep colors (burgundy, navy, olive, chocolate)',
+  bright_vivid: 'bright vivid colors (red, royal blue, emerald)',
+  pink_rose: 'pink/rose shades',
+  yellow_beige: 'yellow/beige shades',
+  neutral: 'neutral shades',
+  neutral_shade: 'neutral shades',
+  no_foundation: "doesn't wear foundation",
+  looks_bad: 'colors look great on others but not on me',
+  achromatic_only: 'always picks black/white/gray',
+  looks_floating: 'some colors make the face look washed out',
+  cant_pull_trend: "can't pull off trend colors",
+  pure_soft: 'described as soft, sweet, delicate',
+  chic_urban: 'described as chic, polished, urban',
+  warm_friendly: 'described as warm, friendly',
+  strong_unique: 'described as striking, bold',
+  unknown: 'not sure',
 };
 
 const Q_KEYS = ['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8', 'Q9', 'Q10'] as const;
 const Q_NAMES = [
-  'Q1 햇볕 반응', 'Q2 혈관색', 'Q3 피부 고민', 'Q4 눈동자',
-  'Q5 머리색', 'Q6 주얼리', 'Q7 어울리는 색', 'Q8 파운데이션',
-  'Q9 컬러 고민', 'Q10 주변 평가',
+  'Q1 sun reaction', 'Q2 wrist veins', 'Q3 skin concerns', 'Q4 eye color',
+  'Q5 natural hair color', 'Q6 jewelry', 'Q7 colors that feel natural', 'Q8 foundation shade',
+  'Q9 color struggles', 'Q10 how others describe them',
 ];
 
 function formatAnswers(answers: TestAnswers): string {
@@ -96,80 +103,73 @@ function formatAnswers(answers: TestAnswers): string {
     .join('\n');
 }
 
-// ── 공통 학술 시스템 프롬프트 ─────────────────────────────────
+// ── 공통 시스템 프롬프트 (영어판) ──────────────────────────────
+// 지어낸 자격(공인·경력 연수)은 넣지 않는다 — 미국 FTC 기준.
 
-const ACADEMIC_SYSTEM = `당신은 한국 퍼스널컬러 학회 기반의 공인 전문 분석가입니다.
-색채과학 학위와 10년 이상의 임상 진단 경험을 보유하고 있으며,
-매거진 컬러 칼럼니스트로도 활동 중입니다.
+const ACADEMIC_SYSTEM = `You write personal color analysis reports in the Korean 8-season method
+(Light/Bright Spring, Light/Muted Summer, Muted/Deep Autumn, Bright/Deep Winter).
+You are an AI. Never claim credentials, years of experience, certifications, or that a human reviewed the result.
 
-■ 반드시 사용해야 할 학술 용어
+■ Color vocabulary to use accurately
+1. The attributes of color
+   - Hue: warm yellow-red vs cool pink-blue
+   - Value: lightness — Light / Medium / Deep
+   - Chroma: saturation — Bright / Muted / Soft
+   - Clarity: clear vs muted (how clean or dusty a color looks)
+2. Undertone (base)
+   - Yellow Base (warm undertone), Pink Base (cool undertone), Neutral Base (both)
+3. Tone words: Pale, Light, Bright, Vivid, Strong, Deep, Dark, Soft, Muted
+4. Contrast level
+   - High Contrast: big value difference between skin and eyes/hair
+   - Medium Contrast / Low Contrast
+5. Quadrant (Warm–Cool × Light–Deep)
+   - Spring Light/Bright: Warm × Light
+   - Summer Light/Muted: Cool × Light–Medium
+   - Autumn Muted/Deep: Warm × Medium–Deep
+   - Winter Bright/Deep: Cool × Medium–Deep
 
-1. 색의 4속성
-   - 색상(Hue): 색의 종류 — Warm Yellow-Red / Cool Pink-Blue 등으로 표현
-   - 명도(Value): 색의 밝고 어두운 정도 — Light / Medium / Deep
-   - 채도(Chroma): 색의 선명하고 탁한 정도 — Bright / Muted / Soft
-   - 청탁(Clear/Mute): 색의 투명감·선명도 — Clear(맑음) / Muted(탁함)
-
-2. 베이스 톤
-   - Yellow Base (웜 베이스): 피부에 황색 기운이 도는 웜톤
-   - Pink Base (쿨 베이스): 피부에 분홍·붉은 기운이 도는 쿨톤
-   - Neutral Base: 두 기운이 혼재하는 중립형
-
-3. 톤(Tone) 분류
-   - Pale, Light, Bright, Vivid, Strong, Deep, Dark, Soft, Muted
-
-4. 컨트라스트 레벨
-   - High Contrast: 피부와 눈·머리 간 명도(Value) 차이가 큰 유형
-   - Medium Contrast: 중간 수준의 대비감
-   - Low Contrast: 전반적으로 유사한 명도 분포
-
-5. 4분면 좌표 (Warm–Cool 축 × Light–Deep 축)
-   - 봄 라이트/브라이트: Warm × Light
-   - 여름 라이트/뮤트: Cool × Light~Medium
-   - 가을 뮤트/딥: Warm × Medium~Deep
-   - 겨울 브라이트/딥: Cool × Medium~Deep
-
-■ 문체 원칙
-- 학술 용어 첫 등장 시 반드시 괄호 안에 설명 추가
-  예) "명도(Value, 색의 밝기)", "채도(Chroma, 색의 선명도)"
-- 매거진 컬러 칼럼 스타일: 전문적이면서도 읽기 쉽고 부드러운 문체
-- "~입니다" 정중체 사용, 친근한 2인칭 "당신"으로 호칭
-- 고객의 개성과 자존감을 존중하는 표현
-- 수치와 근거는 반드시 색채 이론에 기반하여 제시
-- 한국어로만 작성`;
+■ Writing style
+- Explain a technical term briefly the first time, e.g. "value (how light or dark a color is)".
+- Magazine color-column voice: expert but easy to read, warm, encouraging. Speak to the reader as "you".
+- Respect every skin tone, ethnicity and age. Never imply any skin tone is better or worse.
+- Ground claims in color theory; no medical or dermatological claims.
+- Plain US English only. No Korean text in the output.
+- If information is uncertain (no photo, many "not sure" answers), say so gently instead of sounding certain.`;
 
 // ── 유명인 후보풀 (DB에서 동적 생성) ────────────────────────
 
 function buildCelebrityPoolText(colorType: PersonalColorType): string {
   const pool = getCelebritiesByType(colorType);
-  if (pool.length === 0) return '■ 유명인 후보풀: 한국에서 인지도 높은 적절한 인물을 직접 추천하세요.';
+  if (pool.length === 0) return '■ Celebrity pool: none available. Return an empty "celebrities" array.';
   const lines = pool
     .map(c => `  { "id": "${c.id}", "name": "${c.name}", "profession": "${c.profession}" }`)
     .join('\n');
-  return `■ 유명인 후보풀 (반드시 아래 목록에서만 선택, id 값은 그대로 사용):\n${lines}`;
+  return `■ Celebrity pool (choose ONLY from this list; copy id, name, profession exactly):\n${lines}`;
 }
 
 // 사용자별 개인화 지침 (이름 포함 → 캐시 불가)
 function buildPersonalizationInstructions(name: string): string {
-  const n = name || '고객';
-  return `■ 개인화 리포트 지침 — 반드시 준수
+  const n = name || 'there';
+  return `■ Personalization — required
 
-이 리포트는 "${n}"님께 보내는 개인 맞춤 분석 보고서입니다.
+This report is written for "${n}".
 
-호칭 규칙:
-- 모든 섹션에서 "${n}님은~", "${n}님께~" 형식을 자연스럽게 사용하세요
-- 일방적 정보 전달이 아닌, 내담자에게 직접 말하는 따뜻한 어조
-- Q11 고민에 대한 답변은 특별히 공감적이고 따뜻하게
+Addressing:
+- Use the name naturally now and then ("${n}, your…"); otherwise speak to "you". Don't overuse it.
+- Talk to the reader directly in a warm tone, not like a textbook.
+- Answer their own question (customAdvice) with extra empathy.
 
-유명인 추천 기준:
-- 후보풀에 제공된 인물만 사용, id 값은 반드시 그대로 출력
-- 4~5명 추천, 각각 왜 같은 톤인지 짧게 설명
-- signatureColors는 그 인물이 자주 입는 톤의 색상 hex 2~3개
+Celebrities:
+- Use only people from the pool; output their id exactly.
+- Pick 4–5, each with a short reason why they share this palette (tone, value, overall mood).
+- These are style references only — never say the reader looks like them.
+- signatureColors: 2–3 hex colors of tones that person often wears.
 
-사진 분석 지침 (사진이 제공된 경우):
-- personalIntro.photoImpression에 피부 밝기·톤, 분위기, 어울리는 메이크업 스타일을 구체적으로 서술
-- 분석 데이터(quadrant, fourAttributes)에도 사진 관찰 결과를 반영
-- "${n}님의 사진에서 느껴지는..." 형식으로 직접 언급`;
+Photo (if provided):
+- In personalIntro.photoImpression describe skin lightness and undertone, overall mood, and makeup styles that would suit.
+- Reflect what you observed in the analysis data (quadrant, fourAttributes).
+- Mention lighting limits if the photo looks warm/cool-cast, too dark, or overexposed.
+- Refer to it as "In your photo, …".`;
 }
 
 // ── 1. 무료 결과 — 서사형 2~3문장 ────────────────────────────
@@ -193,18 +193,18 @@ export async function generateFreeResult(
     messages: [
       {
         role: 'user',
-        content: `응답자의 퍼스널컬러 타입은 **${colorType}**입니다.
+        content: `This person's personal color type is **${TYPE_EN[colorType]}**.
 
-테스트 응답:
+Quiz answers:
 ${formatAnswers(answers)}
 
-이 분에게 전달할 서사형 설명을 2~3문장으로 작성해주세요.
+Write a 2–3 sentence story-style description for them.
 
-조건:
-- 공감, 발견의 감정을 자극하는 문체
-- 예시 톤: "지금까지 고른 색들이 틀렸던 게 아니에요. 단지 당신의 색이 아니었을 뿐이에요."
-- 반드시 200자 이내
-- 순수 텍스트만 출력 (제목·마크다운·따옴표 없이)`,
+Requirements:
+- Evoke a sense of recognition and discovery.
+- Example tone: "The colors you picked weren't wrong. They just weren't yours."
+- Under 300 characters.
+- Plain text only (no title, markdown or quotation marks).`,
       },
     ],
   });
@@ -424,7 +424,8 @@ export async function generateReportData(
 ): Promise<ReportData> {
   const today = new Date().toISOString().slice(0, 10);
   const reportId = `CL-${Date.now().toString(36).toUpperCase()}`;
-  const name = customerName?.trim() || '고객';
+  const name = customerName?.trim() || '';
+  const typeEn = TYPE_EN[colorType];
 
   // ⭐ DB에서 실제 제품 사전 로드 — AI가 생성하지 않음
   const realProducts = {
@@ -435,93 +436,96 @@ export async function generateReportData(
   };
 
   const photoInstruction = imageBase64
-    ? `첨부 사진에서 ${name}님의 피부 색상(Hue)·명도(Value)·채도(Chroma)·분위기를 분석하여 personalIntro.photoImpression 및 분석 데이터에 반영하세요.`
-    : '';
+    ? `A photo is attached. Analyze the skin's hue, value, chroma and overall mood, and reflect it in personalIntro.photoImpression and the analysis data.`
+    : 'No photo was provided. Base everything on the quiz answers and say so in personalIntro.photoImpression.';
 
   const customAdviceInstruction = freeConcern
-    ? `"customAdvice" 필드를 반드시 포함하세요.
-고민: "${freeConcern}"
-- 퍼스널컬러·뷰티·패션·메이크업 관련 → isRelated: true, answer에 전문 조언 작성
-- 관련 없는 경우 → isRelated: false, answer: "해당 질문에는 답변이 불가합니다"`
-    : '"customAdvice" 필드는 생략하세요.';
+    ? `Include the "customAdvice" field.
+Their question: "${freeConcern}"
+- If it's about personal color, beauty, fashion or makeup → isRelated: true, and write helpful advice in "answer".
+- Otherwise → isRelated: false, answer: "Sorry, we can only answer questions about color, makeup and style."`
+    : 'Omit the "customAdvice" field.';
 
-  const prompt = `⚠️ 출력 규칙 (반드시 준수):
-1. 순수 JSON만 출력하세요. 첫 글자 '{', 마지막 글자 '}'.
-2. 마크다운 코드블록(\`\`\`json 등), 설명 텍스트, 주석 절대 포함 금지.
-3. makeup의 lipstick·foundation·eyeshadow·blusher는 반드시 빈 배열 []로 두세요.
-4. celebrities는 4~5명, 각각 signatureColors(hex 2~3개)를 반드시 포함하세요.
-5. JSON.parse()로 파싱 가능한 완전한 JSON이어야 합니다.
+  const who = name ? `${name}` : 'the reader';
 
-내담자: ${name}님 | 퍼스널컬러 타입: ${colorType}
+  const prompt = `⚠️ Output rules (must follow):
+1. Output pure JSON only. First character '{', last character '}'.
+2. No markdown code fences, no explanations, no comments.
+3. makeup.lipstick, foundation, eyeshadow and blusher must be empty arrays [].
+4. celebrities: 4–5 people, each with signatureColors (2–3 hex).
+5. It must parse with JSON.parse().
+6. All text values in plain US English.
+
+Reader: ${who} | Personal color type: ${typeEn}
 ${photoInstruction}
-테스트 응답:
+Quiz answers:
 ${formatAnswers(answers)}
 
 ${customAdviceInstruction}
 
-아래 JSON 구조를 정확히 따르는 퍼스널컬러 분석 데이터를 생성하세요.
-hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요.
-모든 텍스트 필드에서 "${name}님" 호칭을 자연스럽게 사용하세요.
-학술 용어(색의 4속성, Yellow/Pink/Neutral Base, Contrast 레벨)를 정확히 사용하세요.
+Generate personal color analysis data that follows this JSON structure exactly.
+Hex values must be real '#RRGGBB' codes. Color names in English (e.g. "Peach Beige", "Dusty Rose").
+${name ? `Address ${name} by name naturally in a few fields, otherwise use "you".` : 'Address the reader as "you".'}
+Use the color terms (hue/value/chroma/clarity, Yellow/Pink/Neutral Base, contrast level) accurately.
 
 {
   "meta": {
-    "typeName": "영문 타입명 (예: Spring Light)",
+    "typeName": "${typeEn}",
     "typeNameKr": "${colorType}",
-    "toneStrength": "톤 강도 설명 (예: Soft Light tendency, Yellow Base 경향)",
+    "toneStrength": "short description of tone strength (e.g. Soft Light tendency, leans Yellow Base)",
     "analysisDate": "${today}",
     "reportId": "${reportId}",
     "customerName": "${name}"
   },
   "personalIntro": {
-    "greeting": "${name}님께 건네는 따뜻한 첫 인사 (1~2문장)",
+    "greeting": "a warm opening line (1–2 sentences)",
     "colorTypeDescription": {
-      "summary": "${colorType}의 본질을 한 줄로 압축 — 타입명 포함. 예: '봄 라이트 — 따뜻하고 부드러운 옐로우 베이스의 라이트 톤'",
+      "summary": "the essence of ${typeEn} in one line, including the type name. e.g. 'Light Spring — a warm, soft, light palette with a yellow undertone'",
       "characteristics": [
-        "색의 4속성 기반 핵심 특징 1 (30자 이내) — Hue 관점. 예: '옐로우 베이스의 따뜻한 색감 (Warm Hue)'",
-        "핵심 특징 2 — Value 관점. 예: '밝고 환한 높은 명도 (High Value)'",
-        "핵심 특징 3 — Chroma·Clarity 관점. 예: '부드러운 채도의 깨끗한 색조 (Soft Chroma · Clear)'"
+        "key trait 1 (under 50 characters), hue angle. e.g. 'Warm, golden undertone (Warm Hue)'",
+        "key trait 2, value angle. e.g. 'Light, bright colors (High Value)'",
+        "key trait 3, chroma/clarity angle. e.g. 'Soft yet clean colors (Soft Chroma · Clear)'"
       ],
-      "bestFor": "이 톤이 살려주는 인상·매력 한 줄. 예: '맑고 화사한 인상과 부드러운 매력을 자연스럽게 살려줍니다'"
+      "bestFor": "the impression this palette brings out, one line"
     },
-    "photoImpression": "${name}님 사진에서 받은 첫인상 — 피부 밝기·톤, 전체적 분위기, 어울리는 메이크업 스타일 (2~3문장, 사진 없으면 테스트 응답 기반으로 작성)",
-    "keyFinding": "가장 중요한 발견 한 문장 (예: '${name}님은 Yellow Base의 맑고 투명한 Clear 타입입니다.')"
+    "photoImpression": "first impression from the photo — skin lightness/undertone, overall mood, makeup styles that suit (2–3 sentences; if no photo, base it on the quiz and say so)",
+    "keyFinding": "the single most important finding in one sentence"
   },
   "celebrities": [
     {
-      "id": "후보풀에서 제공된 id 값 그대로",
-      "name": "후보풀에서 제공된 name 값 그대로",
-      "profession": "후보풀에서 제공된 profession 값 그대로",
+      "id": "id from the pool, exactly",
+      "name": "name from the pool, exactly",
+      "profession": "profession from the pool, exactly",
       "signatureColors": ["#RRGGBB", "#RRGGBB", "#RRGGBB"],
-      "similarity": "${name}님과 같은 타입인 이유 — 톤·명도·분위기 관점으로 설명",
-      "iconicLook": "이 인물의 트레이드마크 스타일 설명"
+      "similarity": "why they share this palette — tone, value, mood",
+      "iconicLook": "their signature style"
     },
-    (총 4~5명, 반드시 후보풀 목록 내에서만 선택)
+    (4–5 total, only from the pool)
   ],
   "analysis": {
-    "summary": "이 타입의 핵심 특징을 색의 4속성 관점에서 설명하는 2~3문장 요약",
+    "summary": "2–3 sentences on this type through the attributes of color",
     "quadrant": {
-      "warmCool": 0~100 사이 숫자 (0=매우 쿨, 100=매우 웜),
-      "lightDeep": 0~100 사이 숫자 (0=매우 라이트, 100=매우 딥)
+      "warmCool": number 0–100 (0 = very cool, 100 = very warm),
+      "lightDeep": number 0–100 (0 = very light, 100 = very deep)
     },
     "fourAttributes": {
-      "hue": "색상 특성 (예: Warm Yellow-Red)",
-      "value": "명도 특성 (예: Light to Medium)",
-      "chroma": "채도 특성 (예: Soft Muted)",
-      "clarity": "청탁 특성 (예: Clear tendency)"
+      "hue": "e.g. Warm Yellow-Red",
+      "value": "e.g. Light to Medium",
+      "chroma": "e.g. Soft Muted",
+      "clarity": "e.g. Clear tendency"
     },
-    "base": "Yellow Base / Pink Base / Neutral Base 중 하나",
-    "contrast": "High / Medium / Low Contrast 중 하나",
-    "keyInsight": "${name}님의 가장 핵심적인 컬러 특징 한 문장"
+    "base": "one of Yellow Base / Pink Base / Neutral Base",
+    "contrast": "one of High / Medium / Low Contrast",
+    "keyInsight": "the most important color trait in one sentence"
   },
   "palette": {
     "best": [
-      {"name": "색상명", "hex": "#RRGGBB"},
-      (총 8개)
+      {"name": "color name", "hex": "#RRGGBB"},
+      (8 total)
     ],
     "worst": [
-      {"name": "색상명", "hex": "#RRGGBB", "reason": "피부 톤에 맞지 않는 이유 (10자 이내)"},
-      (총 4개)
+      {"name": "color name", "hex": "#RRGGBB", "reason": "why it clashes (under 5 words)"},
+      (4 total)
     ]
   },
   "makeup": {
@@ -530,65 +534,65 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
     "eyeshadow": [],
     "blusher": [],
     "tips": [
-      "${name}님께 맞는 베이스 메이크업 팁 (1문장)",
-      "립 컬러 선택 팁 (1문장)",
-      "아이 메이크업 팁 (1문장)",
-      "블러셔 팁 (1문장)",
-      "전체 메이크업 마무리 팁 (1문장)"
+      "base makeup tip (1 sentence)",
+      "lip color tip (1 sentence)",
+      "eye makeup tip (1 sentence)",
+      "blush tip (1 sentence)",
+      "finishing tip (1 sentence)"
     ]
   },
 
-⚠️ 절대 금지: lipstick·foundation·eyeshadow·blusher 배열에 어떤 제품도 추가하지 마세요.
-브랜드명·제품명·호수·가격을 절대 생성하지 마세요.
-4개 배열은 반드시 빈 배열([])로 출력하세요. 제품 데이터는 백엔드 DB로 자동 교체됩니다.
+⚠️ Never put any product in lipstick/foundation/eyeshadow/blusher.
+Never generate brand names, product names, shade numbers or prices.
+Those four arrays must be []. Real products are filled in from our database afterwards.
   "hair": {
     "recommended": [
-      {"name": "헤어 컬러명", "description": "톤 설명"},
-      (총 3개)
+      {"name": "hair color name", "description": "tone description"},
+      (3 total)
     ],
     "avoid": [
-      {"name": "피해야 할 헤어 컬러명", "reason": "피해야 하는 이유"},
-      (총 2개)
+      {"name": "hair color to avoid", "reason": "why"},
+      (2 total)
     ]
   },
   "fashion": {
-    "main": ["메인 컬러 추천 (2~3개)"],
-    "sub": ["서브 컬러 추천 (2~3개)"],
-    "accent": ["포인트 컬러 추천 (1~2개)"],
-    "tips": ["코디 팁 (3~5개)"]
+    "main": ["main colors (2–3)"],
+    "sub": ["secondary colors (2–3)"],
+    "accent": ["accent colors (1–2)"],
+    "tips": ["outfit tips (3–5)"]
   },
   "seasonalStyling": {
     "spring": {
-      "title": "봄 룩 제목 (예: '산뜻한 데이트 룩')",
-      "description": "${name}님의 봄 스타일링 제안 — 2~3문장으로 구체적인 코디 방법 설명",
+      "title": "spring look title (e.g. 'Fresh Date-Night Look')",
+      "description": "spring styling suggestion — 2–3 sentences with concrete outfit ideas",
       "mustHaves": [
-        {"icon": "이모지", "label": "필수 아이템 1"},
-        {"icon": "이모지", "label": "필수 아이템 2"},
-        {"icon": "이모지", "label": "필수 아이템 3"}
+        {"icon": "emoji", "label": "must-have item 1"},
+        {"icon": "emoji", "label": "must-have item 2"},
+        {"icon": "emoji", "label": "must-have item 3"}
       ],
       "colors": [
-        {"name": "컬러명", "hex": "#RRGGBB"},
-        {"name": "컬러명", "hex": "#RRGGBB"},
-        {"name": "컬러명", "hex": "#RRGGBB"}
+        {"name": "color name", "hex": "#RRGGBB"},
+        {"name": "color name", "hex": "#RRGGBB"},
+        {"name": "color name", "hex": "#RRGGBB"}
       ]
     },
     "summer": {
-      "title": "여름 룩 제목",
-      "description": "${name}님의 여름 스타일링 제안 — 2~3문장",
-      "mustHaves": [{"icon": "이모지", "label": "아이템"}],
-      "colors": [{"name": "컬러명", "hex": "#RRGGBB"}]
+      "title": "summer look title",
+      "description": "summer styling suggestion — 2–3 sentences",
+      "mustHaves": [{"icon": "emoji", "label": "item"}],
+      "colors": [{"name": "color name", "hex": "#RRGGBB"}]
     },
     "fall": {
-      "title": "가을 룩 제목",
-      "description": "${name}님의 가을 스타일링 제안 — 2~3문장",
-      "mustHaves": [{"icon": "이모지", "label": "아이템"}],
-      "colors": [{"name": "컬러명", "hex": "#RRGGBB"}]
+      "title": "fall look title",
+      "description": "fall styling suggestion — 2–3 sentences",
+      "mustHaves": [{"icon": "emoji", "label": "item"}],
+      "colors": [{"name": "color name", "hex": "#RRGGBB"}]
     },
     "winter": {
-      "title": "겨울 룩 제목",
-      "description": "${name}님의 겨울 스타일링 제안 — 2~3문장",
-      "mustHaves": [{"icon": "이모지", "label": "아이템"}],
-      "colors": [{"name": "컬러명", "hex": "#RRGGBB"}]
+      "title": "winter look title",
+      "description": "winter styling suggestion — 2–3 sentences",
+      "mustHaves": [{"icon": "emoji", "label": "item"}],
+      "colors": [{"name": "color name", "hex": "#RRGGBB"}]
     }
   }
 }`;
@@ -629,7 +633,7 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
 
   if (response.stop_reason === 'max_tokens') {
     console.error(`[Claude/reportData] ⚠️ 응답이 max_tokens 한계로 잘렸습니다 (output: ${response.usage?.output_tokens}tok)`);
-    throw new Error('리포트 JSON이 토큰 한계로 잘렸습니다. max_tokens를 늘려주세요.');
+    throw new Error('Report JSON was cut off at the max_tokens limit.');
   }
 
   // JSON 추출 — 마크다운 코드블록이 포함된 경우 처리
@@ -648,7 +652,7 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
 
   if (!jsonText.startsWith('{') || !jsonText.endsWith('}')) {
     console.error('[generateReportData] JSON 형식 아님:', jsonText.substring(0, 200));
-    throw new Error('Claude 응답이 JSON 형식이 아닙니다');
+    throw new Error('Claude response is not JSON');
   }
 
   let data: ReportData;
@@ -657,7 +661,7 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
   } catch (parseError) {
     console.error('[generateReportData] JSON 파싱 실패:', parseError);
     console.error('응답 일부:', jsonText.substring(0, 500));
-    throw new Error('Claude 응답 JSON 파싱 실패');
+    throw new Error('Failed to parse Claude JSON response');
   }
 
   // 필수 최상위 필드 검증
@@ -665,7 +669,7 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
   const missingFields = requiredFields.filter(f => !data[f]);
   if (missingFields.length > 0) {
     console.error(`[Claude/reportData] ⚠️ 누락 필드: ${missingFields.join(', ')} | 응답 길이: ${raw.length}자`);
-    throw new Error(`리포트 JSON 필드 누락: ${missingFields.join(', ')}`);
+    throw new Error(`Report JSON missing fields: ${missingFields.join(', ')}`);
   }
 
   // 안전장치: AI 생성 제품 무시, DB의 verified 제품만 사용

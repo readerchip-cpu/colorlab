@@ -1,8 +1,10 @@
 import Link from 'next/link';
 import { Camera, Palette, BookOpen, Star } from 'lucide-react';
-import { REVIEWS, REVIEW_AVERAGE, REVIEW_COUNT } from '@/lib/data/reviews';
+import { REVIEWS, REVIEW_AVERAGE, REVIEW_COUNT, REVIEW_LABEL } from '@/lib/data/reviews';
 import BusinessInfo from '@/components/BusinessInfo';
-import { TYPE_PALETTE } from '@/lib/colorData';
+import { TYPE_PALETTE, TYPE_EN, TONE_EN } from '@/lib/colorData';
+
+const PRICE_USD = process.env.NEXT_PUBLIC_PRICE_USD ?? '6.99';
 import type { PersonalColorType } from '@/types';
 
 // ────────────────────────────────────────────────────────────
@@ -12,20 +14,20 @@ import type { PersonalColorType } from '@/types';
 const FEATURES = [
   {
     icon: Camera,
-    title: 'AI 사진 분석',
-    desc: '셀카를 업로드하면 AI가 피부 톤·명도·채도를 직접 읽어 더 정확하게 진단해요.',
+    title: 'Selfie analysis',
+    desc: 'Upload a selfie and our AI reads your skin tone, value and chroma from the photo itself.',
     chip: 'bg-violet-100 text-violet-600',
   },
   {
     icon: Palette,
-    title: '8가지 세부 타입',
-    desc: '봄·여름·가을·겨울을 넘어 8가지 세부 타입으로 나만의 컬러를 정확히 짚어드려요.',
+    title: 'The Korean 8-season method',
+    desc: 'Beyond spring, summer, autumn and winter: 8 detailed types, the way Korean color studios do it.',
     chip: 'bg-pink-100 text-pink-600',
   },
   {
     icon: BookOpen,
-    title: '맞춤 컬러 가이드',
-    desc: '메이크업·헤어·패션까지 퍼스널컬러를 일상에 쓰는 모든 방법을 알려드려요.',
+    title: 'Your personal color guide',
+    desc: 'Makeup, hair and clothing: how to use your colors every day, with K-beauty product picks.',
     chip: 'bg-amber-100 text-amber-600',
   },
 ];
@@ -43,22 +45,22 @@ const SHOWCASE: ShowcaseItem[] = [
     type: '봄 브라이트',
     tone: '웜톤',
     gradient: 'from-rose-50 to-amber-50',
-    keywords: ['화사한', '생기있는', '봄처럼 싱그러운'],
-    desc: '따뜻하고 밝은 색이 얼굴을 환하게 빛내는 타입이에요.',
+    keywords: ['Radiant', 'Lively', 'Fresh'],
+    desc: 'Warm, bright colors make your face light up.',
   },
   {
     type: '여름 뮤트',
     tone: '쿨톤',
     gradient: 'from-sky-50 to-violet-50',
-    keywords: ['차분한', '세련된', '부드러운'],
-    desc: '뮤트한 쿨톤이 지적이고 우아한 분위기를 만드는 타입이에요.',
+    keywords: ['Calm', 'Refined', 'Soft'],
+    desc: 'Soft, muted cool colors give you a polished, elegant look.',
   },
   {
     type: '겨울 딥',
     tone: '쿨톤',
     gradient: 'from-indigo-50 to-slate-100',
-    keywords: ['강렬한', '시크한', '카리스마있는'],
-    desc: '깊고 선명한 색이 강렬한 인상을 극대화하는 타입이에요.',
+    keywords: ['Striking', 'Chic', 'Bold'],
+    desc: 'Deep, clear colors bring out your strongest look.',
   },
 ];
 
@@ -87,12 +89,12 @@ function ResultCardPreview() {
           {/* 카드 헤더 */}
           <div className="bg-gradient-to-r from-sky-50 to-violet-50 px-5 pt-5 pb-4 dark:bg-gray-900 dark:from-gray-900 dark:to-gray-900">
             <p className="mb-0.5 text-[10px] font-bold uppercase tracking-widest text-gray-400 dark:text-gray-500">
-              퍼스널컬러 분석 결과
+              Personal color result
             </p>
             <div className="flex items-center justify-between">
-              <h3 className="text-2xl font-black tracking-tight text-gray-900 dark:text-gray-100">여름 뮤트</h3>
+              <h3 className="text-2xl font-black tracking-tight text-gray-900 dark:text-gray-100">{TYPE_EN['여름 뮤트']}</h3>
               <span className="rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-700">
-                쿨톤
+                Cool
               </span>
             </div>
           </div>
@@ -113,20 +115,20 @@ function ResultCardPreview() {
           {/* AI 요약 */}
           <div className="border-t border-gray-50 px-5 py-4 dark:border-gray-700">
             <p className="text-xs leading-relaxed text-gray-600 dark:text-gray-400">
-              차분하고 세련된 느낌의 쿨톤 색상이 잘 어울려요. 라벤더, 로즈, 스틸 블루 계열이 당신의 매력을 극대화해요.
+              Calm, refined cool colors suit you best. Lavender, rose and steel blue bring out your best features.
             </p>
           </div>
 
           {/* 잠긴 섹션 힌트 */}
           <div className="flex items-center gap-2 border-t border-gray-50 bg-gray-50/80 px-5 py-3 dark:border-gray-700 dark:bg-gray-700/50">
             <span className="text-xs text-gray-400">🔒</span>
-            <span className="text-xs text-gray-400 dark:text-gray-500">메이크업 추천·헤어 가이드·패션 팁 포함</span>
+            <span className="text-xs text-gray-400 dark:text-gray-500">Includes makeup picks, hair guide and styling tips</span>
           </div>
         </div>
       </div>
 
       <p className="mt-4 text-center text-xs text-gray-400 dark:text-gray-500">
-        ↑ 진단 완료 후 이런 결과를 확인할 수 있어요
+        ↑ Sample result card
       </p>
     </div>
   );
@@ -148,43 +150,43 @@ export default function LandingPage() {
 
         <div className="relative mx-auto max-w-lg">
           <span className="mb-5 inline-block rounded-full border border-violet-200 bg-white/80 px-4 py-1.5 text-xs font-semibold text-violet-600 shadow-sm backdrop-blur-sm dark:border-violet-700 dark:bg-gray-800/80 dark:text-purple-400">
-            ✨ AI 퍼스널컬러 진단 서비스
+            ✨ Korean-style personal color analysis
           </span>
 
           <h1 className="mb-4 text-[2.6rem] font-black leading-[1.15] tracking-tight text-gray-900 dark:text-gray-100">
-            나에게 진짜 어울리는 색,
+            Find the colors that
             <br />
-            <span className="text-[#7C3AED]">지금 알아보세요</span>
+            <span className="text-[#7C3AED]">actually suit you</span>
           </h1>
 
           <p className="mb-8 text-base leading-relaxed text-gray-500 dark:text-gray-400">
-            화장 지울 필요 없어요
+            Start with a free 10-question quiz
             <br />
-            지금 셀카 1장으로 퍼스널컬러 진단
+            then one selfie for your full report
           </p>
 
           <Link
             href="/test"
             className="inline-block rounded-2xl bg-[#7C3AED] px-10 py-5 md:py-4 text-lg md:text-base font-bold text-white shadow-xl shadow-violet-300 transition-all hover:-translate-y-0.5 hover:shadow-violet-400 active:translate-y-0"
           >
-            무료 진단 시작하기 →
+            Take the free quiz →
           </Link>
 
           <div className="grid grid-cols-2 gap-2 mt-4 px-4 max-w-xs mx-auto">
             <span className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 text-xs font-medium rounded-full border border-purple-200 dark:border-purple-800">
-              💄 화장 OK
+              💄 Light makeup OK
             </span>
             <span className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 text-xs font-medium rounded-full border border-purple-200 dark:border-purple-800">
-              📸 셀카 1장
+              📸 One selfie
             </span>
             <span className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 text-xs font-medium rounded-full border border-purple-200 dark:border-purple-800">
-              🔒 AI만 분석
+              🔒 Analyzed by AI
             </span>
             <span className="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 text-xs font-medium rounded-full border border-purple-200 dark:border-purple-800">
-              ⚡ 즉시 삭제
+              ⚡ Photo not saved
             </span>
           </div>
-          <p className="text-xs text-gray-400 dark:text-gray-500 text-center mt-2">무료 진단 후 상세 리포트 ₩4,900</p>
+          <p className="text-xs text-gray-400 dark:text-gray-500 text-center mt-2">Free quiz · full report ${PRICE_USD}</p>
 
           {/* 결과 카드 미리보기 */}
           <ResultCardPreview />
@@ -198,7 +200,7 @@ export default function LandingPage() {
             Features
           </p>
           <h2 className="mb-10 text-center text-2xl font-black text-gray-900 dark:text-gray-100">
-            왜 컬러랩인가요?
+            Why ColorLab?
           </h2>
 
           <div className="space-y-4">
@@ -222,11 +224,11 @@ export default function LandingPage() {
         <div className="max-w-2xl mx-auto">
           <div className="text-center mb-10">
             <span className="inline-block px-3 py-1 bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 text-xs font-bold rounded-full mb-3">
-              💡 사진 업로드가 부담스러우셨나요?
+              💡 Unsure about uploading a photo?
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold dark:text-white leading-tight">
-              화장 지울 필요 없이<br />
-              정확하게 분석할 수 있어요
+              Here&apos;s exactly what<br />
+              happens to your photo
             </h2>
           </div>
 
@@ -234,9 +236,9 @@ export default function LandingPage() {
             <div className="flex items-start gap-3">
               <span className="text-2xl flex-shrink-0">💄</span>
               <div className="flex-1">
-                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">AI가 메이크업을 인식하고 보정 분석</p>
+                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">No need to remove your makeup</p>
                 <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                  립스틱·블러셔·아이섀도우 컬러를 자동으로 인식하고 본래 피부톤·언더톤을 추출해서 분석해요. 화장을 지우지 않아도 정확한 결과를 받을 수 있어요.
+                  Natural makeup is fine. Bold lip, blush or eyeshadow colors can skew the result, so keep them light if you can.
                 </p>
               </div>
             </div>
@@ -246,9 +248,9 @@ export default function LandingPage() {
             <div className="flex items-start gap-3">
               <span className="text-2xl flex-shrink-0">🔒</span>
               <div className="flex-1">
-                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">AI만 분석, 사람은 사진을 보지 않습니다</p>
+                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">Analyzed by AI, not viewed by people</p>
                 <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                  업로드한 사진은 AI가 자동 분석하며, 직원이나 다른 사람이 사진을 열어보지 않아요.
+                  Your photo is analyzed automatically by AI. Nobody on our team opens it.
                 </p>
               </div>
             </div>
@@ -258,9 +260,9 @@ export default function LandingPage() {
             <div className="flex items-start gap-3">
               <span className="text-2xl flex-shrink-0">⚡</span>
               <div className="flex-1">
-                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">분석 후 즉시 삭제, 저장되지 않습니다</p>
+                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">We don&apos;t save your photo</p>
                 <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                  분석이 완료되면 사진은 자동으로 삭제돼요. 서버에 보관되지 않고, 다시 사용되지도 않아요.
+                  Your photo is used only for your analysis. It isn&apos;t stored on our servers or reused.
                 </p>
               </div>
             </div>
@@ -270,9 +272,9 @@ export default function LandingPage() {
             <div className="flex items-start gap-3">
               <span className="text-2xl flex-shrink-0">📸</span>
               <div className="flex-1">
-                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">지금 바로 셀카 한 장이면 충분</p>
+                <p className="text-sm font-bold text-gray-900 dark:text-white mb-1">One selfie, taken right then</p>
                 <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                  미리 사진을 준비할 필요 없어요. 결제 후 사이트에서 바로 셀카를 찍어서 업로드하면 90초 안에 결과를 받아볼 수 있어요.
+                  No need to prepare a photo. After checkout, take a selfie on the site and your report is ready in about 1–2 minutes.
                 </p>
               </div>
             </div>
@@ -287,10 +289,10 @@ export default function LandingPage() {
             Result Preview
           </p>
           <h2 className="mb-2 text-center text-2xl font-black text-gray-900 dark:text-gray-100">
-            어떤 결과가 나올까요?
+            What will my result look like?
           </h2>
           <p className="mb-10 text-center text-sm text-gray-400 dark:text-gray-500">
-            8가지 타입 중 나의 타입을 정확하게 진단해드려요
+            You&apos;ll get one of 8 types. Here are three of them.
           </p>
 
           <div className="space-y-4">
@@ -302,7 +304,7 @@ export default function LandingPage() {
                   className={`overflow-hidden rounded-3xl bg-gradient-to-br ${item.gradient} dark:bg-gray-800 dark:from-gray-800 dark:to-gray-800 p-5`}
                 >
                   <div className="mb-3 flex items-center gap-2.5">
-                    <h3 className="text-xl font-black text-gray-900 dark:text-gray-100">{item.type}</h3>
+                    <h3 className="text-xl font-black text-gray-900 dark:text-gray-100">{TYPE_EN[item.type]}</h3>
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
                         item.tone === '웜톤'
@@ -310,7 +312,7 @@ export default function LandingPage() {
                           : 'bg-indigo-100 text-indigo-700'
                       }`}
                     >
-                      {item.tone}
+                      {TONE_EN[item.tone]}
                     </span>
                   </div>
 
@@ -352,7 +354,7 @@ export default function LandingPage() {
             Reviews
           </p>
           <h2 className="mb-10 text-center text-2xl font-black text-gray-900 dark:text-gray-100">
-            실제 이용 후기
+            Reviews from our Korean customers
           </h2>
 
           <div className="space-y-3">
@@ -368,13 +370,8 @@ export default function LandingPage() {
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-semibold text-gray-600 dark:text-gray-400">{review.name}</span>
                   <div className="flex items-center gap-2">
-                    {review.type && (
-                      <span className="rounded-full bg-violet-50 px-2 py-0.5 text-[10px] font-bold text-violet-600 dark:bg-violet-900/40 dark:text-purple-400">
-                        {review.type}
-                      </span>
-                    )}
                     <span className="text-[10px] text-gray-400 dark:text-gray-500">
-                      {review.source} · {review.date}
+                      {REVIEW_LABEL} · {review.date}
                     </span>
                   </div>
                 </div>
@@ -385,7 +382,7 @@ export default function LandingPage() {
           <div className="mt-5 flex items-center justify-center gap-3">
             <StarRow count={5} />
             <span className="text-sm font-bold text-gray-800 dark:text-gray-200">{REVIEW_AVERAGE.toFixed(1)} / 5.0</span>
-            <span className="text-sm text-gray-400 dark:text-gray-500">· 당근 후기 {REVIEW_COUNT}개</span>
+            <span className="text-sm text-gray-400 dark:text-gray-500">· {REVIEW_COUNT} Karrot reviews (Korea)</span>
           </div>
         </div>
       </section>
@@ -397,22 +394,22 @@ export default function LandingPage() {
             FAQ
           </p>
           <h2 className="mb-10 text-center text-2xl font-black text-gray-900 dark:text-gray-100">
-            자주 묻는 질문
+            FAQ
           </h2>
 
           <div className="space-y-4">
             {[
               {
-                q: '화장 지우고 찍어야 하나요?',
-                a: '화장 지울 필요 없어요. AI가 립스틱·블러셔 등 메이크업 컬러를 자동으로 인식하고 본래 피부톤·언더톤을 추출해서 분석해요. 다만 진한 색조 메이크업(선명한 레드 립, 강한 컬러 아이섀도우 등)은 가급적 자연스러운 톤으로 부탁드려요.',
+                q: 'Do I need to remove my makeup?',
+                a: 'No. Natural makeup is fine. Strong color makeup (a bright red lip, bold eyeshadow) can skew the result, so keep it light if you can.',
               },
               {
-                q: '사진은 어떻게 처리되나요?',
-                a: 'AI 분석에만 사용되고 즉시 삭제됩니다. 직원이나 다른 사람이 사진을 직접 열어보지 않아요. 서버에도 보관되지 않습니다.',
+                q: 'What happens to my photo?',
+                a: 'It is used only for your AI analysis. Nobody on our team opens it, and it isn\'t stored on our servers.',
               },
               {
-                q: '셀카를 미리 찍어둬야 하나요?',
-                a: '아니에요! 결제 후 사이트에서 바로 카메라를 켜서 찍어 올리면 됩니다. 별도로 사진을 준비할 필요 없어요.',
+                q: 'Do I need a selfie ready in advance?',
+                a: 'No. After checkout you can open your camera on the site and take one right then.',
               },
             ].map(({ q, a }) => (
               <div key={q} className="rounded-2xl bg-white p-5 shadow-sm dark:bg-gray-800">
@@ -431,13 +428,13 @@ export default function LandingPage() {
             href="/test"
             className="inline-block rounded-2xl bg-[#7C3AED] px-10 py-5 md:py-4 text-lg md:text-base font-bold text-white shadow-xl shadow-violet-200 transition-all hover:-translate-y-0.5 hover:opacity-95"
           >
-            지금 무료로 진단 시작하기 →
+            Take the free quiz now →
           </Link>
 
           <p className="mt-6 text-sm leading-relaxed text-gray-400 dark:text-gray-500">
-            테스트는 무료입니다.
+            The quiz is free.
             <br />
-            더 자세한 분석을 원하시면 결과 확인 후 선택할 수 있어요.
+            After you see your result, you can choose to get the full report.
           </p>
         </div>
       </section>
@@ -449,16 +446,16 @@ export default function LandingPage() {
             Service Information
           </p>
           <h2 className="mb-10 text-center text-2xl font-black text-gray-900 dark:text-gray-100">
-            서비스 제공 안내
+            What you get
           </h2>
 
           <div className="space-y-5">
             {[
-              { emoji: '📋', title: '상품 정보', desc: '컬러랩 퍼스널컬러 정밀 분석 리포트 (디지털 PDF + 웹 열람)' },
-              { emoji: '💰', title: '가격', desc: '4,900원 (정가 5,900원 / 런칭 이벤트가)' },
-              { emoji: '⏱️', title: '서비스 제공 기간', desc: '결제 완료 즉시 제공 (다운로드 가능 기간: 결제일로부터 3개월)' },
-              { emoji: '📦', title: '제공 방식', desc: '결제 완료 후 사진 업로드 → AI 분석 (약 90초 소요) → 웹 리포트 즉시 열람 및 PDF 다운로드' },
-              { emoji: '💌', title: '리포트 발송', desc: '입력하신 이메일로 PDF 리포트가 자동 발송됩니다' },
+              { emoji: '📋', title: 'Product', desc: 'ColorLab full personal color report (digital PDF + web version)' },
+              { emoji: '💰', title: 'Price', desc: `$${PRICE_USD} USD, one-time` },
+              { emoji: '⏱️', title: 'Delivery', desc: 'Available right after payment (downloadable for 3 months from the payment date)' },
+              { emoji: '📦', title: 'How it works', desc: 'After payment, upload a selfie → AI analysis (about 1–2 minutes) → view your web report and download the PDF' },
+              { emoji: '💌', title: 'Email copy', desc: 'Your PDF report is also sent to the email you enter' },
             ].map(({ emoji, title, desc }) => (
               <div key={title} className="border-l-4 border-violet-600 pl-4">
                 <p className="mb-1 text-sm font-bold text-gray-900 dark:text-white">{emoji} {title}</p>
@@ -466,12 +463,12 @@ export default function LandingPage() {
               </div>
             ))}
             <div className="border-l-4 border-violet-600 pl-4">
-              <p className="mb-1 text-sm font-bold text-gray-900 dark:text-white">🔄 환불 정책</p>
+              <p className="mb-1 text-sm font-bold text-gray-900 dark:text-white">🔄 Refund policy</p>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                디지털 콘텐츠 특성상 결제 완료 후 리포트 열람 시 환불이 불가합니다. 단, 기술적 오류로 리포트가 제공되지 않은 경우 전액 환불됩니다.
+                Because this is digital content, refunds aren&apos;t available once you&apos;ve opened your report. If a technical error stops your report from being delivered, you get a full refund.
               </p>
               <Link href="/refund" className="mt-1 inline-block text-sm text-violet-600 underline dark:text-violet-400">
-                환불 정책 자세히 보기 →
+                Read the full refund policy →
               </Link>
             </div>
           </div>
@@ -483,11 +480,11 @@ export default function LandingPage() {
         <div className="mx-auto max-w-lg">
           <div className="mb-4 flex items-center gap-2">
             <div className="h-2.5 w-2.5 rounded-full bg-[#7C3AED]" />
-            <span className="text-lg font-black tracking-tight text-gray-800 dark:text-gray-200">컬러랩</span>
+            <span className="text-lg font-black tracking-tight text-gray-800 dark:text-gray-200">ColorLab</span>
           </div>
 
           <p className="mb-5 text-xs leading-relaxed text-gray-400 dark:text-gray-500">
-            AI 기반 퍼스널컬러 진단 서비스 · 누구나 자신에게 어울리는 색을 알 수 있어요.
+            Korean-style personal color analysis, generated by AI from your quiz and selfie.
           </p>
 
           <div className="mb-5 flex flex-wrap gap-x-5 gap-y-2 text-xs">
@@ -495,22 +492,19 @@ export default function LandingPage() {
               href="mailto:readerchip@gmail.com"
               className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400"
             >
-              문의: readerchip@gmail.com
+              Contact: readerchip@gmail.com
             </a>
             <Link href="/privacy" className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400">
-              개인정보처리방침
+              Privacy Policy
             </Link>
             <Link href="/terms" className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400">
-              이용약관
+              Terms of Service
             </Link>
             <Link href="/refund" className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400">
-              환불 정책
+              Refund Policy
             </Link>
             <Link href="/payment-complete" className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400">
-              결제 완료 안내
-            </Link>
-            <Link href="/subscribe" className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400">
-              정기 구독
+              Payment help
             </Link>
           </div>
 
@@ -519,7 +513,7 @@ export default function LandingPage() {
           </div>
 
           <p className="text-[11px] text-gray-400 dark:text-gray-500">
-            © 2025 컬러랩. All rights reserved.
+            © 2026 ColorLab. All rights reserved.
           </p>
         </div>
       </footer>

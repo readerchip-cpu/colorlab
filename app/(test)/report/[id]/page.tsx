@@ -2,7 +2,7 @@ import { cache } from 'react';
 import { notFound, redirect } from 'next/navigation';
 import type { Metadata } from 'next';
 import { adminClient } from '@/lib/supabase/admin';
-import { TYPE_REPRESENTATIVE } from '@/lib/colorData';
+import { TYPE_REPRESENTATIVE, TYPE_EN } from '@/lib/colorData';
 import { WebReport } from '@/components/report/WebReport';
 import type { PersonalColorType } from '@/types';
 import type { ReportData } from '@/types/report';
@@ -29,11 +29,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const session = await fetchSession(params.id);
     if (!session.result_type) return {};
     return {
-      title: `${session.result_type} 정밀 리포트 | 컬러랩`,
-      description: `AI가 분석한 ${session.result_type} 타입의 퍼스널컬러 정밀 분석 리포트`,
+      title: `${TYPE_EN[session.result_type as PersonalColorType] ?? session.result_type} Report | ColorLab`,
+      description: `Personal color report for the ${TYPE_EN[session.result_type as PersonalColorType] ?? session.result_type} type.`,
     };
   } catch {
-    return { title: '컬러랩 리포트' };
+    return { title: 'ColorLab Report' };
   }
 }
 
@@ -73,7 +73,7 @@ export default async function ReportPage({ params }: Props) {
   if (!reportData.meta.customerName && session.customer_name) {
     reportData.meta.customerName = session.customer_name;
   }
-  const customerName = reportData.meta.customerName || session.customer_name || '고객';
+  const customerName = reportData.meta.customerName || session.customer_name || 'you';
 
   return (
     <WebReport

@@ -17,7 +17,7 @@ export function MakeupSection({ data, customerName }: SectionProps) {
     <section className="py-6">
       <MakeupCategory
         number="06"
-        title="추천 립스틱"
+        title="Lip picks"
         subtitle="Lip Color"
         items={makeup.lipstick}
         accent={accent}
@@ -26,7 +26,7 @@ export function MakeupSection({ data, customerName }: SectionProps) {
       <div className="mt-10">
         <MakeupCategory
           number="07"
-          title="추천 파운데이션"
+          title="Foundation picks"
           subtitle="Foundation"
           items={makeup.foundation}
           accent={accent}
@@ -36,7 +36,7 @@ export function MakeupSection({ data, customerName }: SectionProps) {
       <div className="mt-10">
         <MakeupCategory
           number="08"
-          title="추천 아이섀도우"
+          title="Eyeshadow picks"
           subtitle="Eyeshadow"
           items={makeup.eyeshadow}
           accent={accent}
@@ -46,8 +46,8 @@ export function MakeupSection({ data, customerName }: SectionProps) {
       <div className="mt-10">
         <MakeupCategory
           number="09"
-          title="추천 블러셔"
-          subtitle="Blusher"
+          title="Blush picks"
+          subtitle="Blush"
           items={makeup.blusher}
           accent={accent}
         />
@@ -59,7 +59,7 @@ export function MakeupSection({ data, customerName }: SectionProps) {
           style={{ backgroundColor: accent + '10', borderLeftColor: accent }}
         >
           <p className="mb-4 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
-            {customerName}님을 위한 메이크업 팁
+            Makeup tips for {customerName}
           </p>
           <ul className="space-y-2">
             {makeup.tips.map((tip, i) => (
@@ -74,9 +74,9 @@ export function MakeupSection({ data, customerName }: SectionProps) {
 
       <div className="mt-6 text-center">
         <p className="text-xs leading-relaxed text-gray-400 dark:text-gray-500">
-          올리브영·시코르·세포라 등에서 시연 후 구매를 권장합니다.
+          Swatch in person when you can before buying.
           <br />
-          제품 정보는 2025년 5월 기준이며, 변동될 수 있습니다.
+          Product details may change.
         </p>
       </div>
     </section>
@@ -126,7 +126,7 @@ function MakeupCategory({
                 className="flex-shrink-0 rounded-xl px-3 py-1.5 text-xs font-bold text-white"
                 style={{ backgroundColor: accent }}
               >
-                구매
+                Shop
               </a>
             )}
           </div>

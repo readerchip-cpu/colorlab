@@ -2,6 +2,10 @@
 
 import { useState } from 'react';
 import type { PersonalColorType } from '@/types';
+import { TYPE_EN } from '@/lib/colorData';
+
+// 카카오톡 공유 — 영어판에서는 숨긴다(코드는 유지)
+const SHOW_KAKAO = false;
 
 interface Props {
   sessionId: string;
@@ -34,21 +38,21 @@ export default function ShareModal({ sessionId, colorType }: Props) {
   // ── 카카오톡 ─────────────────────────────────────────────
   const handleKakao = () => {
     if (typeof window === 'undefined' || !window.Kakao?.isInitialized()) {
-      showToast('카카오 SDK를 불러오는 중이에요. 잠시 후 다시 시도해주세요.');
+      showToast('Kakao is still loading. Please try again in a moment.');
       close();
       return;
     }
     window.Kakao.Share.sendDefault({
       objectType: 'feed',
       content: {
-        title: `내 퍼스널컬러는 ${colorType}!`,
-        description: '컬러랩 AI 퍼스널컬러 진단에서 확인해봤어요.',
+        title: `My personal color is ${TYPE_EN[colorType]}!`,
+        description: 'I found mine with ColorLab personal color analysis.',
         imageUrl: cardAbsoluteUrl,
         link: { mobileWebUrl: shareUrl, webUrl: shareUrl },
       },
       buttons: [
         {
-          title: '나도 진단받기',
+          title: 'Find my colors',
           link: { mobileWebUrl: BASE_URL, webUrl: BASE_URL },
         },
       ],
@@ -69,7 +73,7 @@ export default function ShareModal({ sessionId, colorType }: Props) {
       if (isMobile && navigator.canShare?.({ files: [file] })) {
         await navigator.share({
           files: [file],
-          title: `내 퍼스널컬러는 ${colorType}!`,
+          title: `My personal color is ${TYPE_EN[colorType]}!`,
         });
       } else {
         // 데스크탑: 이미지 다운로드
@@ -79,11 +83,11 @@ export default function ShareModal({ sessionId, colorType }: Props) {
         a.download = 'colorlab-result.png';
         a.click();
         URL.revokeObjectURL(url);
-        showToast('이미지를 저장했어요! 인스타그램에서 공유해보세요.');
+        showToast('Image saved! Share it on Instagram.');
       }
     } catch (err) {
       if (err instanceof Error && err.name !== 'AbortError') {
-        showToast('이미지 생성에 실패했어요. 잠시 후 다시 시도해주세요.');
+        showToast("Couldn't create the image. Please try again in a moment.");
       }
     } finally {
       setDownloading(false);
@@ -101,7 +105,7 @@ export default function ShareModal({ sessionId, colorType }: Props) {
         close();
       }, 1500);
     } catch {
-      showToast('복사에 실패했어요. URL을 직접 복사해주세요.');
+      showToast("Couldn't copy. Please copy the URL from the address bar.");
     }
   };
 
@@ -114,7 +118,7 @@ export default function ShareModal({ sessionId, colorType }: Props) {
           className="flex w-full items-center justify-center gap-2.5 rounded-2xl border-2 border-gray-100 py-3.5 text-sm font-semibold text-gray-600 transition-all hover:border-gray-200 hover:text-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:border-gray-600 dark:hover:text-gray-200"
         >
           <ShareIcon />
-          결과 공유하기
+          Share my result
         </button>
       </section>
 
@@ -144,11 +148,11 @@ export default function ShareModal({ sessionId, colorType }: Props) {
             {/* 헤더 */}
             <div className="mb-7 flex items-center justify-between">
               <h3 className="text-base font-bold text-gray-900 dark:text-gray-100">
-                공유하기
+                Share
               </h3>
               <button
                 onClick={close}
-                aria-label="닫기"
+                aria-label="Close"
                 className="flex h-8 w-8 items-center justify-center rounded-full text-gray-400 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800"
               >
                 <CloseIcon />
@@ -158,18 +162,20 @@ export default function ShareModal({ sessionId, colorType }: Props) {
             {/* 공유 옵션 */}
             <div className="mb-7 flex justify-around">
 
-              {/* 카카오톡 */}
-              <button
-                onClick={handleKakao}
-                className="flex flex-col items-center gap-2.5"
-              >
-                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#FEE500] shadow-sm transition-transform hover:scale-105 active:scale-95">
-                  <KakaoIcon />
-                </div>
-                <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
-                  카카오톡
-                </span>
-              </button>
+              {/* 카카오톡 (영어판 숨김) */}
+              {SHOW_KAKAO && (
+                <button
+                  onClick={handleKakao}
+                  className="flex flex-col items-center gap-2.5"
+                >
+                  <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#FEE500] shadow-sm transition-transform hover:scale-105 active:scale-95">
+                    <KakaoIcon />
+                  </div>
+                  <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                    KakaoTalk
+                  </span>
+                </button>
+              )}
 
               {/* 인스타그램 */}
               <button
@@ -185,7 +191,7 @@ export default function ShareModal({ sessionId, colorType }: Props) {
                   )}
                 </div>
                 <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
-                  {downloading ? '저장 중...' : isMobile ? '인스타그램' : '이미지 저장'}
+                  {downloading ? 'Saving...' : isMobile ? 'Instagram' : 'Save image'}
                 </span>
               </button>
 
@@ -204,7 +210,7 @@ export default function ShareModal({ sessionId, colorType }: Props) {
                   {copied ? <CheckIcon /> : <LinkIcon />}
                 </div>
                 <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
-                  {copied ? '복사됨!' : '링크 복사'}
+                  {copied ? 'Copied!' : 'Copy link'}
                 </span>
               </button>
             </div>
@@ -214,7 +220,7 @@ export default function ShareModal({ sessionId, colorType }: Props) {
               onClick={close}
               className="w-full rounded-2xl bg-gray-50 py-3.5 text-sm font-medium text-gray-500 transition-colors hover:bg-gray-100 dark:bg-gray-800 dark:text-gray-400 dark:hover:bg-gray-700"
             >
-              취소
+              Cancel
             </button>
           </div>
         </>

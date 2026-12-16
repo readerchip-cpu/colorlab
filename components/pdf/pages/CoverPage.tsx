@@ -4,6 +4,8 @@ import { Page, View, Text } from '@react-pdf/renderer';
 import { S, PAD_H, Footer } from '@/components/pdf/pdfShared';
 import { ColorChip } from '@/components/pdf/ColorChip';
 import type { ReportData } from '@/types/report';
+import { TYPE_DISPLAY } from '@/lib/colorData';
+import type { PersonalColorType } from '@/types';
 
 interface Props {
   data: ReportData;
@@ -14,7 +16,7 @@ interface Props {
 }
 
 export default function CoverPage({ data, sessionId, createdAt, accent, customerName }: Props) {
-  const name = customerName || '고객';
+  const name = customerName || 'you';
   const { personalIntro, palette, meta } = data;
   const coverColors = palette.best.slice(0, 3);
 
@@ -32,10 +34,9 @@ export default function CoverPage({ data, sessionId, createdAt, accent, customer
           </View>
         </View>
 
-        <Text style={[S.coverNameLine, { fontSize: 28, color: accent }]}>{name}님의</Text>
+        <Text style={[S.coverNameLine, { fontSize: 28, color: accent }]}>For {name}</Text>
         <Text style={S.coverTypeEn}>{meta.typeName}</Text>
-        <Text style={S.coverTypeKo}>{meta.typeNameKr}</Text>
-        <Text style={S.coverDisplayName}>{meta.typeNameKr}</Text>
+        <Text style={S.coverDisplayName}>{TYPE_DISPLAY[meta.typeNameKr as PersonalColorType] ?? meta.typeName}</Text>
 
         <View style={{ flexDirection: 'row', gap: 14, marginBottom: 22 }}>
           {coverColors.map(({ hex, name: cName }) => (

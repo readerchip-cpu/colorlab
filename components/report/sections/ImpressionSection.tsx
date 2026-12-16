@@ -15,7 +15,7 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
     <section className="py-6">
       <SectionHeader
         number="01"
-        title={`${customerName}님의 첫인상`}
+        title={`First impression — ${customerName}`}
         subtitle="First Impression"
         accentColor={accent}
       />
@@ -43,7 +43,7 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
       {/* 정밀 분석 */}
       <SectionHeader
         number="02"
-        title="정밀 분석"
+        title="In-depth analysis"
         subtitle="Precision Analysis"
         accentColor={accent}
       />
@@ -59,16 +59,16 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
 
       {/* 4속성 카드 — 모바일 2x2 / 데스크탑 4x1 */}
       <div className="mb-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <AttributeCard label="HUE" korean="색상" value={analysis.fourAttributes.hue} accent={accent} />
-        <AttributeCard label="VALUE" korean="명도" value={analysis.fourAttributes.value} accent={accent} />
-        <AttributeCard label="CHROMA" korean="채도" value={analysis.fourAttributes.chroma} accent={accent} />
-        <AttributeCard label="CLARITY" korean="청탁" value={analysis.fourAttributes.clarity} accent={accent} />
+        <AttributeCard label="HUE" korean="Color family" value={analysis.fourAttributes.hue} accent={accent} />
+        <AttributeCard label="VALUE" korean="Lightness" value={analysis.fourAttributes.value} accent={accent} />
+        <AttributeCard label="CHROMA" korean="Saturation" value={analysis.fourAttributes.chroma} accent={accent} />
+        <AttributeCard label="CLARITY" korean="Clearness" value={analysis.fourAttributes.clarity} accent={accent} />
       </div>
 
       {/* 베이스 톤 + 컨트라스트 */}
       <div className="mb-6 grid grid-cols-2 gap-3">
-        <InfoCard label="BASE TONE" labelKo="베이스 톤" value={analysis.base} accent={accent} />
-        <InfoCard label="CONTRAST" labelKo="컨트라스트" value={analysis.contrast} accent={accent} />
+        <InfoCard label="BASE TONE" labelKo="Undertone" value={analysis.base} accent={accent} />
+        <InfoCard label="CONTRAST" labelKo="Light–dark contrast" value={analysis.contrast} accent={accent} />
       </div>
 
       {/* 핵심 인사이트 */}
@@ -78,7 +78,7 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
           style={{ backgroundColor: accent + '12', borderLeftColor: accent }}
         >
           <p className="mb-3 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
-            {customerName}님의 핵심 인사이트
+            Key insight for {customerName}
           </p>
           <p className="text-base leading-relaxed text-gray-800 dark:text-gray-200">
             {analysis.keyInsight}

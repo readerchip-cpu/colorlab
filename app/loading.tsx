@@ -5,7 +5,7 @@ export default function GlobalLoading() {
         <div className="absolute inset-0 animate-spin rounded-full border-4 border-violet-100 border-t-[#7C3AED]" />
         <span className="text-xl">🎨</span>
       </div>
-      <p className="text-sm font-medium text-gray-500">불러오는 중...</p>
+      <p className="text-sm font-medium text-gray-500">Loading...</p>
     </div>
   );
 }

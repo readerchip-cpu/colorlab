@@ -14,7 +14,7 @@ export function CelebritySection({ data, customerName }: SectionProps) {
     <section className="py-6">
       <SectionHeader
         number="13"
-        title={`${customerName}님과 같은 톤의 셀러브리티`}
+        title={`Celebrities who share your coloring`}
         subtitle="Similar Tone Celebrities"
         accentColor={accent}
       />
@@ -28,16 +28,16 @@ export function CelebritySection({ data, customerName }: SectionProps) {
       ) : (
         <div className="mb-6 rounded-2xl bg-gray-50 p-6 text-center dark:bg-gray-800">
           <p className="text-sm text-gray-500 dark:text-gray-400">
-            해당 톤의 셀러브리티 데이터를 준비 중입니다.
+            Celebrity matches for this type are coming soon.
           </p>
         </div>
       )}
 
       <div className="mb-10 text-center">
         <p className="text-xs leading-relaxed text-gray-400 dark:text-gray-500">
-          셀러브리티 추천은 공개된 정보를 기반으로 한 분석가의 의견이며,
+          Celebrity matches are an opinion based on publicly available images.
           <br />
-          해당 인물의 공식 입장과 무관합니다.
+          They are not endorsed by or affiliated with the people named.
         </p>
       </div>
 
@@ -45,7 +45,7 @@ export function CelebritySection({ data, customerName }: SectionProps) {
         <>
           <SectionHeader
             number="14"
-            title={`${customerName}님의 고민에 대한 답변`}
+            title={`Your question, answered`}
             subtitle="Personalized Advice"
             accentColor={accent}
           />
@@ -62,7 +62,7 @@ export function CelebritySection({ data, customerName }: SectionProps) {
           ) : (
             <div className="mb-10 rounded-2xl bg-gray-50 p-5 text-center dark:bg-gray-800">
               <p className="text-sm text-gray-500 dark:text-gray-400">
-                해당 질문에는 답변이 불가합니다.
+                Sorry, we can only answer questions about color, beauty, and style.
               </p>
             </div>
           )}
@@ -78,8 +78,8 @@ export function CelebritySection({ data, customerName }: SectionProps) {
         }}
       >
         <p className="text-base leading-relaxed text-gray-700 dark:text-gray-300">
-          {customerName}님께 어울리는 컬러로
-          <br />더 자신감 있는 매일이 되길 응원해요.
+          Here's to more confident days, {customerName},
+          <br />in colors that truly suit you.
         </p>
         <p className="mt-4 text-xs text-gray-400 dark:text-gray-500">— ColorLab</p>
       </div>

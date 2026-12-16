@@ -49,6 +49,8 @@ function buildScores(answers: TestAnswers): Scores {
     case 'dark_brown':              depth += 1; break;
     case 'light_brown':  warm += 1; depth -= 2; break; // 봄/여름
     case 'golden_olive': warm += 2;             break; // 가을
+    case 'green_hazel':  warm += 1;             break; // 영어판 추가: 웜 보조
+    case 'blue_gray':    warm -= 1; depth -= 1; break; // 영어판 추가: 쿨·밝은 쪽
   }
 
   // Q5 — 자연 머리색 (웜/쿨 + 깊이)
@@ -57,6 +59,9 @@ function buildScores(answers: TestAnswers): Scores {
     case 'natural_black':            depth += 1; break;
     case 'brown_black':   warm += 1;             break;
     case 'brown_light':   warm += 2; depth -= 2; break; // 봄/여름 라이트
+    case 'golden_blonde': warm += 2; depth -= 2; break; // 영어판 추가: 봄 라이트 쪽
+    case 'ash_blonde':    warm -= 2; depth -= 2; break; // 영어판 추가: 여름 라이트 쪽
+    case 'red_auburn':    warm += 2;             break; // 영어판 추가: 웜(봄·가을)
   }
 
   // Q6 — 골드 vs 실버 (웜/쿨 핵심 지표)

@@ -27,26 +27,26 @@ function validateCover(props: ReportPDFProps): PageValidationResult {
   let height = 282;
 
   if (!data?.meta?.customerName) {
-    warnings.push('customerName 이 없습니다. 표지에 "고객님의"로 표시됩니다.');
+    warnings.push('customerName is missing. The cover will show a generic name.');
   }
 
   if (data?.personalIntro?.greeting) {
     height += 65; // 인사말 1~2줄
   } else {
-    warnings.push('personalIntro.greeting 이 없습니다. 인사말이 표시되지 않습니다.');
+    warnings.push('personalIntro.greeting is missing. No greeting will be shown.');
   }
 
   if (data?.personalIntro?.colorTypeDescription) {
     height += 265; // PERSONAL MESSAGE 박스 (summary + 3 char + bestFor + padding)
   } else {
-    warnings.push('personalIntro.colorTypeDescription 이 없습니다. 타입 설명이 표시되지 않습니다.');
+    warnings.push('personalIntro.colorTypeDescription is missing. No type description will be shown.');
   }
 
   height += 35; // MADE BY COLORLAB 하단
 
   return {
     pageNumber: 1,
-    pageName: '표지',
+    pageName: 'Cover',
     estimatedFillRatio: Math.min(height / A4_PT, 1),
     warnings,
   };
@@ -68,7 +68,7 @@ function validateAnalysis(props: ReportPDFProps): PageValidationResult {
 
   return {
     pageNumber: 2,
-    pageName: '첫인상 + 정밀 분석',
+    pageName: 'First impression + detailed analysis',
     estimatedFillRatio: Math.min(height / A4_PT, 1),
     warnings: [],
   };
@@ -86,7 +86,7 @@ function validatePalette(_props: ReportPDFProps): PageValidationResult {
 
   return {
     pageNumber: 3,
-    pageName: '컬러 팔레트',
+    pageName: 'Color palette',
     estimatedFillRatio: Math.min(height / A4_PT, 1),
     warnings: [],
   };
@@ -105,7 +105,7 @@ function validateMakeup(_props: ReportPDFProps): PageValidationResult {
 
   return {
     pageNumber: 4,
-    pageName: '메이크업 추천',
+    pageName: 'Makeup picks',
     estimatedFillRatio: Math.min(height / A4_PT, 1),
     warnings: [],
   };
@@ -123,7 +123,7 @@ function validateHairFashionSeasonal(_props: ReportPDFProps): PageValidationResu
 
   return {
     pageNumber: 5,
-    pageName: '헤어 + 패션 + 시즌 스타일링',
+    pageName: 'Hair + fashion + seasonal styling',
     estimatedFillRatio: Math.min(height / A4_PT, 1),
     warnings: [],
   };
@@ -136,10 +136,10 @@ function validateCelebrity(props: ReportPDFProps): PageValidationResult {
   let height = 40 + celebCount * 110;
 
   if (celebCount === 0) {
-    warnings.push('celebrities 배열이 비어 있습니다. 셀러브리티 섹션이 표시되지 않습니다.');
+    warnings.push('The celebrities array is empty. The celebrity section will not be shown.');
     height += 60;
   } else if (celebCount < 3) {
-    warnings.push(`셀러브리티가 ${celebCount}명으로 적습니다. 페이지 하단에 빈 공간이 생길 수 있습니다.`);
+    warnings.push(`Only ${celebCount} celebrities. The bottom of the page may look empty.`);
   }
 
   if (data?.customAdvice?.isRelated) {
@@ -150,7 +150,7 @@ function validateCelebrity(props: ReportPDFProps): PageValidationResult {
 
   return {
     pageNumber: 6,
-    pageName: '셀러브리티 + 맞춤 답변',
+    pageName: 'Celebrities + personal answer',
     estimatedFillRatio: Math.min(height / A4_PT, 1),
     warnings,
   };

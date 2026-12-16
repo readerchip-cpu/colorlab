@@ -9,6 +9,8 @@ import MakeupPage from '@/components/pdf/pages/MakeupPage';
 import HairFashionSeasonPage from '@/components/pdf/pages/HairFashionSeasonPage';
 import CelebrityAndAdvicePage from '@/components/pdf/pages/CelebrityAndAdvicePage';
 import type { ReportData } from '@/types/report';
+import { TYPE_EN } from '@/lib/colorData';
+import type { PersonalColorType } from '@/types';
 
 export interface ReportPDFProps {
   data:       ReportData;
@@ -19,10 +21,10 @@ export interface ReportPDFProps {
 export default function ReportPDF({ data, sessionId, createdAt }: ReportPDFProps) {
   const accent = data.meta.accentColor;
   const date   = createdAt ?? new Date().toISOString().slice(0, 10);
-  const name   = data.meta.customerName?.trim() || '고객';
+  const name   = data.meta.customerName?.trim() || 'you';
 
   return (
-    <Document title={`${name}님 컬러랩 퍼스널컬러 리포트 · ${data.meta.typeNameKr}`} author="COLORLAB">
+    <Document title={`ColorLab personal color report for ${name} · ${TYPE_EN[data.meta.typeNameKr as PersonalColorType] ?? data.meta.typeName}`} author="COLORLAB">
       <CoverPage
         data={data} sessionId={sessionId} createdAt={date}
         accent={accent} customerName={name}

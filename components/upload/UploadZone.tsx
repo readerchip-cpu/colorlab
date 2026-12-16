@@ -37,7 +37,7 @@ export default function UploadZone({ sessionId }: Props) {
     if (!isAnalyzing) return;
     const handleBeforeUnload = (e: BeforeUnloadEvent) => {
       e.preventDefault();
-      e.returnValue = '분석이 진행 중입니다. 페이지를 닫으면 결과가 손실될 수 있어요.';
+      e.returnValue = 'Your analysis is still running. If you close this page, you may lose your result.';
     };
     window.addEventListener('beforeunload', handleBeforeUnload);
     return () => window.removeEventListener('beforeunload', handleBeforeUnload);
@@ -45,8 +45,8 @@ export default function UploadZone({ sessionId }: Props) {
 
   const validate = useCallback((f: File): string | null => {
     if (!(ALLOWED as readonly string[]).includes(f.type))
-      return 'JPG, PNG, WebP 형식만 업로드 가능해요.';
-    if (f.size > MAX_BYTES) return '파일 크기는 10MB 이하여야 해요.';
+      return 'Please upload a JPG, PNG or WebP image.';
+    if (f.size > MAX_BYTES) return 'The file must be 10MB or smaller.';
     return null;
   }, []);
 
@@ -99,8 +99,8 @@ export default function UploadZone({ sessionId }: Props) {
       setIsAnalyzing(false);
       setApiError(
         err instanceof Error && err.message === '401'
-          ? '결제 정보를 확인할 수 없어요. 다시 시도해주세요.'
-          : '분석 중 오류가 발생했어요. 잠시 후 다시 시도해주세요.',
+          ? 'We couldn\'t confirm your payment. Please try again.'
+          : 'Something went wrong with the analysis. Please try again in a moment.',
       );
     }
   };
@@ -110,10 +110,10 @@ export default function UploadZone({ sessionId }: Props) {
     return (
       <div className="fixed inset-0 z-50 overflow-y-auto bg-white dark:bg-gray-900">
         <div className="flex min-h-screen flex-col items-center justify-center py-12">
-          <AnalysisProgress customerName={customerName || '고객'} />
+          <AnalysisProgress customerName={customerName} />
           <div className="mt-6 w-full max-w-md px-6">
             <p className="mb-3 text-center text-xs text-gray-500 dark:text-gray-400">
-              기다리는 동안 다른 분들의 후기를 확인해보세요
+              While you wait: reviews from our customers in Korea
             </p>
             <ReviewSlider />
           </div>
@@ -136,11 +136,11 @@ export default function UploadZone({ sessionId }: Props) {
               capture="user"
               onChange={onChange}
               className="hidden"
-              aria-label="셀카 찍기"
+              aria-label="Take a selfie"
             />
             <div className="bg-[#7C3AED] hover:opacity-90 active:opacity-80 text-white font-bold py-4 px-6 rounded-2xl text-center shadow-lg shadow-violet-200 transition-all flex items-center justify-center gap-2">
               <span className="text-xl">📷</span>
-              <span>지금 바로 셀카 찍기</span>
+              <span>Take a selfie now</span>
             </div>
           </label>
 
@@ -152,22 +152,22 @@ export default function UploadZone({ sessionId }: Props) {
               accept={ALLOWED.join(',')}
               onChange={onChange}
               className="hidden"
-              aria-label="갤러리에서 선택"
+              aria-label="Choose from your photos"
             />
             <div className="bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-800 dark:text-gray-200 font-medium py-3 px-6 rounded-2xl text-center text-sm transition-all flex items-center justify-center gap-2">
               <span>🖼️</span>
-              <span>갤러리에서 선택하기</span>
+              <span>Choose from your photos</span>
             </div>
           </label>
 
-          <p className="text-center text-xs text-gray-400 pt-1">JPG · PNG · WebP · 최대 10MB</p>
+          <p className="text-center text-xs text-gray-400 pt-1">JPG · PNG · WebP · up to 10MB</p>
         </div>
       ) : (
         /* 미리보기 */
         <div className="relative overflow-hidden rounded-3xl">
           <Image
             src={preview}
-            alt="업로드된 사진 미리보기"
+            alt="Preview of your uploaded photo"
             width={600}
             height={600}
             className="max-h-80 w-full object-cover"
@@ -176,7 +176,7 @@ export default function UploadZone({ sessionId }: Props) {
           <button
             onClick={removeFile}
             className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-black/50 text-white transition-opacity hover:bg-black/70"
-            aria-label="사진 제거"
+            aria-label="Remove photo"
           >
             ✕
           </button>
@@ -203,20 +203,20 @@ export default function UploadZone({ sessionId }: Props) {
       {/* 이름 입력 */}
       <div className="mt-5">
         <label className="mb-2 block text-sm font-medium text-gray-700">
-          리포트에 표시될 이름을 알려주세요{' '}
+          What name should we put on your report?{' '}
           <span className="text-red-400">*</span>
         </label>
         <div className="relative">
           <input
             type="text"
             value={customerName}
-            onChange={(e) => setCustomerName(e.target.value.slice(0, 10))}
-            placeholder="예: 김지은"
-            maxLength={10}
+            onChange={(e) => setCustomerName(e.target.value.slice(0, 30))}
+            placeholder="e.g. Emma"
+            maxLength={30}
             className="w-full rounded-2xl border-2 border-gray-100 bg-gray-50 px-4 py-3 text-sm text-gray-700 outline-none transition-colors placeholder:text-gray-300 focus:border-violet-300 focus:bg-white"
           />
           <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-gray-300">
-            {customerName.length}/10
+            {customerName.length}/30
           </span>
         </div>
       </div>
@@ -224,14 +224,14 @@ export default function UploadZone({ sessionId }: Props) {
       {/* 자유 고민 입력 */}
       <div className="mt-5">
         <label className="mb-2 block text-sm font-medium text-gray-700">
-          마지막으로, 더 알고 싶은 고민이 있다면 적어주세요{' '}
-          <span className="font-normal text-gray-400">(선택)</span>
+          Last one: anything else you&apos;d like us to answer?{' '}
+          <span className="font-normal text-gray-400">(optional)</span>
         </label>
         <div className="relative">
           <textarea
             value={freeConcern}
             onChange={(e) => setFreeConcern(e.target.value.slice(0, 200))}
-            placeholder="예: 쿨톤이라는데 왜 핑크가 안 어울리죠?"
+            placeholder="e.g. I&apos;m supposedly cool-toned, so why doesn&apos;t pink suit me?"
             rows={3}
             className="w-full resize-none rounded-2xl border-2 border-gray-100 bg-gray-50 px-4 py-3 text-sm text-gray-700 outline-none transition-colors placeholder:text-gray-300 focus:border-violet-300 focus:bg-white"
           />
@@ -243,7 +243,7 @@ export default function UploadZone({ sessionId }: Props) {
 
       {/* 소요 시간 안내 */}
       <p className="mt-3 text-center text-xs text-gray-400">
-        분석에는 약 1분 30초 ~ 2분 소요돼요
+        The analysis takes about 1½–2 minutes. Your photo is analyzed by AI.
       </p>
 
       {/* 분석 버튼 */}
@@ -252,7 +252,7 @@ export default function UploadZone({ sessionId }: Props) {
         disabled={!file || !customerName.trim() || isAnalyzing}
         className="mt-3 w-full rounded-2xl bg-[#7C3AED] py-4 text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
       >
-        분석 시작하기 →
+        Start my analysis →
       </button>
 
       {file && (
@@ -260,7 +260,7 @@ export default function UploadZone({ sessionId }: Props) {
           onClick={removeFile}
           className="mt-3 w-full rounded-2xl border-2 border-gray-100 py-3 text-sm font-medium text-gray-500 transition-colors hover:border-gray-200 hover:text-gray-700"
         >
-          다른 사진 선택
+          Choose a different photo
         </button>
       )}
     </div>

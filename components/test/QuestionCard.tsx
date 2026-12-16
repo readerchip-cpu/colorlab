@@ -9,6 +9,14 @@ interface Props {
   onSelect: (value: string) => void;
 }
 
+const CATEGORY_EN: Record<string, string> = {
+  피부: 'Skin',
+  눈: 'Eyes',
+  머리: 'Hair',
+  스타일링: 'Style',
+  고민: 'Concerns',
+};
+
 const CATEGORY_STYLE: Record<string, string> = {
   피부: 'bg-rose-50 text-rose-500 dark:bg-rose-900/40 dark:text-rose-400',
   눈: 'bg-sky-50 text-sky-500 dark:bg-sky-900/40 dark:text-sky-400',
@@ -115,7 +123,7 @@ export default function QuestionCard({ question, selectedValue, onSelect }: Prop
             CATEGORY_STYLE[question.category] ?? 'bg-gray-100 text-gray-500 dark:bg-gray-700 dark:text-gray-400',
           )}
         >
-          {question.category}
+          {CATEGORY_EN[question.category] ?? question.category}
         </span>
       </div>
 
@@ -129,7 +137,7 @@ export default function QuestionCard({ question, selectedValue, onSelect }: Prop
       </h2>
 
       {isMulti && (
-        <p className="mb-6 text-sm text-gray-400 dark:text-gray-500">(중복 선택 가능)</p>
+        <p className="mb-6 text-sm text-gray-400 dark:text-gray-500">(Select all that apply)</p>
       )}
 
       {isMulti ? (

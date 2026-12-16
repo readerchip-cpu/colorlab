@@ -6,6 +6,8 @@ import { useMemo } from 'react';
 import { ArrowLeft, Download } from 'lucide-react';
 import ReportPDF from './ReportPDF';
 import type { ReportData } from '@/types/report';
+import { TYPE_EN } from '@/lib/colorData';
+import type { PersonalColorType } from '@/types';
 
 // BlobProvider는 URL.createObjectURL 등 브라우저 API 사용 → SSR 비활성화
 const BlobProvider = dynamic(
@@ -27,16 +29,16 @@ function Spinner() {
         <div className="absolute inset-0 animate-spin rounded-full border-4 border-violet-100 border-t-violet-600" />
         <span className="absolute inset-0 flex items-center justify-center text-xl">🎨</span>
       </div>
-      <p className="text-sm font-medium text-gray-500">PDF를 생성하고 있어요…</p>
+      <p className="text-sm font-medium text-gray-500">Creating your PDF…</p>
     </div>
   );
 }
 
 export default function PdfViewerClient({ reportData, sessionId, customerName, createdAt }: Props) {
-  const colorType = reportData.meta.typeNameKr;
+  const colorType = TYPE_EN[reportData.meta.typeNameKr as PersonalColorType] ?? reportData.meta.typeName;
   const safeName = (customerName ?? '').replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, '_').substring(0, 20);
   const dateStr = createdAt.slice(0, 10).replace(/-/g, '');
-  const fileName = safeName ? `컬러랩_${safeName}_${dateStr}.pdf` : `컬러랩_${colorType.replace(/\s/g, '_')}_${dateStr}.pdf`;
+  const fileName = safeName ? `ColorLab_${safeName}_${dateStr}.pdf` : `ColorLab_${colorType.replace(/\s/g, '_')}_${dateStr}.pdf`;
   const backHref = `/report/${sessionId}`;
 
   // useMemo로 doc을 안정화 — 재렌더마다 새 객체가 생성되지 않도록
@@ -63,11 +65,11 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
               className="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-gray-600 transition hover:bg-gray-100"
             >
               <ArrowLeft className="h-4 w-4" />
-              리포트로 돌아가기
+              Back to report
             </Link>
 
             <span className="absolute left-1/2 -translate-x-1/2 hidden text-sm font-bold text-gray-800 sm:block">
-              {colorType} 분석 리포트
+              {colorType} Report
             </span>
 
             {/* 다운로드: blob URL을 href로, download 속성으로 파일명 지정 */}
@@ -82,7 +84,7 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
               }`}
             >
               <Download className="h-4 w-4" />
-              {loading ? '생성 중…' : 'PDF 다운로드'}
+              {loading ? 'Creating…' : 'Download PDF'}
             </a>
           </div>
 
@@ -90,7 +92,7 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
           <div className="flex-1 overflow-hidden">
             {error ? (
               <div className="flex h-full items-center justify-center text-red-500 text-sm">
-                PDF 생성 중 오류가 발생했습니다. 페이지를 새로고침해 주세요.
+                Something went wrong while creating the PDF. Please refresh the page.
               </div>
             ) : loading || !url ? (
               <Spinner />
@@ -98,7 +100,7 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
               // blob URL은 브라우저 네이티브 PDF 뷰어로 표시
               <iframe
                 src={url}
-                title={`${colorType} 분석 리포트`}
+                title={`${colorType} Report`}
                 width="100%"
                 height="100%"
                 style={{ border: 'none' }}

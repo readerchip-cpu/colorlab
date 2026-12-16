@@ -25,7 +25,7 @@ export default function PaypalButton({ sessionId }: Props) {
   useEffect(() => {
     if (!CLIENT_ID) {
       setStatus('error');
-      setError('PayPal 설정이 없습니다. (NEXT_PUBLIC_PAYPAL_CLIENT_ID)');
+      setError('PayPal is not configured. (NEXT_PUBLIC_PAYPAL_CLIENT_ID)');
       return;
     }
 
@@ -62,18 +62,18 @@ export default function PaypalButton({ sessionId }: Props) {
               const result = await res.json();
               if (!res.ok || !result.success) {
                 setStatus('error');
-                setError('결제는 완료됐지만 처리 중 오류가 발생했어요. 고객센터에 문의해주세요.');
+                setError('Your payment went through, but something went wrong on our side. Please contact support.');
                 return;
               }
               window.location.href = `/upload/${sessionId}`;
             } catch {
               setStatus('error');
-              setError('결제 확인 중 오류가 발생했어요. 고객센터에 문의해주세요.');
+              setError('Something went wrong confirming your payment. Please contact support.');
             }
           },
           onError: () => {
             setStatus('error');
-            setError('PayPal 결제 중 오류가 발생했어요. 잠시 후 다시 시도해주세요.');
+            setError('Something went wrong with PayPal. Please try again in a moment.');
           },
           onCancel: () => {
             // 사용자가 취소 — 조용히 무시
@@ -105,7 +105,7 @@ export default function PaypalButton({ sessionId }: Props) {
     script.onload = renderButtons;
     script.onerror = () => {
       setStatus('error');
-      setError('PayPal을 불러오지 못했어요. 네트워크를 확인하고 새로고침해주세요.');
+      setError("Couldn't load PayPal. Check your connection and refresh the page.");
     };
     document.body.appendChild(script);
 
@@ -118,7 +118,7 @@ export default function PaypalButton({ sessionId }: Props) {
     return (
       <div className="flex items-center justify-center gap-3 py-6 text-sm text-gray-500 dark:text-gray-400">
         <span className="h-4 w-4 animate-spin rounded-full border-2 border-gray-200 border-t-[#7C3AED]" />
-        결제 확인 중이에요...
+        Confirming your payment...
       </div>
     );
   }
@@ -127,7 +127,7 @@ export default function PaypalButton({ sessionId }: Props) {
     <div>
       {status === 'loading' && (
         <div className="py-4 text-center text-sm text-gray-400 dark:text-gray-500">
-          PayPal 불러오는 중...
+          Loading PayPal...
         </div>
       )}
       <div ref={containerRef} />

@@ -53,7 +53,7 @@ export default function TestPage() {
       router.push(`/result/${sessionId}`);
     } catch (err) {
       console.error('Test submission failed:', err);
-      setError('분석 중 오류가 발생했어요. 잠시 후 다시 시도해주세요.');
+      setError('Something went wrong with the analysis. Please try again in a moment.');
       setLoading(false);
     }
   }, [router, setLoading]);
@@ -138,7 +138,7 @@ export default function TestPage() {
                 disabled={!hasMultiSelection}
                 className="w-full rounded-2xl bg-[#7C3AED] py-4 text-lg md:text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
               >
-                다음
+                Next
               </button>
             )}
 
@@ -164,7 +164,7 @@ export default function TestPage() {
                     strokeLinejoin="round"
                   />
                 </svg>
-                이전 문항
+                Previous question
               </button>
             )}
           </div>
@@ -183,10 +183,10 @@ export default function TestPage() {
           {/* 상태 텍스트 */}
           <div className="text-center">
             <p className="text-lg font-bold text-gray-800 dark:text-gray-100">
-              퍼스널컬러를 분석하고 있어요
+              Finding your personal color
             </p>
             <p className="mt-1 text-sm text-gray-400 dark:text-gray-500">
-              잠시만 기다려주세요...
+              Just a moment...
             </p>
           </div>
 

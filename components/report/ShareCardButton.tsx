@@ -23,14 +23,14 @@ export default function ShareCardButton({ sessionId }: Props) {
         if (!res.ok) throw new Error();
         const blob = await res.blob();
         const file = new File([blob], 'colorlab-result.png', { type: 'image/png' });
-        await navigator.share({ files: [file], title: '내 퍼스널컬러 결과 카드' });
+        await navigator.share({ files: [file], title: 'My personal color card' });
       } else {
         // 데스크탑: 새 탭으로 이미지 열기 (저장 가능)
         window.open(cardUrl, '_blank', 'noopener');
       }
     } catch (err) {
       if (err instanceof Error && err.name !== 'AbortError') {
-        setError('카드 생성에 실패했어요. 잠시 후 다시 시도해주세요.');
+        setError("Couldn't create the card. Please try again in a moment.");
       }
     } finally {
       setIsLoading(false);
@@ -47,12 +47,12 @@ export default function ShareCardButton({ sessionId }: Props) {
         {isLoading ? (
           <>
             <span className="h-4 w-4 animate-spin rounded-full border-2 border-violet-400 border-t-transparent" />
-            카드 생성 중...
+            Creating card...
           </>
         ) : (
           <>
             <span className="text-base">🎨</span>
-            SNS 공유 카드 만들기
+            Create a share card
           </>
         )}
       </button>

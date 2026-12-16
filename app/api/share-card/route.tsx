@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 import { getTestSession } from '@/lib/utils/session';
-import { TYPE_DISPLAY, TYPE_PALETTE } from '@/lib/colorData';
+import { TYPE_EN, TONE_EN, TYPE_PALETTE } from '@/lib/colorData';
 import { getSeasonFromType, getToneFromType } from '@/lib/colorLogic';
 import type { PersonalColorType, Season } from '@/types';
 
@@ -60,7 +60,7 @@ export async function GET(request: Request) {
   }
 
   const colorType = session.result_type as PersonalColorType;
-  const displayName = TYPE_DISPLAY[colorType];
+  const typeEn = TYPE_EN[colorType];
   const palette = TYPE_PALETTE[colorType];
   const season = getSeasonFromType(colorType);
   const tone = getToneFromType(colorType);
@@ -103,7 +103,7 @@ export async function GET(request: Request) {
               }}
             />
             <span style={{ fontSize: 28, fontWeight: 800, color: '#7C3AED', letterSpacing: '-0.5px' }}>
-              컬러랩
+              ColorLab
             </span>
           </div>
           <span style={{ fontSize: 15, color: '#9CA3AF', letterSpacing: '0.12em' }}>
@@ -114,7 +114,7 @@ export async function GET(request: Request) {
         {/* 메인 */}
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
           <p style={{ fontSize: 20, color: '#9CA3AF', marginBottom: 14 }}>
-            나의 퍼스널컬러는
+            My personal color is
           </p>
           <h1
             style={{
@@ -126,10 +126,10 @@ export async function GET(request: Request) {
               letterSpacing: '-2px',
             }}
           >
-            {colorType}
+            {typeEn}
           </h1>
           <p style={{ fontSize: 22, color: '#6B7280', marginBottom: 48 }}>
-            {displayName}
+            Korean 8-season personal color
           </p>
 
           {/* 컬러 칩 + 톤 배지 */}
@@ -165,14 +165,14 @@ export async function GET(request: Request) {
                 fontWeight: 800,
               }}
             >
-              {tone}
+              {TONE_EN[tone]}
             </div>
           </div>
         </div>
 
         {/* 하단 */}
         <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
-          <span style={{ fontSize: 15, color: '#9CA3AF' }}>colorlab.kr</span>
+          <span style={{ fontSize: 15, color: '#9CA3AF' }}>ColorLab</span>
         </div>
       </div>
     ),
