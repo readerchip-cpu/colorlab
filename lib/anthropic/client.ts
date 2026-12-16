@@ -7,7 +7,21 @@ const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 });
 
-const MODEL = 'claude-sonnet-4-6';
+const MODEL = 'claude-opus-5-5';
+
+// Opus 5.5 는 thinking 이 항상 켜져 있어 응답 앞에 thinking 블록이 올 수 있다.
+// content[0] 대신 text 블록만 모아서 읽는다.
+function extractText(response: Anthropic.Message, label: string): string {
+  if (response.stop_reason === 'refusal') {
+    console.error(`[Claude/${label}] refusal:`, response.stop_details);
+    throw new Error('AI 가 요청을 거절했습니다.');
+  }
+  return response.content
+    .filter((b): b is Anthropic.TextBlock => b.type === 'text')
+    .map((b) => b.text)
+    .join('')
+    .trim();
+}
 
 // ── 내부 응답 코드 → 한국어 레이블 ────────────────────────────
 
@@ -158,7 +172,8 @@ export async function generateFreeResult(
 ): Promise<string> {
   const response = await anthropic.messages.create({
     model: MODEL,
-    max_tokens: 300,
+    max_tokens: 2000, // thinking 토큰 포함 — 300 이면 thinking 만으로 잘릴 수 있다
+    output_config: { effort: 'low' },
     system: [
       {
         type: 'text',
@@ -185,8 +200,7 @@ ${formatAnswers(answers)}
     ],
   });
 
-  const block = response.content[0];
-  return block.type === 'text' ? block.text.trim() : '';
+  return extractText(response, 'freeResult');
 }
 
 // ── 2. 유료 전체 리포트 — 7개 섹션 마크다운 (개선판) ─────────
@@ -260,9 +274,11 @@ ${section7}`;
       ]
     : userText;
 
-  const response = await anthropic.messages.create({
+  // thinking 토큰까지 max_tokens 에 포함되므로 여유를 두고, 큰 max_tokens 는 스트리밍으로 받는다.
+  const response = await anthropic.messages.stream({
     model: MODEL,
-    max_tokens: 16000,
+    max_tokens: 32000,
+    output_config: { effort: 'medium' },
     system: [
       {
         type: 'text',
@@ -271,15 +287,14 @@ ${section7}`;
       },
     ] as Anthropic.TextBlockParam[],
     messages: [{ role: 'user', content: userContent }],
-  });
+  }).finalMessage();
 
   if (response.stop_reason === 'max_tokens') {
     console.error(`[Claude/fullReport] ⚠️ 응답이 max_tokens 한계로 잘렸습니다 (output: ${response.usage?.output_tokens}tok)`);
     throw new Error('리포트가 토큰 한계로 잘렸습니다. max_tokens를 늘려주세요.');
   }
 
-  const block = response.content[0];
-  const text = block.type === 'text' ? block.text.trim() : '';
+  const text = extractText(response, 'fullReport');
 
   // 필수 섹션 헤더 존재 여부 확인
   const requiredSections = ['[섹션 1]', '[섹션 2]', '[섹션 3]', '[섹션 4]', '[섹션 5]', '[섹션 6]'];
@@ -578,9 +593,10 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
       ]
     : prompt;
 
-  const response = await anthropic.messages.create({
+  const response = await anthropic.messages.stream({
     model: MODEL,
-    max_tokens: 16000,
+    max_tokens: 32000,
+    output_config: { effort: 'medium' },
     system: [
       {
         type: 'text',
@@ -598,20 +614,18 @@ hex 값은 반드시 '#RRGGBB' 형식의 실제 색상 코드를 사용하세요
       },
     ] as Anthropic.TextBlockParam[],
     messages: [{ role: 'user', content: userContent }],
-  });
+  }).finalMessage();
 
   if (response.stop_reason === 'max_tokens') {
     console.error(`[Claude/reportData] ⚠️ 응답이 max_tokens 한계로 잘렸습니다 (output: ${response.usage?.output_tokens}tok)`);
     throw new Error('리포트 JSON이 토큰 한계로 잘렸습니다. max_tokens를 늘려주세요.');
   }
 
-  const block = response.content[0];
-  if (block.type !== 'text') {
+  // JSON 추출 — 마크다운 코드블록이 포함된 경우 처리
+  const raw = extractText(response, 'reportData');
+  if (!raw) {
     throw new Error('Unexpected response type from Claude');
   }
-
-  // JSON 추출 — 마크다운 코드블록이 포함된 경우 처리
-  const raw = block.text.trim();
 
   let jsonText = raw;
   if (jsonText.startsWith('```json')) {
