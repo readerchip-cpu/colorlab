@@ -6,7 +6,6 @@ import { TYPE_DISPLAY } from '@/lib/colorData';
 import PaymentWidget from '@/components/payment/PaymentWidget';
 import PaypalButton from '@/components/pay/PaypalButton';
 import MetaPixelEvent from '@/components/MetaPixelEvent';
-import KarrotPixelEvent from '@/components/KarrotPixelEvent';
 import type { PersonalColorType } from '@/types';
 import { adminClient } from '@/lib/supabase/admin';
 
@@ -59,7 +58,6 @@ export default async function PayPage({ params, searchParams }: Props) {
   return (
     <main className="min-h-screen bg-gray-50 pb-16 dark:bg-gray-950">
       <MetaPixelEvent event="InitiateCheckout" />
-      <KarrotPixelEvent event="InitiateCheckout" />
       <div className="mx-auto max-w-lg px-5 pt-10">
 
         {/* 헤더 */}
@@ -224,7 +222,7 @@ export default async function PayPage({ params, searchParams }: Props) {
             </li>
             <li>
               <strong className="text-gray-900 dark:text-gray-200">Refunds:</strong>
-              <span className="ml-1">Because the report is digital content, it can't be refunded once viewed. If a technical error keeps you from getting your report, you'll get a full refund.</span>
+              <span className="ml-1">Full refund within 7 days if you haven&apos;t uploaded a photo yet. Once your report is created, refunds are for technical errors or duplicate charges only.</span>
             </li>
             <li>
               <strong className="text-gray-900 dark:text-gray-200">Contact:</strong>

@@ -465,7 +465,7 @@ export default function LandingPage() {
             <div className="border-l-4 border-violet-600 pl-4">
               <p className="mb-1 text-sm font-bold text-gray-900 dark:text-white">🔄 Refund policy</p>
               <p className="text-sm text-gray-600 dark:text-gray-400">
-                Because this is digital content, refunds aren&apos;t available once you&apos;ve opened your report. If a technical error stops your report from being delivered, you get a full refund.
+                Full refund within 7 days if you haven&apos;t uploaded a photo yet. Once your report is created, it can&apos;t be refunded unless a technical error stops it from being delivered or you were charged twice.
               </p>
               <Link href="/refund" className="mt-1 inline-block text-sm text-violet-600 underline dark:text-violet-400">
                 Read the full refund policy →
@@ -489,10 +489,10 @@ export default function LandingPage() {
 
           <div className="mb-5 flex flex-wrap gap-x-5 gap-y-2 text-xs">
             <a
-              href="mailto:readerchip@gmail.com"
+              href="mailto:kumokiri@naver.com"
               className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400"
             >
-              Contact: readerchip@gmail.com
+              Contact: kumokiri@naver.com
             </a>
             <Link href="/privacy" className="text-gray-500 transition-colors hover:text-violet-600 dark:text-gray-400 dark:hover:text-purple-400">
               Privacy Policy

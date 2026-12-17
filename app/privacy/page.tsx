@@ -1,4 +1,4 @@
-// DRAFT translation 2026-12-16 — needs legal review before launch
+// 2026-12-17 미국 출시용 검토본(Claude 검토, 변호사 검토 아님). 추적 도구(layout.tsx)나 처리 업체가 바뀌면 제1·4·8조를 같이 고친다.
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import BusinessInfo from '@/components/BusinessInfo';
@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy | ColorLab',
 };
 
-const LAST_UPDATED = 'May 1, 2025';
+const LAST_UPDATED = 'December 17, 2026';
 
 interface SectionProps {
   number: string;
@@ -81,40 +81,39 @@ export default function PrivacyPage() {
           <p className="text-xs text-gray-400">Effective: {LAST_UPDATED} · Last updated: {LAST_UPDATED}</p>
         </div>
 
-        {/* TODO(legal): US version needs review — cites Korea's Personal Information Protection Act */}
         <div className="mb-8 rounded-2xl border border-violet-100 bg-violet-50/60 p-5 text-sm leading-relaxed text-violet-800">
-          ColorLab (the &ldquo;Service&rdquo;) values your personal information and complies with Korea&apos;s
-          Personal Information Protection Act and related laws. This policy explains what personal information
-          the Service collects, why, how long it is kept, and your rights.
+          ColorLab (the &ldquo;Service&rdquo;) is run by a business registered in the Republic of Korea, so Korea&apos;s
+          Personal Information Protection Act applies to us. We also honor the privacy rights of people in the United
+          States and other countries described in Article 7. This policy explains what we collect, why, who we share
+          it with, how long we keep it, and your choices. We do not sell your personal information.
         </div>
 
         <Section number="1" title="Personal Information We Collect">
-          {/* TODO(legal): US version needs review — English checkout uses PayPal, not PortOne */}
           <Table
             rows={[
-              ['Email address', 'Sending your report link after payment; service notices'],
-              ['Quiz answers (Q1–Q11)', 'Determining your personal color type; generating the AI report'],
-              ['Payment information', 'Processed directly by PortOne (payment gateway). ColorLab does not collect or store card numbers or other financial information'],
-              ['Face photo (optional)', 'Deleted immediately after analysis. Not stored permanently on our servers (see Article 5)'],
-              ['Order ID · payment key', 'Kept only to process cancellations and refunds'],
+              ['Name and email address', 'Received from PayPal when you pay, plus the first name you type on the upload screen. Used to deliver your report and answer you'],
+              ['Quiz answers', 'Determining your personal color type; generating the AI report'],
+              ['Face photos (1–3)', 'Analyzed and then discarded. Not stored on our servers (see Article 5)'],
+              ['Payment details', 'Processed by PayPal. We receive the PayPal order and transaction IDs, the amount and the payer\'s name and email. We never see or store card or bank numbers'],
+              ['How you found us', 'The referring site and campaign tags in the link you clicked (for example utm_source), to learn which channels work'],
+              ['Device and usage data', 'Pages viewed and basic device information, collected by our hosting provider and by the Meta Pixel (see Article 8)'],
             ]}
           />
         </Section>
 
         <Section number="2" title="Why We Collect Personal Information">
-          {/* TODO(legal): US version needs review — cites Korean E-Commerce Act and Framework Act on National Taxes */}
           <P>① To generate and provide your AI personal color report</P>
           <P>② To confirm payment and email you your report link</P>
           <P>③ To process cancellation and refund requests</P>
-          <P>④ To meet legal obligations (Korean E-Commerce Act, Framework Act on National Taxes, etc.)</P>
+          <P>④ To measure which ads and posts bring visitors (Article 8)</P>
+          <P>⑤ To keep transaction records that Korean law requires of a Korea-registered seller</P>
         </Section>
 
         <Section number="3" title="Retention Period">
-          {/* TODO(legal): US version needs review — 5-year retention cites Article 6 of the Korean E-Commerce Act */}
           <Table
             rows={[
               ['Email address · quiz answers · AI report', '1 year from your last visit (or until you ask us to delete it)'],
-              ['Payment records (order ID, payment key, amount, email)', '5 years from the payment date (Article 6 of the Korean E-Commerce Act)'],
+              ['Payment records (order ID, payment key, amount, email)', '5 years from the payment date, as Korean e-commerce law requires of us'],
               ['Face photo', 'Deleted as soon as the analysis is complete — not retained'],
             ]}
           />
@@ -124,17 +123,24 @@ export default function PrivacyPage() {
           </P>
         </Section>
 
-        <Section number="4" title="Sharing with Third Parties">
-          <P>As a rule, the Service does not provide your personal information to third parties.</P>
+        <Section number="4" title="Service Providers and Sharing">
+          <P>We use these providers to run the Service. Each gets only what it needs for its job:</P>
+          <Table
+            rows={[
+              ['PayPal', 'Payment processing'],
+              ['Anthropic (Claude API)', 'AI analysis of your quiz answers and photos'],
+              ['Supabase', 'Database for your quiz answers and report (servers in the United States)'],
+              ['Vercel', 'Website hosting'],
+              ['Resend', 'Sending your report email'],
+              ['Meta Platforms', 'Ad measurement through the Meta Pixel (Article 8)'],
+            ]}
+          />
           <P>
-            The following are exceptions:
+            Apart from these providers, we share personal information only with your consent or when the law requires it.
+            We do not sell your personal information.
           </P>
-          <ul className="list-inside list-disc space-y-1 pl-1">
-            <li>when you have agreed in advance</li>
-            <li>when required by law or requested by investigative authorities</li>
-          </ul>
           <P>
-            Payments are processed through PortOne, and the payment gateway&apos;s own privacy policy applies to that processing.
+            Your information is processed in the United States and the Republic of Korea, where we and our providers operate.
           </P>
         </Section>
 
@@ -178,10 +184,15 @@ export default function PrivacyPage() {
         <Section number="7" title="Your Rights and How to Exercise Them">
           <P>You may exercise the following rights at any time:</P>
           <ul className="list-inside list-disc space-y-1 pl-1">
-            <li>request to view or correct your personal information</li>
-            <li>request deletion of your personal information (right to be forgotten)</li>
-            <li>request that we stop processing your personal information</li>
+            <li>ask what personal information we hold about you and get a copy</li>
+            <li>ask us to correct or delete it</li>
+            <li>ask us to stop processing it</li>
+            <li>opt out of ad measurement (Article 8)</li>
           </ul>
+          <P>
+            These rights apply wherever you live, including under US state privacy laws. We won&apos;t treat you
+            differently for using them.
+          </P>
           <P>
             To exercise these rights, email{' '}
             <a href="mailto:kumokiri@naver.com" className="text-[#7C3AED] hover:underline">
@@ -192,30 +203,41 @@ export default function PrivacyPage() {
         </Section>
 
         <Section number="8" title="Cookies and Automatically Collected Information">
-          <P>The Service does not use its own cookies.</P>
           <P>
-            However, third-party services such as Supabase (database), Vercel (hosting) and Anthropic (AI analysis)
-            may collect technical information on their own, which is governed by each service&apos;s privacy policy.
+            We use the <strong>Meta Pixel</strong>, which sets cookies and tells Meta when you view a page, start checkout
+            or complete a purchase, so we can see which ads work. We don&apos;t send Meta your photos, quiz answers,
+            name or email. Meta may combine this with what it already knows about you under its own privacy policy.
+          </P>
+          <P>
+            To opt out, block third-party cookies in your browser, turn on Global Privacy Control, or change your
+            ad settings in your Meta account. Your browser&apos;s own storage is also used to remember how you arrived
+            (for the visit only) and to keep the on-device photo copy described in Article 5.
           </P>
         </Section>
 
         <Section number="9" title="Privacy Officer">
-          {/* TODO(legal): US version needs review — Korean Privacy Officer requirement and Korean regulator contacts */}
           <Table
             rows={[
               ['Name', 'Hyungjin Lee'],
               ['Email', 'kumokiri@naver.com'],
-              ['Phone', '010-2060-7039'],
+              ['Phone', '+82 10-2060-7039'],
               ['Response time', 'Within 10 business days of receipt'],
             ]}
           />
           <P>
-            To report or get advice on a privacy violation, you can contact Korea&apos;s Personal Information
-            Protection Commission (privacy.go.kr) or the Korea Internet &amp; Security Agency (kisa.or.kr).
+            You can also complain to Korea&apos;s Personal Information Protection Commission (privacy.go.kr) or to the
+            privacy regulator where you live.
           </P>
         </Section>
 
-        <Section number="10" title="Changes to This Policy">
+        <Section number="10" title="Children">
+          <P>
+            The Service is not directed to children under 13, and we don&apos;t knowingly collect their information.
+            If you believe a child under 13 has given us information, email us and we will delete it.
+          </P>
+        </Section>
+
+        <Section number="11" title="Changes to This Policy">
           <P>
             This Privacy Policy may be updated due to changes in the law or the Service.
             We will announce any changes within the Service 7 days before they take effect.

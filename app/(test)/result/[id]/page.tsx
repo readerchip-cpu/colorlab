@@ -7,7 +7,6 @@ import { getSeasonFromType, getToneFromType } from '@/lib/colorLogic';
 import { TYPE_EN, TYPE_DISPLAY, TONE_EN, SEASON_GRADIENT, TYPE_PALETTE, TYPE_DESCRIPTION } from '@/lib/colorData';
 import ColorPalette from '@/components/result/ColorPalette';
 import ShareModal from '@/components/share/ShareModal';
-import KarrotPixelEvent from '@/components/KarrotPixelEvent';
 import MetaPixelEvent from '@/components/MetaPixelEvent';
 import type { PersonalColorType } from '@/types';
 
@@ -65,7 +64,6 @@ export default async function ResultPage({ params }: Props) {
 
   return (
     <main className="min-h-screen bg-white pb-28 dark:bg-gray-900">
-      <KarrotPixelEvent event="ViewContent" />
       <MetaPixelEvent event="ViewContent" />
 
       {/* ── 1. 헤더 ── */}

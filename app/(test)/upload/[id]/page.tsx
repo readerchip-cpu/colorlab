@@ -3,7 +3,6 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getTestSession } from '@/lib/utils/session';
 import UploadZone from '@/components/upload/UploadZone';
-import KarrotPixelEvent from '@/components/KarrotPixelEvent';
 import MetaPixelEvent from '@/components/MetaPixelEvent';
 import type { ReportData } from '@/types/report';
 
@@ -44,7 +43,6 @@ export default async function UploadPage({ params, searchParams }: Props) {
 
   return (
     <main className="min-h-screen bg-gray-50 pb-16">
-      {!retake && <KarrotPixelEvent event="Purchase" />}
       {!retake && <MetaPixelEvent event="Purchase" />}
       <div className="mx-auto max-w-lg px-5 pt-10">
 

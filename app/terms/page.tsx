@@ -1,4 +1,4 @@
-// DRAFT translation 2026-12-16 — needs legal review before launch
+// 2026-12-17 미국 출시용 검토본(Claude 검토, 변호사 검토 아님). 환불 기준은 /refund 와 같이 고친다.
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import BusinessInfo from '@/components/BusinessInfo';
@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'Terms of Service | ColorLab',
 };
 
-const LAST_UPDATED = 'May 1, 2025';
+const LAST_UPDATED = 'December 17, 2026';
 const PRICE_LABEL = '$6.99 (USD)';
 
 interface SectionProps {
@@ -82,10 +82,15 @@ export default function TermsPage() {
           </Notice>
         </Section>
 
-        <Section number="2" title="User Obligations">
+        <Section number="2" title="Eligibility and User Obligations">
+          <P>
+            You must be at least 18 years old to buy the paid report, or have a parent&apos;s or guardian&apos;s
+            permission. The Service is not directed to children under 13, and you may not upload a photo of a child
+            under 13.
+          </P>
           <P>You may not:</P>
           <ul className="list-inside list-disc space-y-1 pl-1">
-            <li>use another person&apos;s personal information (including photos) without permission</li>
+            <li>upload a photo of another person without their permission</li>
             <li>interfere with the operation of the Service or place excessive load on its servers</li>
             <li>redistribute analysis reports for commercial purposes without permission</li>
             <li>act in violation of the law or public order and morals</li>
@@ -93,15 +98,13 @@ export default function TermsPage() {
         </Section>
 
         <Section number="3" title="Payment and Access">
-          {/* TODO(legal): US version needs review — English checkout uses PayPal, not PortOne */}
-          <P>① To use the paid service, you must pay through the payment method provided in the Service (PortOne).</P>
-          <P>② After payment, you can view and download the report linked to your session ID for 3 months from the payment date.</P>
-          <P>③ Each payment applies to one session for one user and may not be transferred to a third party.</P>
-          <P>④ If you lose your session ID (URL), you can request that it be resent to the email address you entered at checkout.</P>
+          <P>① The paid report costs {PRICE_LABEL}, charged once through PayPal. There is no subscription and no recurring charge. Your card or bank may add its own foreign-transaction fee.</P>
+          <P>② After payment, you can view and download the report linked to your session for at least 3 months from the payment date.</P>
+          <P>③ Each payment covers one analysis for one person and may not be transferred to someone else. If our photo check rates your result as low confidence, you may run one free retake.</P>
+          <P>④ If you lose your report link, email us from the address on your PayPal payment and we will resend it.</P>
         </Section>
 
         <Section number="4" title="Refund Policy">
-          {/* TODO(legal): US version needs review — 24-hour window here conflicts with the 1-hour window on /refund */}
           <div className="overflow-x-auto rounded-xl border border-gray-100">
             <table className="w-full text-xs">
               <thead>
@@ -112,12 +115,12 @@ export default function TermsPage() {
               </thead>
               <tbody className="text-sm text-gray-600">
                 <tr className="border-b border-gray-50">
-                  <td className="px-4 py-3">Paid but report not yet viewed (within 24 hours)</td>
+                  <td className="px-4 py-3">Paid, but you haven&apos;t uploaded a photo yet (within 7 days of payment)</td>
                   <td className="px-4 py-3 font-medium text-emerald-600">Full refund</td>
                 </tr>
                 <tr className="border-b border-gray-50">
-                  <td className="px-4 py-3">After viewing the report (service used)</td>
-                  <td className="px-4 py-3 text-gray-500">Generally non-refundable<br />(refunded if caused by a service error)</td>
+                  <td className="px-4 py-3">After your report has been created</td>
+                  <td className="px-4 py-3 text-gray-500">Generally non-refundable<br />(refunded for a technical error or a duplicate charge)</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3">Report not generated due to a service failure</td>
@@ -131,7 +134,8 @@ export default function TermsPage() {
             <a href="mailto:kumokiri@naver.com" className="text-[#7C3AED] hover:underline">
               kumokiri@naver.com
             </a>{' '}
-            with your order number. Requests are processed within 3 business days of receipt.
+            with your PayPal transaction ID. We reply within 3 business days. Full details are in our{' '}
+            <Link href="/refund" className="text-[#7C3AED] hover:underline">Refund Policy</Link>.
           </P>
         </Section>
 
@@ -161,18 +165,23 @@ export default function TermsPage() {
           <Notice>
             This Service provides general guidance on personal color for reference purposes.
           </Notice>
-          <P>① The Service does not guarantee the absolute accuracy of analysis results.</P>
+          <P>① The Service does not guarantee the absolute accuracy of analysis results. It is a style guide, not medical or dermatological advice.</P>
           <P>② You are responsible for any purchase or treatment decisions you make based on the results.</P>
           <P>③ The Service is not responsible for data loss caused by the user.</P>
           <P>④ The Service is not responsible for interruptions caused by force majeure, such as natural disasters or network failures.</P>
+          <P>⑤ Product suggestions link to ordinary store pages. We don&apos;t earn a commission, and the store&apos;s own terms and prices apply to anything you buy there.</P>
+          <P>⑥ To the extent the law allows, our total liability to you for any claim is limited to the amount you paid for the report. Nothing in these Terms limits liability that cannot be limited by law.</P>
         </Section>
 
         <Section number="8" title="Dispute Resolution and Governing Law">
-          {/* TODO(legal): US version needs review — Korean governing law / Seoul court jurisdiction */}
-          <P>These Terms are governed by the laws of the Republic of Korea, and the Seoul Central District Court
-            shall be the court of first instance for any dispute between the Service and users.</P>
           <P>
-            If a dispute arises, we will first try to resolve it through{' '}
+            ColorLab is a business registered in the Republic of Korea, and these Terms are governed by Korean law.
+            This does not take away any consumer protection that the law of the country or state where you live
+            gives you and that cannot be waived by agreement, including your right to bring a claim in your local courts
+            where that law allows it.
+          </P>
+          <P>
+            If a problem comes up, please contact us first and we will try to resolve it within 30 days:{' '}
             <a href="mailto:kumokiri@naver.com" className="text-[#7C3AED] hover:underline">
               kumokiri@naver.com
             </a>

@@ -25,10 +25,10 @@ export default function GlobalError({ error, reset }: Props) {
         <br />
         If it keeps happening, email us at{' '}
         <a
-          href="mailto:readerchip@gmail.com"
+          href="mailto:kumokiri@naver.com"
           className="text-[#7C3AED] hover:underline"
         >
-          readerchip@gmail.com
+          kumokiri@naver.com
         </a>
         .
       </p>

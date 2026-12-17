@@ -1,5 +1,6 @@
-// DRAFT translation 2026-12-16 — needs legal review before launch
+// 2026-12-17 미국 출시용 검토본(Claude 검토, 변호사 검토 아님). 환불 기준은 /terms 제4조와 같아야 한다.
 import type { Metadata } from 'next';
+import BusinessInfo, { BIZ } from '@/components/BusinessInfo';
 
 export const metadata: Metadata = {
   title: 'Refund Policy - ColorLab',
@@ -15,78 +16,64 @@ export default function RefundPolicyPage() {
         <section>
           <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">1. General Principle</h2>
           <p>
-            The detailed personal color analysis report provided by ColorLab (the &ldquo;Company&rdquo;) is digital content
-            and cannot be refunded once you have viewed it after payment.
+            The ColorLab report is digital content that our AI creates for you after you upload a photo. Once your
+            report has been created, it can&apos;t be returned, so refunds after that point are limited to the cases
+            below.
           </p>
         </section>
 
         <section>
-          {/* TODO(legal): US version needs review — 1-hour window here conflicts with the 24-hour window in /terms */}
-          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">2. When a Refund Is Available</h2>
+          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">2. When You Get a Full Refund</h2>
           <ul className="ml-4 space-y-2">
-            <li>• The report was not delivered properly because of a technical error</li>
-            <li>• You have not viewed the report and you request a refund within 1 hour of payment</li>
-            <li>• The analysis could not be completed because of a system error during photo upload or AI analysis</li>
-            <li>• You were charged twice for the same product (refund applies to the duplicate charge only)</li>
+            <li>• You paid but haven&apos;t uploaded a photo yet, and you ask within 7 days of payment</li>
+            <li>• A technical error kept your report from being created or delivered, and we can&apos;t fix it with a new report</li>
+            <li>• You were charged twice for the same report (we refund the duplicate charge)</li>
           </ul>
         </section>
 
         <section>
-          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">3. When a Refund Is Not Available</h2>
+          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">3. When a Refund Isn&apos;t Available</h2>
           <ul className="ml-4 space-y-2">
-            <li>• You have viewed the report or downloaded the PDF</li>
-            <li>• A simple change of mind or subjective dissatisfaction with the result</li>
-            <li>• More than 1 hour has passed since payment and the analysis was completed normally</li>
+            <li>• Your report was created normally and you changed your mind or disagree with the result</li>
+            <li>• More than 7 days have passed since payment and you haven&apos;t uploaded a photo</li>
           </ul>
+          <p className="mt-3">
+            If you think lighting or your camera threw off the result, use the free retake offered in your report
+            when our photo check rates it as low confidence.
+          </p>
         </section>
 
         <section>
           <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">4. How to Request a Refund</h2>
           <ul className="ml-4 space-y-2">
-            <li>• Email: kumokiri@naver.com</li>
-            <li>• Phone: 010-2060-7039</li>
-            <li>• Processing time: 3–5 business days (after we confirm the reason for the refund)</li>
-            <li>• Please include: order number, the email used at checkout, and the reason for the refund</li>
+            <li>• Email {BIZ.email} with your PayPal transaction ID, the email on your PayPal payment and the reason</li>
+            <li>• We reply within 3 business days</li>
           </ul>
         </section>
 
         <section>
-          {/* TODO(legal): US version needs review — names Korean payment gateways; English checkout uses PayPal */}
-          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">5. Refund Processing</h2>
-          <p className="mb-2">
-            Refunds are issued to the original payment method and may take 3–7 business days depending on your card issuer.
-          </p>
+          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">5. How Refunds Are Paid</h2>
           <p>
-            Cancellations are processed automatically through the payment gateway (KG Inicis / KakaoPay / Naver Pay),
-            and a cancellation notice is sent to the email you entered at checkout.
+            Approved refunds go back to your PayPal account or the card you paid with through PayPal. PayPal usually
+            shows the refund right away; a card may take 5–10 business days to show it.
           </p>
         </section>
 
         <section>
-          {/* TODO(legal): US version needs review — cites Korea's Act on Consumer Protection in Electronic Commerce */}
-          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">6. Dispute Resolution</h2>
+          <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">6. If We Can&apos;t Agree</h2>
           <p>
-            Any dispute about this refund policy will be resolved through mutual discussion between the Company and the member.
-            If no agreement is reached, Korea&apos;s Act on the Consumer Protection in Electronic Commerce and related laws apply.
+            Please contact us first. If we can&apos;t resolve it, you keep any rights you have under PayPal&apos;s Buyer
+            Protection and under the consumer protection laws that apply to you.
           </p>
         </section>
 
         <section className="mt-10 border-t border-gray-200 pt-6 dark:border-gray-700">
-          {/* TODO(legal): US version needs review — Korean business registration details */}
           <h2 className="mb-3 text-lg font-bold text-gray-900 dark:text-white">Business Information</h2>
-          <div className="space-y-1 text-xs text-gray-600 dark:text-gray-400">
-            <p>Business name: ColorLab</p>
-            <p>Representative: Hyungjin Lee</p>
-            <p>Business registration number: 602-18-96743</p>
-            <p>Mail-order business report number: 2026-경기양주-1851</p>
-            <p>Address: 704-103, 141 Samsung-ro 58beon-gil, Yangju-si, Gyeonggi-do, Republic of Korea</p>
-            <p>Email: kumokiri@naver.com</p>
-            <p>Phone: 010-2060-7039</p>
-          </div>
+          <BusinessInfo />
         </section>
 
         <p className="mt-8 text-xs text-gray-500 dark:text-gray-400">
-          This refund policy is effective as of May 27, 2026.
+          This refund policy is effective as of December 17, 2026.
         </p>
       </div>
     </div>

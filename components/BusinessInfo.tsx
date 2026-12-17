@@ -1,25 +1,27 @@
-const BIZ = {
-  name:       '컬러랩',
-  ceo:        '이형진',
+// 영문 표기 2026-12-17 — 대표자 이름은 여권 영문 철자와 같아야 한다(사용자 확인 필요).
+// 주소는 도로명주소 공식 영문 표기(juso.go.kr) 순서: 동-호, 건물번호 도로명, 시, 도, 국가.
+export const BIZ = {
+  name:       'ColorLab (컬러랩)',
+  ceo:        'Hyungjin Lee',
   regNo:      '602-18-96743',
-  mailOrder:  '제2026-경기양주-1851호',
-  address:    '경기도 양주시 삼숭로58번길 141 704-103',
+  mailOrder:  '2026-Gyeonggi Yangju-1851',
+  address:    '704-103, 141 Samsung-ro 58beon-gil, Yangju-si, Gyeonggi-do, Republic of Korea',
   email:      'kumokiri@naver.com',
-  phone:      '010-2060-7039',
+  phone:      '+82 10-2060-7039',
 } as const;
 
 export default function BusinessInfo() {
   return (
     <address className="not-italic text-xs leading-relaxed text-gray-400 dark:text-gray-500">
-      <span>Business name: {BIZ.name} (ColorLab)</span>
-      <span className="mx-1.5 opacity-40">|</span>
-      <span>Representative: {BIZ.ceo}</span>
+      <span>Business name: {BIZ.name}, a sole proprietorship registered in the Republic of Korea</span>
+      <br />
+      <span>Owner: {BIZ.ceo}</span>
       <br />
       <span>Business registration no. (Korea): {BIZ.regNo}</span>
       <br />
-      <span>Online business registration no. (Korea): {BIZ.mailOrder}</span>
+      <span>Mail-order business registration no. (Korea): {BIZ.mailOrder}</span>
       <br />
-      <span>Address (Republic of Korea): {BIZ.address}</span>
+      <span>Address: {BIZ.address}</span>
       <br />
       <span>Email: </span>
       <a
