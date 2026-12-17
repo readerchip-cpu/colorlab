@@ -1,0 +1,80 @@
+{
+  "id": "P09",
+  "persona": {
+    "label": "Linda, 은퇴한 학교 행정직, 피닉스 AZ",
+    "gender": "female",
+    "age": 63,
+    "country": "US (Phoenix, Arizona)",
+    "income": "연금 + 사회보장연금 합쳐 연 약 $45k, 고정수입",
+    "prior_services": "수십 년 전 오프라인 4계절 컬러 분석(Color Me Beautiful 식)을 한 번 받음. 화장품은 CVS/Walgreens 약국 브랜드와 Dillard's 백화점 카운터에서 구입. AI 서비스는 불신하고 온라인에 사진 올리는 것을 꺼림. 해외 사이트에서 사기 시도를 겪은 뒤로 경계 중."
+  },
+  "stage1": {
+    "decision": "no",
+    "intent_0_10": 2,
+    "price_feeling": "fair",
+    "drop_point": "paywall",
+    "reasons_to_buy": [
+      "$6.99 일회성 결제에 구독이 아니라는 점은 마음에 듦. 잃어도 큰돈은 아님",
+      "무료 퀴즈 2분에 결과 한 줄이 나오니 호기심은 생김. 나는 수십 년 전 4계절 분석을 받았는데 지금 머리가 은발로 바뀌어서 다시 확인해 보고 싶긴 함",
+      "PayPal로 결제하면 카드번호를 이 사이트에 직접 주지 않아도 됨",
+      "100% 사진 없이도 퀴즈 결과는 공짜로 볼 수 있다는 점"
+    ],
+    "hesitations": [
+      "사진을 AI 회사(Anthropic)로 보낸다는 문구. 삭제는 30일 뒤라고 하는데, 30일은 내게 길고 '우리 팀은 안 연다'는 말은 확인할 방법이 없음",
+      "한국의 개인사업자, 연락처가 naver.com 이메일과 한국 전화번호. 해외 사기 시도를 겪어서 이 부분에서 바로 불안해짐. 미국 회사가 아니니 문제가 생기면 따질 곳이 없음",
+      "후기가 딱 2개, 그것도 한국 중고거래 앱 Karrot에서 번역한 것. 내 또래 미국인 후기는 하나도 없음",
+      "정확도를 공개하지 않음. '오프라인 상담과 다를 수 있다'고 스스로 말함. 7달러라도 틀리면 그냥 버리는 돈",
+      "환불은 사진 올리기 전까지만. 즉 사진을 올려야 결과를 볼 수 있는데 올리고 나면 환불이 안 됨. 이게 구조상 제일 마음에 걸림",
+      "8계절, 한국식 드레이핑 같은 말이 내게는 낯섦. 나는 Spring/Summer/Autumn/Winter 4개로 배웠고 굳이 8개로 나눠야 하는지 모르겠음",
+      "추천 화장품이 K-뷰티 위주라고 하는데 나는 rom&nd, 3CE 같은 브랜드를 모름. CVS나 Dillard's에서 직접 발라보고 사는 사람임",
+      "광고에서 본 사이트를 바로 믿지 않음. 예전에 가짜 사이트 사기 시도를 겪음"
+    ],
+    "alternatives": [
+      {"name": "Dillard's / Ulta / Sephora 매장 뷰티 카운터", "why_used_or_preferred": "직접 얼굴에 발라 보고 직원이 봐 주는 것이 내게는 가장 믿을 만함. 무료이고, 사야 하는 압박도 크지 않음"},
+      {"name": "Color Me Beautiful 류 4계절 오프라인 컨설턴트(대략 $100 안팎으로 기억)", "why_used_or_preferred": "예전에 받았고 사람 눈으로 보는 방식이라 안심됨. 다만 가격이 부담이라 다시 받을 생각은 없음"},
+      {"name": "딸·친구에게 물어보기, 집 거울 앞에서 옷 대 보기", "why_used_or_preferred": "무료이고 사진을 인터넷에 올릴 필요가 없음"},
+      {"name": "Facebook 그룹/YouTube의 무료 컬러 분석 영상", "why_used_or_preferred": "사진 안 올리고 설명만 봄. 그래도 신뢰도는 낮음"}
+    ],
+    "what_would_change_mind": [
+      "미국 회사이거나 미국 연락처(주소·전화), 또는 이름이 알려진 곳이 보증하는 경우",
+      "사진 업로드 이후에도 결과가 마음에 안 들면 환불해 주는 보장",
+      "사진을 아예 올리지 않고 퀴즈만으로 받는 버전. 사진은 즉시 삭제한다는 약속",
+      "내 또래(50~60대) 미국인의 실제 후기와 전후 사진",
+      "추천 제품이 CVS, Walgreens, Target, Dillard's에서 구할 수 있는 것 위주로 구성",
+      "친구나 딸이 먼저 써 보고 괜찮다고 말해 주는 것"
+    ],
+    "quote_en": "Seven dollars is nothing, but a Korean sole proprietor with a naver email wants my photo sent to an AI company, and I can't get a refund once I've uploaded it? I've been burned by an overseas site before. I'll go stand at the Dillard's counter instead.",
+    "quote_ko": "7달러야 별것 아니지만, 네이버 이메일을 쓰는 한국 개인사업자가 내 사진을 AI 회사로 보내고, 올리고 나면 환불도 안 된다고요? 예전에 해외 사이트에서 당한 적이 있어서 그냥 Dillard's 카운터에 가서 서 있을래요."
+  },
+  "stage2": {
+    "satisfaction_0_10": 5,
+    "liked": [
+      "14쪽이 폰 화면에 맞게 깔끔하게 정리돼 있고 읽기 쉬움. 글씨가 너무 작지 않아서 내 눈에도 괜찮음",
+      "색 팔레트에 이름과 색상이 같이 나와 있어서(Powder Pink, Soft Sky Blue 등) 옷 살 때 바로 쓸 수 있음. 가장 실용적인 부분",
+      "'피해야 할 색'과 이유가 나옴. 검정 대신 슬레이트나 네이비를 쓰라는 제안은 내게 실제로 도움이 될 만함",
+      "'How sure we are · Medium'처럼 확신 정도를 솔직히 적어 둔 점. 과장하지 않아서 오히려 신뢰가 감",
+      "내 질문에 답해 준다는 부분. 은발이 되면 어떤 색이 맞는지 같은 것을 물어볼 수 있음",
+      "은 장신구가 맞는다는 식의 짧은 요약. 4계절 때 받은 내용과 방향이 비슷하면 안심이 됨",
+      "제휴 수수료를 받지 않는다고 분명히 적은 점"
+    ],
+    "disappointed": [
+      "화장품 추천이 거의 전부 K-뷰티(rom&nd, 3CE, BBIA, dasique)이고 Olive Young Global 링크. 나는 어느 브랜드도 모르고, 배송비와 배송 기간, 세관 문제를 모름. 해외 사이트에서 결제하는 것은 내가 가장 꺼리는 일",
+      "립 4개가 전부 매트나 틴트 계열이라 63세 입술과 주름에 맞는지 모르겠음. 건조하고 갈라져 보일까 걱정됨. 성숙한 피부에 대한 고려가 전혀 안 보임",
+      "파운데이션도 Maybelline Fit Me Matte 같은 매트 제품이 먼저 나오는데 내 나이의 피부에는 잘 맞지 않음. 촉촉한 제품이나 주름·잡티 얘기가 없음",
+      "비슷한 컬러링의 유명인 4명이 전부 한국 배우. 나는 한 명도 모름. 미국인에게는 Michelle Pfeiffer나 Diane Keaton 같은 이름이어야 감이 옴",
+      "'Eight seasons'라는 설명을 이해하려면 한 번 더 읽어야 함. 내가 아는 Summer와 Light Summer가 어떻게 이어지는지 첫 장에서 알려 주면 좋겠음",
+      "내 이름이 아니라 샘플은 Emma이고 20~30대 느낌의 문구('sweet, fresh mood'). 내 나이에 맞는 톤인지 모르겠음",
+      "헤어 색 제안이 20대 위주. 흰머리·은발은 어떻게 하라는 말이 없음",
+      "정확도를 증명할 방법이 없음. 내 실제 컬러와 4계절 분석 결과가 다르게 나오면 누구 말이 맞는지 모름"
+    ],
+    "recommend": "maybe",
+    "nps_0_10": 5,
+    "share_how": "SNS에는 안 올림. 딸에게 '선물로 받았는데 색 팔레트는 쓸 만했다'고 문자로 알리거나 같이 다니는 친구 두세 명에게 PDF를 보여 줄 정도. 사진 올리는 서비스라 친구에게 권하기 전에 '사진은 올리기 조심해'라고 덧붙일 것 같음.",
+    "buy_via_link": "no",
+    "buy_via_link_detail": "Olive Young Global은 처음 보는 해외 사이트이고 내가 가장 피하고 싶은 유형. 배송비·관세·반품이 불확실하고 카드 정보를 넣기 싫음. Ulta 링크는 믿을 만하니 파운데이션이나 블러시를 볼 수는 있지만, 보고 나서 직접 매장에 가서 발라 볼 것 같음.",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "제품명을 가져가서 Ulta 매장이나 Dillard's 카운터에서 비슷한 색을 직접 발라 보고 사거나, CVS/Walgreens/Target에서 비슷한 핑크·로즈 계열 제품(예: Maybelline, L'Oreal, e.l.f.)을 찾을 것. Amazon은 가짜 제품 걱정이 있어서 판매자가 Amazon 직접 판매일 때만. 리포트에서 얻는 것은 '어떤 색 계열을 사라'는 방향이지 특정 K-뷰티 제품이 아님.",
+    "quote_en": "The color chart is genuinely useful and I like that it admits it's only 'Medium' sure. But a 63-year-old isn't going to order rom&nd lip tints from Korea. I'll take the shade names to Dillard's and try them on my own face.",
+    "quote_ko": "색 팔레트는 정말 쓸 만했고 '확신도 중간'이라고 솔직히 말해 준 점도 좋았어요. 하지만 63세가 한국에서 rom&nd 립틴트를 주문하지는 않아요. 색 이름만 들고 Dillard's에 가서 내 얼굴에 직접 발라 볼 거예요."
+  }
+}

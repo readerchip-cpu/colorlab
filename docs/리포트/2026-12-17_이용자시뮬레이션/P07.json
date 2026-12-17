@@ -1,0 +1,75 @@
+{
+ "id": "P07",
+ "persona": {
+  "label": "클레어, 영국 리즈의 중등학교 교사",
+  "gender": "female",
+  "age": 47,
+  "country": "UK (Leeds)",
+  "income": "약 £42k/년",
+  "prior_services": "퍼스널 컬러 진단 경험 없음. 보통 Boots·Superdrug에서 화장품을 사고, 머리가 세면서 예전 색이 안 어울린다고 느낌. 유튜브 메이크업·옷 색 영상을 가끔 봄."
+ },
+ "stage1": {
+  "decision": "not_now",
+  "intent_0_10": 3,
+  "price_feeling": "fair",
+  "drop_point": "paywall",
+  "reasons_to_buy": [
+    "흰머리가 늘면서 예전 색이 더 이상 안 어울린다는 게 진짜 고민이라 호기심이 있다",
+    "약 5~6파운드 수준이면 한 번 시험해 볼 만한 가격이고 구독이 아니라 1회 결제라 부담이 적다",
+    "무료 퀴즈 2분에 결과가 바로 나오고, 14쪽 PDF를 3개월 동안 다시 받을 수 있다",
+    "대면 진단(영국에서는 보통 수십 파운드 이상으로 알고 있다)에 비하면 훨씬 싸다"
+  ],
+  "hesitations": [
+    "사업자가 한국 개인사업자이고 연락처가 네이버 이메일과 한국 전화번호뿐이다. 영국 학교 교사가 사진을 보내기엔 낯설고 불안하다",
+    "후기가 한국 당근마켓의 2건뿐이고 번역본이다. 영국 사용자 사례도, 전후 사진도 없다",
+    "정확도를 측정한 적이 없고 AI 추정이라고 스스로 밝힌다. 6.99달러를 내고 틀린 결과가 나오면 환불도 안 된다(사진 올린 뒤에는 기술 오류만 환불)",
+    "얼굴 사진을 Anthropic에 보낸다는 설명은 있지만, 학교 교사로서 얼굴 사진 데이터는 신경 쓰인다(GDPR 감각)",
+    "무료 결과가 '라이트 서머' 같은 이름과 색 5개뿐이라, 흰머리가 있는 나한테 맞는 분석인지 퀴즈에서 알 수 없다",
+    "추천 제품 링크가 Olive Young Global과 Ulta인데, Ulta는 미국 전용이라 나한텐 쓸모없다. 영국 독자를 겨냥한 서비스가 아닌 느낌이다",
+    "사진 속 모델은 AI이고 샘플 보고서 주인공 Emma는 젊고 머리가 검다. 47세 흰머리 여자의 모습이 없다"
+  ],
+  "alternatives": [
+    {"name": "Colour Me Beautiful 등 영국의 대면 컬러 컨설턴트", "why_used_or_preferred": "영국에서 오래된 서비스라고 알고 있고 실제 사람이 천을 대 본다. 가격은 대략 100파운드 안팎이라고 기억하지만 확실하지 않다. 믿음은 가지만 비싸서 미루고 있었다"},
+    {"name": "유튜브 'colour analysis' 영상과 TikTok 필터", "why_used_or_preferred": "공짜다. 정확하진 않지만 놀이처럼 해볼 수 있다"},
+    {"name": "Boots·Superdrug 매장 직원/메이크업 카운터", "why_used_or_preferred": "직접 발라 보고 살 수 있다. 영국에서 사려면 어차피 여기로 가게 된다"},
+    {"name": "친한 동료·딸에게 물어보기", "why_used_or_preferred": "가장 값싸고 솔직한 의견"}
+  ],
+  "what_would_change_mind": [
+    "영국인·40~50대·흰머리 여성의 실제 결과 사례나 전후 사진",
+    "퀴즈에서 흰머리를 물어보고, 보고서에 흰머리 관리(그대로 둘지, 염색할지) 조언이 있다는 확인",
+    "UK 판매처(Boots, Superdrug, Amazon UK, Lookfantastic 등)나 영국 가격(파운드) 표시",
+    "사진이 저장되지 않는다는 걸 확인할 수 있는 영문 개인정보 처리방침과 유럽 이용자 대상 안내",
+    "미리 보기 한두 쪽이나 환불 보장(결과가 안 맞으면 환불)"
+  ],
+  "quote_en": "It's about five quid, fine, but I'm being asked to send a photo of my face to a one-man business in Korea with two reviews from a marketplace app I've never heard of. I'll think about it, which usually means no.",
+  "quote_ko": "5파운드 정도면 괜찮긴 한데, 내가 모르는 앱에서 받은 후기 2건뿐인 한국의 1인 사업자한테 얼굴 사진을 보내라는 거잖아. 생각해 본다고는 했지만 보통 그건 안 산다는 뜻이야."
+ },
+ "stage2": {
+  "satisfaction_0_10": 6,
+  "liked": [
+    "색 칩과 스와치 느낌의 팔레트(8색), 같이 입기 좋은 조합 3가지, '피해야 할 색(겨자·러스트·올리브·검정)'이 구체적이라 옷장 정리에 바로 쓸 수 있다",
+    "'올 블랙 대신 차콜·슬레이트·네이비로 바꾸라'는 조언은 교사 출근복에 실제로 써먹을 수 있다",
+    "휴대폰에서 읽기 좋은 14쪽 구성과 PDF 저장, 이메일 수신",
+    "'신뢰도 중간'과 '자연광에서 확인하세요'처럼 한계를 솔직하게 적은 점이 오히려 믿음이 간다",
+    "뷰티 제품을 쉐이드 이름까지 짚어 주는 건 일반 블로그보다 낫다"
+  ],
+  "disappointed": [
+    "내 가장 큰 고민인 흰머리 이야기가 샘플 구조에는 없다. 헤어 쪽은 갈색 염색 3가지 제안뿐이라 '흰머리를 살릴지, 염색할지'는 알려 주지 않는다",
+    "추천 제품이 대부분 K뷰티(rom&nd, 3CE, CLIO 등)이고 영국에서는 매장에서 구하기 어렵거나 배송비·관세 부담이 있다. Ulta는 영국에서 아예 못 산다",
+    "파운데이션은 '깊이는 직접 고르라'고 하고 예시 색만 줘서, 내 피부톤에 맞는 걸 못 정해 준다. 쉐이드 고르기가 가장 어려운 부분이라 결국 제일 필요한 도움이 빠졌다",
+    "추천 가격이 달러라 파운드로 환산해야 하고, 연예인 매칭은 전부 한국 배우라 내가 아는 사람이 없어서 와닿지 않는다",
+    "47세 얼굴에 맞는 피부 고민(주름, 칙칙함, 잡티) 이야기가 없다. 20~30대용 '청순·싱그러움' 분위기 문구가 많다",
+    "계절 4벌 코디가 파스텔 위주라 학교 출근용으로는 좀 어려 보인다",
+    "정확도를 확인할 방법이 없다. 내 얼굴이 맞는 건지 믿어도 되는지 모르겠다"
+  ],
+  "recommend": "maybe",
+  "nps_0_10": 5,
+  "share_how": "공개 게시는 안 한다. 같은 학교 동료들 WhatsApp 그룹에 팔레트 페이지 스크린샷 한 장과 '재미있었어, 5파운드쯤이야' 정도로 보낼 것 같다. 흰머리 고민을 가진 친한 친구 두 명에게는 따로 말해 줄 수도 있다. 인스타 스토리나 TikTok에는 얼굴 사진이 얽혀 있어서 올리지 않는다.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "Ulta 링크(Maybelline, TIRTIR 쿠션)는 영국에서 못 사니 해당 없음. Olive Young Global는 영국 배송이 되는 걸로 알지만 배송비와 관세가 얼마인지 모르고 시간이 걸린다. 립 틴트 하나(예: rom&nd 15달러 안팎)만 값싸게 시험해 보려고 하면 배송비 때문에 두세 개를 묶어 사야 할 것 같아 망설여진다. 총액이 20파운드를 넘지 않고 배송비가 바로 보이면 한 번은 해볼 수 있다.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "제품 이름으로 Boots, Superdrug, Amazon UK, Lookfantastic, Cult Beauty에서 먼저 찾는다. 같은 K뷰티가 없으면 비슷한 색의 로즈·모브 계열 립과 블러셔를 Boots 매장에서 직접 발라 보고 Maybelline이나 Revlon 같은 평소 쓰던 브랜드에서 고른다. 파운데이션은 매장 직원에게 쉐이드 매칭을 받는다. 이유는 UK 가격(파운드), 반품 가능성, 배송 속도, 그리고 직접 색을 볼 수 있기 때문이다.",
+  "quote_en": "The colour advice is genuinely useful, I'm already looking at my black jumpers differently. But half the shop links are no use to me in Leeds, and nothing in it talks about the grey coming through, which is the whole reason I paid.",
+  "quote_ko": "색 조언은 진짜 쓸 만해서 이제 내 검정 스웨터들이 다르게 보여. 그런데 쇼핑 링크 절반은 리즈에선 못 쓰고, 내가 돈 낸 진짜 이유인 흰머리 얘기는 어디에도 없어."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "P14",
+ "persona": {
+  "label": "타일러 - 덴버 IT 지원 직원, 남성 패션 커뮤니티 눈팅족",
+  "gender": "남성",
+  "age": 26,
+  "country": "미국 (콜로라도 덴버, 백인)",
+  "income": "연 약 $62k",
+  "prior_services": "퍼스널컬러 진단 경험 없음. r/malefashionadvice(MFA) 글·위키 읽음, 유튜브 남성 스타일 영상 시청, 옷은 Uniqlo·J.Crew Factory·Target·Amazon에서 구매. 화장품은 쓰지 않음(선크림·로션 정도)."
+ },
+ "stage1": {
+  "decision": "not_now",
+  "intent_0_10": 3,
+  "price_feeling": "fair",
+  "drop_point": "free_result",
+  "reasons_to_buy": [
+    "스웨터·셔츠 색을 매번 감으로 고르는데, 내 피부에 맞는 색 목록이 생기면 쇼핑이 쉬워질 것 같다",
+    "$6.99 일회성, 구독 아님이라 잃을 돈이 작다. 커피 두 잔 값 수준",
+    "무료 퀴즈 2분이라 부담 없이 시작할 수 있고, 무료 결과에 5가지 색이 나오면 일단 호기심이 생긴다",
+    "'Light Summer' 같은 분류 이름이 레딧에서 한 번쯤 본 적 있어서 낯설지 않다"
+  ],
+  "hesitations": [
+    "랜딩 이미지·문구·'Korean-style', '피부 톤 고르게', '피곤해 보이는 색'이 전부 화장 쓰는 여성 대상 느낌이다. 남자 옷 색 가이드로 쓸 수 있을지 확신이 안 선다",
+    "리포트 14쪽 중 립·블러셔·섀도·파운데이션·헤어가 6~7쪽이고 옷은 두세 쪽뿐이다. 나는 화장 안 하니 내가 사는 건 사실상 두세 쪽",
+    "샘플 리포트가 Emma라는 여자 이름에 'Powder Pink', 'Lavender Mist', 'Rose Quartz' 같은 색 이름이다. 남자 버전이 따로 있는지 안 보인다. 파우더 핑크 스웨터를 입을 일은 없다",
+    "연예인 매치가 전부 한국 여배우다. 나랑 상관이 없다",
+    "후기가 한국 당근 앱 2건뿐이고 번역본이다. 정확도 측정이 없고 실사용자 전후 사진도 없다",
+    "한국 개인사업자가 운영하고 연락처가 naver 이메일과 한국 전화번호다. 미국 회사도 아니고 언론 보도도 없다. 처음 보는 사이트에 PayPal로 결제하는 것이 찜찜하다",
+    "셀카를 AI 회사(Anthropic)로 보낸다는 점은 30일 삭제 문구가 있어서 크게 걸리진 않지만 사진 올리는 것 자체가 귀찮다",
+    "AI 추정이라고 스스로 적어 놨다. 레딧에서 사진 올리고 '나 어떤 계절 같아?' 물으면 공짜로 의견을 받을 수 있다"
+  ],
+  "alternatives": [
+    {"name": "r/malefashionadvice 와 비슷한 레딧 글, 위키", "why_used_or_preferred": "무료이고, 남성 옷 기준(네이비·올리브·차콜·버건디 같은 색)으로 설명이 나온다. 단 개인 맞춤은 아니다"},
+    {"name": "레딧에 셀카 올리고 의견 받기", "why_used_or_preferred": "무료이고 사람 눈으로 본 의견이다. 가끔 'Autumn 같다' 식의 답이 달린다"},
+    {"name": "유튜브 남성 스타일 영상, 무료 퍼스널컬러 영상", "why_used_or_preferred": "시간이 걸리지만 공짜이고, 직접 옷을 대보는 방법도 알려 준다"},
+    {"name": "Claude나 ChatGPT에 셀카를 올려 물어보기", "why_used_or_preferred": "이미 구독 중이면 추가 비용이 없다. 남자 옷 기준으로 질문을 바꿀 수 있다"},
+    {"name": "Uniqlo·J.Crew 매장에서 직접 옷을 얼굴에 대 보기", "why_used_or_preferred": "그냥 입어 보면 되고 반품도 쉽다. 제일 현실적인 방법"}
+  ],
+  "what_would_change_mind": [
+    "랜딩에 남성 예시(남성 모델, 셔츠·스웨터·재킷·타이 색 중심 샘플)가 보이면",
+    "남성용 리포트라고 해서 화장 쪽은 빠지고 옷·안경·시계 금속(실버/골드) 같은 내용이 있다는 설명이 있으면",
+    "Reddit이나 TikTok에서 남자가 실제로 쓰고 전후 사진을 올린 후기가 보이면",
+    "결제 전에 샘플 한 쪽이라도 내 결과 유형으로 옷 색 페이지를 보여 주면",
+    "$6.99가 아니라 $3~4 정도이거나 화장 파트를 뺀 가벼운 버전이 있으면"
+  ],
+  "quote_en": "I'm not wearing rom&nd lip tint, man. If this was just 'here are the sweater and shirt colors that work on you' for like three bucks I'd try it, but right now it looks like it's built for my girlfriend, not me.",
+  "quote_ko": "나 롬앤드 립틴트 안 바른다고. 그냥 '이 스웨터·셔츠 색이 너한테 맞다'만 3달러쯤에 준다면 해 보겠는데, 지금은 나 말고 여자친구용으로 만든 사이트 같아."
+ },
+ "stage2": {
+  "satisfaction_0_10": 5,
+  "liked": [
+    "5쪽 팔레트 8색 칩과 6쪽 '입지 말 것(머스터드·러스트·올리브 카키·제트 블랙)'이 한눈에 보여서 쇼핑할 때 폰으로 열어 보기 좋다",
+    "11쪽 '메인/보조/포인트' 색 구분이 옷장 짤 때 쓸 만한 구조다. 소재 색이 아니라 비율로 알려 줘서 이해가 쉽다",
+    "'전체 검은색 대신 차콜·슬레이트·쿨 네이비' 같은 문장은 남자 옷에도 그대로 쓸 수 있다",
+    "실버·화이트골드 쥬얼리, 시계·체인 금속을 고르는 힌트(14쪽)가 실용적이다",
+    "대비(contrast) 설명과 '확신도 Medium'을 솔직하게 적어 둔 점은 과장 광고 같지 않아서 믿음이 갔다",
+    "PDF가 폰 크기라 저장해 두고 쇼핑 중에 보기 편하다"
+  ],
+  "disappointed": [
+    "14쪽 중 7~10쪽 네 장이 립·블러셔·섀도·파운데이션이고 11쪽 절반이 헤어다. 나한테 쓸모 있는 건 5, 6, 11, 14쪽 정도다. 7달러 중 절반 이상이 못 쓰는 내용",
+    "색 이름이 Powder Pink, Rose Quartz, Lavender Mist 같아서 남자가 입는 옷 색으로 번역해야 한다. 어디서 'Powder Blue' 셔츠를 찾아야 할지 감이 오지만 'Cool Mint 스웨터'는 막막하다",
+    "계절별 코디 4개가 핑크 니트, 민트 미디 스커트, 라벤더 트렌치 같은 여성복이다. 남자 옷 예시가 없다",
+    "연예인 4명이 전부 한국 여배우라 나와 같은 컬러라는 말이 와닿지 않는다. 남자 배우였다면 참고했을 것",
+    "연한 파스텔 위주 팔레트면 내가 평소 입는 네이비·올리브·회색 옷장과 충돌한다. 실제로 입기 어려운 결과가 나올 수 있다",
+    "정확한지 내가 확인할 방법이 없다. 'Medium' 확신도에 AI 추정이라고 했으니 결국 옷을 대 보는 게 필요하다",
+    "옷 쇼핑 링크나 'Uniqlo에서 이 색' 같은 구체 연결이 없다. 화장품만 링크가 있다"
+  ],
+  "recommend": "maybe",
+  "nps_0_10": 5,
+  "share_how": "공개로는 안 올린다. MFA 같은 레딧이나 TikTok에 올리면 '화장품 쇼핑몰 광고냐'로 받아들일 것 같아서 안 한다. 친한 친구 두세 명 단톡방에 '이거 한번 해 봤는데 내 색은 Light Summer이래' 정도로 팔레트 캡처 한 장만 보낼 것 같다. 그것도 남자 옷에 맞는 버전이라면. 여자친구나 여동생 있는 친구에게는 '네가 해 보면 좋겠다'며 링크를 보낼 가능성이 더 크다. 이 서비스는 내 결과보다 여자 지인에게 더 어울린다.",
+  "buy_via_link": "no",
+  "buy_via_link_detail": "화장품을 쓰지 않아서 립·블러셔·섀도 링크는 전부 해당 없음. 파운데이션·쿠션(Maybelline Fit Me, TIRTIR)은 호기심에 보긴 하겠지만 사지 않는다. Olive Young Global 해외 배송은 배송비와 시간이 걸릴 것 같아 더 싫다. 여자친구가 있다면 선물로 사 줄 수는 있지만 내 구매는 아니다.",
+  "search_elsewhere": "maybe",
+  "search_elsewhere_detail": "화장품이 아니라 리포트가 알려 준 색의 옷을 찾는다. Uniqlo, J.Crew, Target(Goodfellow), Amazon에서 'powder blue oxford shirt', 'light gray crewneck sweater' 같은 키워드로 검색하고 입어 보거나 반품 가능한 곳에서 산다. 이건 ColorLab 링크와 상관없는 구매이고, 리포트가 옷 링크를 못 주니 직접 검색해야 한다.",
+  "quote_en": "Pages 5, 6 and 14 are actually useful, I'll screenshot those. But half of this is lip tint and blush, and the outfit ideas have a mint midi skirt in them. Fine as a gift, not really built for guys.",
+  "quote_ko": "5, 6, 14쪽은 진짜 쓸 만해서 캡처해 둘 거야. 근데 절반이 립틴트랑 블러셔고 코디 예시엔 민트색 미디 스커트가 있어. 선물로는 괜찮은데 남자용으로 만든 건 아니야."
+ }
+}

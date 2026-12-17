@@ -11,3 +11,4 @@
 | 날짜 | 보고서 | 링크 |
 |---|---|---|
 | 2026-12-17 | [Etsy 경쟁 상품 조사](2026-12-17_Etsy_경쟁상품_조사.html) | https://claude.ai/artifact/U54svRxy9nnK1Wn7Sjuxi8 |
+| 2026-12-17 | [가상 이용자 테스트(페르소나 20명)](2026-12-17_이용자시뮬레이션.html) — 원자료 `2026-12-17_이용자시뮬레이션/` | https://claude.ai/artifact/5UibeYtjoJEarivUMeKqdd |

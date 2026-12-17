@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컬러랩 가상 이용자 테스트</title>
+<meta name="claude:search" content="컬러랩 영어판을 AI 페르소나 20명에게 보여 주고 구매 여부와 구매 후 만족도·추천·제품 구매 의향을 물은 시뮬레이션 보고서. 결론, 단계별 숫자 막대, 페르소나별 표, 개선 우선순위로 구성된 크림색 문서. 사용자 테스트, 페르소나 조사, 구매 의향 조사.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5EFE7,#1c1512);--ink:light-dark(#2A1F1A,#efe6dc);--fog:light-dark(#6A5D55,#b9aa9e);--line:light-dark(#E4D9CC,#3a2e28);--sand:light-dark(#ECE3D8,#2a211c);--acc:light-dark(#A6455A,#e48a9c);--bar:light-dark(#2A1F1A,#efe6dc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Instrument Sans","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+h1,h2{font-family:"Instrument Serif","Noto Sans KR",serif;font-weight:400;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:17px;margin:1.6em 0 .5em}
+p{max-width:68ch;margin:.6em 0}
+.top{background:var(--ink);color:var(--bg)}
+.top .fog{color:light-dark(#cbbcae,#6A5D55)}
+.note{border-left:3px solid var(--acc);padding:10px 14px;background:var(--sand);margin:16px 0;font-size:15px}
+.top .note{background:light-dark(#3a2d26,#e6dccf);color:inherit}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:28px}
+.fig b{display:block;font:400 clamp(36px,5vw,52px)/1 "Instrument Serif",serif}
+.fig span{font-size:14px}
+.fig.a b{color:light-dark(#f0a3b2,#A6455A)}
+.scroll{overflow-x:auto;white-space:nowrap;display:flex;gap:18px;font-size:14px;padding-block:12px;border-bottom:1px solid var(--line)}
+.scroll a{color:var(--ink)}
+.rows{display:grid;gap:8px;margin:14px 0}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.2em;gap:12px;align-items:center;font-size:15px}
+.track{background:var(--sand);height:22px}
+.fill{background:var(--bar);height:100%}
+.fill.a{background:var(--acc)}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.funnel .row{grid-template-columns:minmax(0,10em) minmax(0,1fr) 3.2em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,4vw,48px)}
+.sand{background:var(--sand)}
+blockquote{margin:12px 0;padding:0 0 0 14px;border-left:2px solid var(--line);font-size:15px}
+blockquote small{display:block;color:var(--fog);margin-top:2px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border:1px solid var(--line);font-size:13px;white-space:nowrap}
+.tag.no{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+ol.todo{padding-left:1.3em}ol.todo li{margin:.9em 0}
+ol.todo b{display:block}
+.fog{color:var(--fog)}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 3em}.row .track{grid-column:1/-1;order:3}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--fog)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band top"><div class="in">
+<p class="fog">컬러랩 영어판 · 가상 이용자 테스트 · 2026-12-17</p>
+<h1>20명 중 아무도 사지 않았다. 가격이 아니라 신뢰가 막았다</h1>
+<p>AI가 연기한 20명은 $6.99를 대부분 "싸다" 또는 "적당하다"고 봤습니다. 그런데도 모두 결제 화면에서 멈췄습니다. 이유는 네 가지로 같았습니다. 실제 미국 고객의 후기가 없고, 한국 1인 사업자가 운영하며, 얼굴 사진을 보내야 하고, 정확도 근거가 없다는 것입니다. 구매했다고 가정한 뒤에는 리포트를 "예쁘고 쓸 만하다"고 했지만, 적극 추천은 0명이었습니다. 제품은 링크가 아니라 Amazon·TikTok Shop·매장에서 따로 사겠다고 했습니다.</p>
+<div class="note">실제 고객 조사가 아닙니다. Claude(Sonnet) 에이전트 20개가 각자 정해 준 인물을 연기한 결과입니다. 숫자는 방향만 보여 줍니다. 마케팅 문구나 후기로 쓰면 안 됩니다. 결과의 한계는 맨 아래 「이 조사의 한계」에 정리했습니다.</div>
+<div class="figs">
+<div class="fig a"><b>0 / 20</b><span>구매 (보류 14 · 안 삼 6)</span></div>
+<div class="fig"><b>3.1</b><span>구매 의향 평균 (10점 만점)</span></div>
+<div class="fig"><b>19 / 20</b><span>가격이 "싸다·적당하다"</span></div>
+<div class="fig"><b>5.5</b><span>구매 후 만족도 평균 (10점)</span></div>
+<div class="fig a"><b>0 / 20</b><span>꼭 추천하겠다 (20명 모두 "아마도")</span></div>
+<div class="fig"><b>17 / 20</b><span>제품명을 따로 검색해 다른 곳에서 산다</span></div>
+</div>
+</div></section>
+
+<nav class="band" style="padding-block:0"><div class="in scroll">
+<a href="#s1">1단계 구매 여부</a><a href="#s2">2단계 만족도</a><a href="#people">20명 한눈에</a><a href="#todo">다음에 할 일</a><a href="#limits">이 조사의 한계</a>
+</div></nav>
+
+<section class="band" id="s1"><div class="in">
+<h2>1단계 — 다들 결제 버튼 앞에서 멈췄다</h2>
+<p>20명 모두 무료 퀴즈는 끝까지 했습니다. 15명은 결제 버튼 앞까지 갔다가 멈췄고, 5명은 무료 결과를 보고 거기서 끝냈습니다. 무료 결과에서 끝낸 5명은 주로 이미 진단을 받은 사람이거나, "무료 결과로 충분하다"고 느낀 사람입니다.</p>
+<div class="rows funnel" id="funnel"></div>
+
+<div class="two">
+<div>
+<h3>구매를 망설인 이유 (20명 중 언급 수)</h3>
+<div class="rows" id="hes"></div>
+<p class="fog" style="font-size:14px">숫자는 답변 문장을 키워드로 센 값이라 대략입니다. 위 네 가지는 20명 모두 직접 적었습니다.</p>
+</div>
+<div>
+<h3>그래도 끌린 이유</h3>
+<div class="rows" id="pull"></div>
+</div>
+</div>
+
+<h3>다른 서비스를 쓰는 이유</h3>
+<div class="wrap"><table class="stack">
+<thead><tr><th>대안</th><th>누가</th><th>왜 그쪽을 택하나</th></tr></thead>
+<tbody id="alt"></tbody>
+</table></div>
+
+<h3>무엇이 바뀌면 사겠나 (20명 중 언급 수)</h3>
+<div class="rows" id="change"></div>
+
+<h3>본인 말로</h3>
+<div class="two" id="q1"></div>
+</div></section>
+
+<section class="band sand" id="s2"><div class="in">
+<h2>2단계 — 리포트는 칭찬받았지만, 공유는 단톡방까지였다</h2>
+<p>20명 모두 구매했다고 가정했습니다. 1단계에서 안 산다고 한 사람은 친구에게 선물받은 것으로 쳤습니다. 리포트 자체는 고르게 좋은 평을 받았습니다. 팔레트, 피해야 할 색, 솔직한 확신도 표시가 특히 그랬습니다. 그러나 만족도는 5~6점에 몰렸습니다. 쇼핑 부분이 자기 생활과 맞지 않는다는 이유였습니다. K뷰티 위주, 해외 배송, 미국 밖에서는 쓸 수 없는 Ulta 링크, 피부 깊이는 직접 고르라는 베이스 추천이 지적됐습니다.</p>
+
+<div class="two">
+<div>
+<h3>좋았던 점 (20명 중)</h3>
+<div class="rows" id="liked"></div>
+</div>
+<div>
+<h3>실망한 점 (20명 중)</h3>
+<div class="rows" id="dis"></div>
+<p class="fog" style="font-size:14px">「유명인이 낯설다」는 에이전트에게 준 샘플 PDF가 예전 판(한국 배우 4명)이었기 때문입니다. 운영 사이트는 오늘 영어권과 한국을 섞은 출처 있는 명단으로 바꿨습니다.</p>
+</div>
+</div>
+
+<h3>친구에게 소개하겠나</h3>
+<div class="rows" id="rec"></div>
+<p>20명 모두 "아마도"라고 답했습니다. 공개 SNS에 올리겠다고 분명히 답한 사람은 3명뿐입니다. 인스타 스토리 2명, 비교 영상을 만들겠다는 TikTok 크리에이터 1명입니다. 나머지는 대부분 단톡방에 <b>팔레트 쪽 캡처 한두 장</b>만 보내겠다고 했습니다. 얼굴 사진이 들어간 웹 리포트는 아무도 공개하지 않겠다고 했습니다. 결과가 내가 알던 것과 맞을 때만 공유한다는 조건도 여러 번 나왔습니다.</p>
+
+<div class="two">
+<div>
+<h3>리포트의 「Shop at …」 링크로 사겠나</h3>
+<div class="rows" id="link"></div>
+<p>"아마도" 14명이 말한 것은 대부분 <b>rom&amp;nd 틴트 하나</b>입니다. $15 안팎이라 시험 삼아 사 볼 만하다는 것입니다. 다만 Olive Young Global의 배송비와 기간을 먼저 확인하겠다고 했습니다. "아니오" 6명은 화장을 하지 않는 남성 3명, 처음 보는 해외 사이트에 카드를 넣지 않겠다는 2명(42세 변호사, 63세 은퇴자), 그리고 배송비 때문에 살 수 없다는 필리핀 대학생입니다. 미국 밖 4명에게는 Ulta 링크가 아예 쓸모없었습니다.</p>
+</div>
+<div>
+<h3>제품명을 따로 찾아 다른 곳에서 사겠나</h3>
+<div class="rows" id="else"></div>
+<p>대부분 리포트를 <b>쇼핑 목록</b>으로 쓰겠다고 했습니다. 결제는 익숙한 곳에서 하겠다는 것입니다. 미국에서는 Amazon, TikTok Shop, Ulta·Sephora 매장이 나왔습니다. 미국 밖에서는 Boots, Shoppers, Shopee였습니다. 이유는 빠른 배송, 쉬운 반품, 포인트, 그리고 발색 영상 후기를 먼저 보고 싶다는 것이었습니다. 남성은 리포트의 색을 들고 옷 가게에서 셔츠를 찾겠다고 했습니다.</p>
+</div>
+</div>
+
+<h3>본인 말로</h3>
+<div class="two" id="q2"></div>
+</div></section>
+
+<section class="band" id="people"><div class="in">
+<h2>20명 한눈에</h2>
+<div class="wrap"><table class="stack">
+<thead><tr><th>#</th><th>사람</th><th>이전 경험</th><th>1단계</th><th>의향</th><th>만족</th><th>추천 점수</th><th>링크 구매</th></tr></thead>
+<tbody id="ppl"></tbody>
+</table></div>
+<p class="fog" style="font-size:14px">추천 점수는 0~10점(NPS 방식)입니다. 20명 모두 3~6점이라 NPS로 계산하면 −100입니다.</p>
+</div></section>
+
+<section class="band sand" id="todo"><div class="in">
+<h2>다음에 할 일 — 신뢰를 먼저, 쇼핑을 다음에</h2>
+<p>가격을 내릴 이유는 보이지 않았습니다. 가격을 내려 달라고 한 사람은 3명뿐이었습니다. 막힌 곳은 결제 직전의 신뢰입니다. 그래서 순서를 이렇게 제안합니다.</p>
+<ol class="todo">
+<li><b>실제 사람의 결과를 먼저 만든다 (20명 모두 요구)</b>크리에이터 무료 진단(예산 10만 원 계획)으로 실제 미국인의 결과와 "내 대면 진단과 비교" 영상을 확보합니다. 피부 톤이 다른 사람을 섞어야 합니다. 딥 스킨, 라틴, 남아시아, 동남아 모렌아는 6명이 "나 같은 사람 예시"를 조건으로 걸었습니다. 당근 후기 2건은 오히려 "후기가 없다"는 신호로 읽혔습니다. 실제 후기가 생기면 바로 교체합니다.</li>
+<li><b>결과가 마음에 안 들면 환불해 준다 (15명)</b>지금은 사진을 올린 뒤에는 기술 오류만 환불됩니다. 7일 안에 "결과가 안 맞는다"는 이유로도 환불해 주면 결제 직전의 가장 큰 위험이 사라집니다. 원가는 분석 1회의 API 비용 정도입니다. 결정이 필요한 사항이라 사장님 판단을 받겠습니다.</li>
+<li><b>운영자와 사진 처리를 보이게 한다 (11명)</b>한국 1인 사업자라는 사실은 바꿀 수 없습니다. 대신 운영자 소개, 영어 답장 시간, 사진 삭제 확인 같은 것으로 "연락이 닿는 사람"이라는 신호를 줄 수 있습니다. 네이버 메일 주소를 도메인 주소(예: hello@colorlab.ai.kr)로 바꾸는 것도 여러 명의 걸림돌을 줄입니다.</li>
+<li><b>이미 진단받은 사람을 따로 대한다 (9명)</b>대면 진단, 다른 앱, DIY로 이미 결과를 가진 사람은 "다르게 나오면 누구를 믿나"를 걱정했습니다. 퀴즈에 "이전 결과" 칸을 두고, 결과가 다를 때 왜 다른지 설명하면 이들에게는 이 점이 오히려 구매 이유가 됩니다.</li>
+<li><b>쇼핑 링크를 사는 곳에 맞춘다 (14명)</b>베이스는 "깊이는 직접 고르라"는 말이 가장 약한 고리로 꼽혔습니다(14명). 약국·마트 브랜드(e.l.f., Maybelline, NYX)를 한 줄씩 함께 넣고, Olive Young Global 배송비 안내를 붙이면 링크 클릭이 늘 수 있습니다. 미국 밖 방문자에게 Ulta 링크가 쓸모없다는 점은 광고 대상을 미국으로 좁히면 대부분 해결됩니다.</li>
+<li><b>광고는 미국 여성으로 좁힌다</b>남성 3명은 "리포트 절반이 화장품"이라 구매 의향이 가장 낮았습니다. 남성용 버전을 만들기보다 당분간 광고에서 빼는 쪽이 비용이 적게 듭니다.</li>
+<li><b>공유 단위는 팔레트 한 장</b>공유하겠다는 사람이 고른 것은 거의 모두 팔레트 쪽이었습니다. 이미 있는 공유 카드(얼굴 없는 팔레트 이미지)를 PDF와 웹 리포트 끝에서 더 눈에 띄게 하면, 지금의 "단톡방 캡처"가 링크가 달린 공유로 바뀝니다.</li>
+</ol>
+</div></section>
+
+<section class="band" id="limits"><div class="in">
+<h2>이 조사의 한계</h2>
+<ul>
+<li>사람이 아니라 AI가 연기한 결과입니다. 실제 결제·만족도를 대신하지 못합니다. 판단은 출시 후 4주 실제 결제로 한다는 원래 기준이 그대로입니다.</li>
+<li>에이전트에게 "새 $6.99 서비스 광고를 본 사람은 대부분 사지 않는다, 맞장구치지 말라"고 지시했습니다. 답이 고르게 부정 쪽(구매 0, 만족 5~6, 추천 전원 "아마도")으로 몰린 데는 이 지시의 영향도 있어 보입니다. 숫자보다 <b>이유의 내용</b>을 보십시오.</li>
+<li>2단계는 본인 결과가 아니라 예전 판 샘플 PDF(여름 라이트, 한국 배우 4명, 피부 타입 배지 전)를 보고 답했습니다. 그래서 "샘플이 내 피부와 다르다", "유명인이 낯설다"는 지적이 과하게 나왔을 수 있습니다.</li>
+<li>웹 검색은 막았습니다. 경쟁 서비스 가격은 각 인물이 아는 범위의 대략값이라 이 보고서에 옮기지 않았습니다.</li>
+<li>인물 구성: 미국 15명(백인·흑인·라틴·한국계·인도계, 남성 3), 영국·캐나다·호주·필리핀 각 1명. 나이 19~63세, 논바이너리 1명. 원자료(인물별 JSON)는 이 보고서와 같은 폴더의 <code>2026-12-17_이용자시뮬레이션/</code>에 있습니다.</li>
+</ul>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bars=(id,rows,max=20,accTop=0)=>{document.getElementById(id).innerHTML=rows.map(([l,n],i)=>`<div class="row"><span>${esc(l)}</span><div class="track"><div class="fill${i<accTop?' a':''}" style="width:${n/max*100}%"></div></div><em>${n}</em></div>`).join('')};
+bars('funnel',[['랜딩·무료 퀴즈 완료',20],['결제 버튼 앞까지',15],['결제',0]],20);
+bars('hes',[['미국 후기 없음 (당근 2건뿐)',20],['한국 1인 사업자·네이버 메일',20],['얼굴 사진을 AI 회사로',20],['정확도 근거 없음',20],['무료 대안으로 충분',14],['사진 올린 뒤 환불 불가',13],['K뷰티·해외 배송',12],['이전 결과와 다르게 나올까 봐',9],['내 피부 톤 예시 없음',6],['남성용이 아님',3]],20,4);
+bars('pull',[['가격이 부담 없음',20],['1회 결제, 구독 아님',16],['무료 퀴즈 2분, 결과 먼저',14],['한국식 8계절·드레이핑',12],['정확한 쉐이드명이 나옴',6],['제휴 링크 아님',3]],20,0);
+bars('change',[['실제 사용자 후기·전후 사진',20],['결과 불만족 시 환불',15],['정확도 수치',14],['크리에이터·지인 추천',12],['운영자 연락처·개인정보 안내',11],['결제 전 미리보기',9],['사는 곳의 판매처 제품',8],['나와 같은 피부 톤 예시',6],['가격 인하',3],['남성 모드',3]],20,2);
+bars('liked',[['휴대폰 크기 14쪽 PDF',20],['확신도 「Medium」을 솔직히 밝힘',18],['팔레트·색 코드',18],['피해야 할 색과 대안(검정 대신 차콜)',17],['정확한 쉐이드명과 가격',14],['제휴 수익 없음',12]],20,0);
+bars('dis',[['유명인이 낯섦 (샘플 구판)',20],['베이스는 깊이를 직접 골라야',14],['배송비·관세·Ulta 해외 불가',14],['K뷰티 쏠림, 익숙한 판매처 아님',14],['정확도 근거가 여전히 없음',11],['일반론·템플릿 느낌',8],['추천 제품 합계가 비쌈',7],['나이·흰머리 고민 없음',3],['남성 항목 없음',3]],20,4);
+bars('rec',[['꼭 소개한다',0],['아마도',20],['안 한다',0]],20,1);
+bars('link',[['예',0],['아마도',14],['아니오',6]],20,0);
+bars('else',[['예',17],['아마도',2],['아니오',1]],20,1);
+
+const alt=[['매장 뷰티 상담·테스터 (Ulta·Sephora·Boots·백화점)','거의 모두','무료이고 내 얼굴에 직접 발라 본다. 반품·포인트가 쉽다'],['무료 필터·영상·ChatGPT 프롬프트·샤오홍슈','젊은 층 대부분','돈이 안 든다. 정확도는 비슷하게 애매하다고 본다'],['대면 컬러 진단 (서울·미국·영국·호주)','이미 받은 4명, 고려 중 1명','사람이 천을 대 주는 경험 자체가 목적. 결혼처럼 한 번뿐인 일에는 사람을 쓴다'],['다른 AI 컬러 앱','2명','결과가 앱마다 달라 신뢰를 잃었다 — 새 서비스도 같은 눈으로 본다'],['DIY 드레이핑·친구·가족 의견','여러 명','무료이고 이미 결론이 있다'],['퍼스널 쇼퍼·레딧 (남성)','남성 3명','옷 기준으로 말해 준다. 화장품은 필요 없다']];
+document.getElementById('alt').innerHTML=alt.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+const quote=(id,qs)=>{document.getElementById(id).innerHTML=qs.map(([en,ko,who])=>`<blockquote>“${esc(en)}”<br>${esc(ko)}<small>${esc(who)}</small></blockquote>`).join('')};
+quote('q1',[
+["Seven bucks is nothing, honestly, but I'd want to see one real girl on TikTok say 'this matched my Seoul analysis' first.","7달러는 큰돈이 아니에요. 그래도 틱톡에서 '서울 진단이랑 같았다'는 진짜 사람을 한 명이라도 먼저 보고 싶어요.","P02 · 24세 여성 · 뉴욕 · K뷰티 헤비 유저"],
+["It's seven bucks, I'm not poor, but I already got burned once by an app that told me one season and a second one told me another.","7달러쯤은 낼 수 있어요. 그런데 앱 두 개가 서로 다른 시즌을 말해서 이미 한 번 데였어요.","P03 · 28세 여성 · 휴스턴 · 간호사, AI 앱 경험"],
+["Seven dollars is nothing, it's the idea of sending my face to some company in Korea off a Facebook ad that stops me. Show me one gal from my church who did it and liked it and I'd probably do it tonight.","돈이 아니라 페이스북 광고 보고 한국 회사에 내 얼굴을 보내는 게 걸려요. 교회 친구 한 명만 해 보고 좋았다고 하면 오늘 밤에 할 거예요.","P08 · 55세 여성 · 탬파 · 1980년대 사계절 진단"],
+["I've been burned by filters that wash me out and foundations that stop at 'tan.' Show me one deep-skin result that looks right and I'll pay the seven bucks.","나를 하얗게 띄우는 필터, 'tan'에서 끝나는 파운데이션에 데였어요. 딥 스킨 결과 하나만 제대로 보여 주면 7달러 낼게요.","P10 · 22세 여성 · 애틀랜타 · 딥 스킨"]]);
+quote('q2',[
+["The palette page is genuinely useful for the bridesmaid dresses, and I'll probably send it to the group chat. But half the shopping links don't ship to me, and a pile of lip tints isn't a wedding-day plan.","팔레트 쪽은 들러리 드레스 정할 때 정말 쓸 만해서 단톡방에 보낼 것 같아요. 하지만 쇼핑 링크 절반은 배송도 안 되고, 립 틴트 모음이 웨딩 당일 계획은 아니에요. 대면 상담은 그래도 예약할 거예요.","P19 · 40세 여성 · 멜버른 · 결혼 준비"],
+["Honestly the report is cute and I'd screenshot the palette page for my story, but half the links are Ulta and I can't even order from there. I'd just copy the shade names and search Shopee.","리포트는 귀엽고 팔레트는 스토리에 올릴 것 같은데, 링크 절반이 Ulta라 주문도 못 해. 쉐이드 이름만 복사해서 Shopee에서 찾을 거야.","P20 · 20세 여성 · 필리핀 · 대학생"],
+["The colour advice is genuinely useful, I'm already looking at my black jumpers differently. But half the shop links are no use to me in Leeds, and nothing in it talks about the grey coming through, which is the whole reason I paid.","색 조언은 진짜 쓸 만해서 이제 검정 스웨터들이 다르게 보여. 그런데 쇼핑 링크 절반은 리즈에선 못 쓰고, 내가 돈 낸 진짜 이유인 흰머리 얘기는 어디에도 없어.","P07 · 47세 여성 · 리즈 · 교사"],
+["Pages 5, 6 and 14 are actually useful, I'll screenshot those. But half of this is lip tint and blush, and the outfit ideas have a mint midi skirt in them. Fine as a gift, not really built for guys.","5·6·14쪽은 진짜 쓸 만해서 캡처해 둘 거야. 근데 절반이 립틴트랑 블러셔고 코디 예시엔 민트색 미디 스커트가 있어. 선물로는 괜찮은데 남자용으로 만든 건 아니야.","P14 · 26세 남성 · 덴버 · 남성 패션 관심"]]);
+
+const P=[['P01','19 여 · 미국 오하이오 · 대학생','TikTok 필터·무료 퀴즈','보류',3,6,6,'아마도'],['P02','24 여 · 뉴욕 · 마케터','서울 진단 브이로그 시청','보류',4,6,5,'아마도'],['P03','28 여 · 휴스턴 · 간호사','유료 AI 앱(결과 불일치)','보류',3,6,5,'아마도'],['P04','31 여 · 샌프란시스코 · 엔지니어','서울 대면 진단','보류',3,5,4,'아마도'],['P05','35 여 · 데이턴 · 전업주부','DIY 드레이핑','보류',3,5,5,'아마도'],['P06','42 여 · 시카고 · 변호사','미국 대면 컨설팅','안 삼',2,5,4,'아니오'],['P07','47 여 · 영국 리즈 · 교사','없음','보류',3,6,5,'아마도'],['P08','55 여 · 탬파 · 중개인','80년대 사계절 진단','보류',4,5,5,'아마도'],['P09','63 여 · 피닉스 · 은퇴','오래전 사계절 진단','안 삼',2,5,5,'아니오'],['P10','22 여 · 애틀랜타 · 대학원생, 딥 스킨','TikTok 필터','안 삼',2,5,5,'아마도'],['P11','27 여 · LA · 라티나 크리에이터','AI 앱 여러 개','보류',5,6,6,'아마도'],['P12','33 여 · 시애틀 · 한국계','서울 대면 진단','보류',4,6,5,'아마도'],['P13','38 여 · 저지시티 · 인도계 PM','없음','안 삼',3,5,4,'아마도'],['P14','26 남 · 덴버 · IT','없음','보류',3,5,5,'아니오'],['P15','34 남 · 샬럿 · 영업, 흑인','무료 퀴즈','보류',3,5,5,'아니오'],['P16','45 남 · 보스턴 · 임원','퍼스널 쇼퍼','안 삼',2,5,3,'아니오'],['P17','23 논바이너리 · 포틀랜드 · 일러스트레이터','무료 필터','안 삼',2,5,5,'아마도'],['P18','29 여 · 토론토 · 중국계','중국 AI 앱·샤오홍슈','보류',4,6,5,'아마도'],['P19','40 여 · 멜버른 · 결혼 준비','없음(대면 고려)','보류',4,6,5,'아마도'],['P20','20 여 · 필리핀 · 대학생','무료 영상·퀴즈','보류',3,6,6,'아니오']];
+document.getElementById('ppl').innerHTML=P.map(([id,who,prior,d,i,s,n,l])=>`<tr><td>${id}</td><td>${esc(who)}</td><td>${esc(prior)}</td><td><span class="tag${d==='안 삼'?' no':''}">${d}</span></td><td>${i}</td><td>${s}</td><td>${n}</td><td>${l}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{
+ "id": "P06",
+ "persona": {
+  "label": "Laura - 시카고 기업 변호사, 대면 컬러 컨설팅 경험자",
+  "gender": "female",
+  "age": 42,
+  "country": "US (Chicago)",
+  "income": "약 $300k/년",
+  "prior_services": "미국 이미지 컨설턴트의 대면 컬러 상담(수백 달러, 패브릭 스와치 지갑 수령). Nordstrom/Sephora에서 프레스티지 메이크업 구매. 얼굴 사진 제공에 신중함"
+ },
+ "stage1": {
+  "decision": "no",
+  "intent_0_10": 2,
+  "price_feeling": "cheap",
+  "drop_point": "paywall",
+  "reasons_to_buy": [
+    "$6.99는 부담이 없는 금액이라 호기심으로 한 번 해볼 수는 있음",
+    "대면 상담은 계절 하나만 알려 줬는데 '8계절' 세분화는 신선하고 흥미로움",
+    "퀴즈가 2분이고 무료 결과를 먼저 볼 수 있어서 진입 장벽은 낮음"
+  ],
+  "hesitations": [
+    "이미 수백 달러를 내고 대면으로 진단받았고 스와치 지갑도 있어서 새로 알 것이 거의 없음. 이 서비스가 내 컨설턴트 결과와 다르면 누구를 믿을지 오히려 골치 아파짐",
+    "얼굴 셀카를 한국 개인사업자(네이버 이메일, 한국 전화번호)에게 보내고, 그 사진이 AI 업체로 넘어간다는 점이 불편함. 변호사로서 '저장 안 한다, 30일 내 삭제'를 문구 외에 확인할 방법이 없다는 것이 걸림",
+    "후기가 2건뿐이고 그마저 당근마켓(Karrot) 번역본이라 증거로 볼 수 없음. 미국 법인도, 언론 보도도, 정확도 수치도 없음",
+    "사진을 올리는 순간 7일 환불이 사실상 끝남. 보고서가 만들어진 뒤에는 기술 오류만 환불되는 구조",
+    "리포트가 K-뷰티 중심(Olive Young, 롬앤, 3CE)이라 내가 쓰는 Nordstrom/Sephora 프레스티지 제품과 맞지 않을 것 같음",
+    "'AI 추정이라 대면과 다를 수 있다'고 사이트 스스로 말하고 있음. 이미 대면 결과가 있는 사람에게는 팔 이유가 약해지는 문구"
+  ],
+  "alternatives": [
+    {"name": "기존 이미지 컨설턴트의 대면 진단 + 스와치 지갑", "why_used_or_preferred": "이미 돈 내고 받았고 실물 천을 얼굴에 대 본 결과라 가장 신뢰함"},
+    {"name": "Sephora / Nordstrom 뷰티 어드바이저 매장 상담", "why_used_or_preferred": "무료로 실제 제품을 피부에 발라 보고 사며, 반품도 쉬움"},
+    {"name": "Sephora 앱의 Color IQ 및 쉐이드 파인더", "why_used_or_preferred": "이미 쓰던 앱이고 프레스티지 브랜드 재고와 바로 연결됨"}
+  ],
+  "what_would_change_mind": [
+    "미국 법인 또는 미국 내 고객 지원 주소, 그리고 사진 처리를 법적으로 구속하는 개인정보 처리방침(CCPA 수준)",
+    "셀카를 보내기 전에 결과 일부(내 계절이 대면 진단과 맞는지)를 볼 수 있는 방법",
+    "정확도 검증 결과, 또는 실제 고객의 전후 사진과 미국 매체·전문가의 언급",
+    "Sephora/Nordstrom 프레스티지 제품 추천, 그리고 내 대면 진단 결과를 입력해 비교해 주는 기능",
+    "사진 업로드 후에도 결과가 부정확하면 환불해 주는 보증"
+  ],
+  "quote_en": "I already paid a few hundred dollars to have someone drape fabric on my face in person, and I own the swatch wallet. Seven dollars is nothing, but handing a selfie to a one-person company in Korea with a Naver email is where I stop.",
+  "quote_ko": "나는 이미 몇백 달러를 내고 사람이 직접 내 얼굴에 천을 대 보게 했고 스와치 지갑도 있어요. 7달러는 큰돈이 아니지만, 네이버 이메일을 쓰는 한국의 1인 사업자에게 셀카를 넘기는 건 제가 선을 긋는 지점이에요."
+ },
+ "stage2": {
+  "satisfaction_0_10": 5,
+  "liked": [
+    "0-100 척도로 따뜻함/차가움, 깊음/밝음 위치를 보여 주는 화면과 '확신도 Medium'을 솔직하게 밝힌 점이 신뢰감을 줌",
+    "피해야 할 색(머스터드, 러스트, 올리브, 제트 블랙)과 '검정 대신 차콜/슬레이트/쿨 네이비'라는 대안이 변호사 정장 차림에 실용적임",
+    "사진을 보고 쓴 듯한 첫인상 문단(어두운 머리 때문에 대비가 더 강하다는 지적)은 개인화된 느낌이 있음",
+    "수익 커미션이 없다는 점, 가격과 쉐이드 범위를 같이 적어 둔 점, 14쪽 PDF로 휴대폰에 보관되는 점",
+    "'$6.99, 구독 없음'이라 가볍게 시험하기에는 부담이 없음"
+  ],
+  "disappointed": [
+    "내 컨설턴트 결과와 계절이 다르면 어느 쪽을 믿어야 할지 알 수 없고, 정확도 검증 자료도 없어서 불안함",
+    "메이크업 추천이 전부 K-뷰티 틴트와 쿠션이고 Olive Young Global 링크 위주임. 나는 Tom Ford, Charlotte Tilbury, NARS, Chanel 같은 프레스티지를 쓰기 때문에 거의 쓸모가 없음",
+    "립 4개가 전부 틴트 계열이고 쉐이드 이름도 낯설어서 미국 피부와 조명에서 어떻게 나올지 감이 안 옴. 파운데이션은 '깊이는 직접 고르라'고 해서 정작 가장 어려운 부분을 넘김",
+    "닮은 연예인 4명이 모두 한국 배우라 미국인인 나에게 와닿지 않음",
+    "스와치 지갑이 있는 사람 입장에서는 팔레트 이미지가 이미 가진 것보다 구체성이 떨어짐(헥스 코드가 실제 천 색과 같은지 알 수 없음)",
+    "리포트에 'Emma'라는 이름과 '검정 옷'이 쓰여 있는 걸 보니 템플릿 느낌이 있고, 쓸 만한 내용이 14쪽 중 몇 쪽 안 됨"
+  ],
+  "recommend": "maybe",
+  "nps_0_10": 4,
+  "share_how": "공개로는 공유하지 않음. 얼굴 사진을 쓴 서비스라 SNS에는 안 올리고, 컬러 컨설팅에 관심 있는 친한 동료 한두 명에게만 문자로 '재밌는 AI 컬러 진단인데 대면 진단과 얼마나 다른지 궁금해서 해봤다'며 PDF 일부만 보낼 수 있음. 사진 사용 문제 때문에 적극 추천은 안 함",
+  "buy_via_link": "no",
+  "buy_via_link_detail": "Olive Young Global은 해외 배송비와 시간이 걸리고 처음 보는 사이트에 카드 정보를 넣고 싶지 않음. 추천 품목도 대부분 K-뷰티라 내 루틴과 안 맞음. 그나마 Ulta의 Maybelline Fit Me나 TIRTIR 쿠션은 눈이 가지만, 이 제품들은 Ulta/Sephora에서 직접 쉐이드를 확인하고 사면 되기 때문에 이 링크를 쓸 이유는 없음",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "관심 가는 제품이 있으면 이름을 검색해서 Sephora나 Nordstrom, 혹은 Ulta 매장에서 직접 발라 보고 구매함. 반품이 쉽고 포인트(Beauty Insider 등)가 쌓이며 쉐이드를 직접 확인할 수 있기 때문임. rom&nd 같은 K-뷰티 틴트는 한번 써 보고 싶으면 Amazon이나 Target 또는 Ulta 입점분을 찾겠음",
+  "quote_en": "It is a tidy, honest little report and the 'how sure we are: medium' line earned some trust, but it is a Korean lip-tint shopping list. I would check my consultant's palette against it, then buy anything real at Sephora where I can swatch it.",
+  "quote_ko": "깔끔하고 솔직한 작은 리포트이고 '확신도 중간'이라는 문구에서 신뢰가 좀 생겼어요. 그래도 결국 한국 립틴트 쇼핑 리스트에 가까워요. 내 컨설턴트 팔레트와 비교는 해 보겠지만, 실제로 살 건 Sephora에서 발라 보고 살 거예요."
+ }
+}

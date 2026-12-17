@@ -1,0 +1,87 @@
+{
+  "id": "P08",
+  "persona": {
+    "label": "Donna - 탬파 공인중개사, 1980년대 Color Me Beautiful 윈터 진단 후 지금도 그 기준으로 입음",
+    "gender": "female",
+    "age": 55,
+    "country": "US (Tampa, FL)",
+    "income": "약 $120k/년",
+    "prior_services": "1980년대 Color Me Beautiful 4계절 진단(윈터 판정), 백화점 뷰티 카운터(Clinique, Estee Lauder) 상담, Ulta 구매. 페이스북 위주 SNS, 틱톡은 거의 안 씀. 온라인 퍼스널컬러 서비스는 써본 적 없음"
+  },
+  "stage1": {
+    "decision": "not_now",
+    "intent_0_10": 4,
+    "price_feeling": "cheap",
+    "drop_point": "paywall",
+    "reasons_to_buy": [
+      "$6.99는 커피 두 잔 값이라 가격 자체는 부담이 없음. 호기심으로 낼 만한 금액",
+      "40년 전 진단을 아직도 기준으로 입고 있어서, 그게 맞는지 다시 확인해 보고 싶은 마음이 조금 있음",
+      "8계절로 나눈다는 점이 새로움. 내가 '윈터'라고만 알았던 걸 더 세분해 주면 흥미로움",
+      "집 보여주는 일이라 얼굴이 곧 명함임. 프로필 사진·광고 사진용 립/옷 색을 고르는 데 도움이 되면 좋겠음"
+    ],
+    "hesitations": [
+      "한국 개인사업자에 네이버 메일, 한국 전화번호. 미국 회사도 아니고 후기는 한국 당근마켓 2건뿐이라 믿을 근거가 없음. 페이스북에서 광고로 보면 사기 같은 사이트와 구별이 안 됨",
+      "셀카를 AI 회사로 보낸다는 게 찜찜함. 부동산 중개인은 얼굴이 공개돼 있긴 하지만 어디 서버에 가는지 모르는 건 싫음",
+      "무료 퀴즈 결과가 '라이트 서머'처럼 내 40년 믿음(윈터)과 다르게 나오면 신뢰가 오히려 떨어지고, 같게 나와도 '퀴즈만으로 추정'이라 해서 그게 뭐냐 싶음",
+      "정확도 공개가 없음. 사람 컨설턴트가 천을 대보는 것(드레이핑)을 AI가 사진 한 장으로 대신한다는 게 믿기지 않음",
+      "추천 제품이 대부분 K-뷰티. 나는 Clinique, Estee Lauder, Ulta에서 사는 사람이라 롬앤, 3CE는 이름도 낯설고 배송이 한국에서 오는지 얼마나 걸리는지 모름",
+      "결제가 PayPal. 쓸 수는 있지만 모르는 한국 사이트에 로그인하는 건 한 번 더 망설여짐"
+    ],
+    "alternatives": [
+      {
+        "name": "백화점 뷰티 카운터 (Clinique, Estee Lauder 등)",
+        "why_used_or_preferred": "무료로 직접 발라 보고 직원이 얼굴에 대 줌. 실제 색을 눈으로 보고 사니 실패가 적음"
+      },
+      {
+        "name": "Color Me Beautiful 등 대면 컨설턴트 (대략 수십~백 달러대로 알고 있음, 정확한 가격은 모름)",
+        "why_used_or_preferred": "이미 한 번 받아 봤고 사람이 천을 직접 대 주는 방식이라 AI보다 믿음이 감"
+      },
+      {
+        "name": "Ulta 매장 / 앱의 쉐이드 매칭",
+        "why_used_or_preferred": "자주 가는 곳이고 반품이 쉬움"
+      },
+      {
+        "name": "페이스북 지인·동료 중개인들의 추천",
+        "why_used_or_preferred": "후기가 믿을 만한 사람에게서 옴"
+      }
+    ],
+    "what_would_change_mind": [
+      "미국 회사 주소나 미국 고객 후기, 실명 있는 페이스북 후기",
+      "'나는 윈터인데 이 서비스도 윈터로 나왔다'는 같은 또래 여성의 전후 사례",
+      "정확도 수치 또는 환불 보장 (보고서가 틀렸다고 느끼면 환불)",
+      "사진을 저장하지 않는다는 걸 더 눈에 띄게, 그리고 미국 사용자용으로 설명",
+      "추천 제품에 Clinique, Estee Lauder, MAC 같은 내가 아는 브랜드가 더 많이 들어 있다는 안내"
+    ],
+    "quote_en": "Seven dollars is nothing, it's the idea of sending my face to some company in Korea off a Facebook ad that stops me. Show me one gal from my church who did it and liked it and I'd probably do it tonight.",
+    "quote_ko": "7달러는 아무것도 아니에요. 페이스북 광고로 본 한국 회사에 내 얼굴 사진을 보내는 게 걸리는 거죠. 우리 교회 사람 중 한 명이라도 해 보고 좋았다고 하면 오늘 밤에라도 할 텐데요."
+  },
+  "stage2": {
+    "satisfaction_0_10": 5,
+    "liked": [
+      "폰으로 보기 편한 14쪽 PDF와 색 칩이 깔끔함. 옷장 정리할 때 폰으로 열어 보면 되겠음",
+      "피해야 할 색과 이유, 옷 조합(한 가지 색 계열 / 같은 밝기 / 포인트)이 실용적이라 쇼핑 때 바로 쓸 수 있음",
+      "제품마다 정확한 쉐이드 이름과 가격이 나와 있고, 수수료를 받지 않는다고 밝힌 점이 솔직해 보임",
+      "'확신도: 보통'처럼 스스로 한계를 밝히고, 햇빛에서 확인하라고 한 점이 오히려 믿음직함",
+      "내 질문에 답해 주는 부분과 내 사진을 좋은 색/나쁜 색 옆에 나란히 보여 주는 웹 보고서는 40년 전 종이 부채꼴 천 방식보다 보기 쉬움"
+    ],
+    "disappointed": [
+      "나는 40년을 '검정, 순백, 쨍한 빨강, 보석 톤'으로 입어 왔는데, 샘플이 '순검정은 얼굴 가까이 피하라'고 하는 식의 결과가 나오면 내 옷장 전체와 충돌함. 윈터가 나온다 해도 이 포맷이 얼마나 윈터답게 말해 줄지 의심스러움",
+      "추천 립·블러셔·섀도 거의 전부가 한국 브랜드(롬앤, 3CE, 다시크, 비아 등). 나는 Clinique나 Estee Lauder 립을 쓰는데, 비슷한 걸 알려 주는 부분이 거의 없음",
+      "Olive Young Global은 처음 보는 사이트이고 한국에서 오는 배송비·기간이 안 보임. 틴트 하나에 $17에 배송비까지면 부담스러움",
+      "닮은 유명인이 전부 한국 배우·가수. 55세 미국 여성인 나에게는 참고가 안 되고, 미국 또래 인물이 하나도 없음",
+      "내 나이 얘기가 없음. '프레시하고 스위트한 무드', '귀엽다'는 톤이 20~30대 대상이라 55세 중개인에게는 맞지 않음. 주름과 흰머리, 안경 쓴 얼굴에 맞는 팁이 없음",
+      "베이스 제품에서 쉐이드 깊이는 직접 고르라고 하고 끝남. 그게 사실 제일 어려운 부분임",
+      "사진 한 장과 퀴즈 결과가 40년 믿어 온 내 진단과 다르면 어느 쪽을 믿어야 할지 알 수 없음"
+    ],
+    "recommend": "maybe",
+    "nps_0_10": 5,
+    "share_how": "페이스북 비공개 중개인 모임 그룹이나 사무실 단톡방에 '재미로 해 봤는데 이렇더라, $7이면 한번 해 볼 만해'라고 링크와 짧은 후기를 올릴 것. 내 얼굴 사진이 들어 있으니 인스타 스토리나 틱톡에는 안 올림. 결과가 내 예전 진단과 맞아떨어졌을 때만 같이 얘기함. 틀렸다고 느끼면 아무에게도 말하지 않음",
+    "buy_via_link": "maybe",
+    "buy_via_link_detail": "Ulta 링크의 Maybelline Fit Me($11.99)나 비슷한 제품은 익숙한 곳이라 눌러 볼 수 있음. 반면 Olive Young Global 제품은 배송비·관세·반품 불투명 때문에 거의 안 누름. 한국 사이트에서 틴트 한 개를 사는 일은 거의 없을 것 같음",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "추천된 쉐이드 이름을 들고 Ulta나 Sephora 앱, Macy's 또는 Nordstrom의 Clinique/Estee Lauder 카운터에 가서 비슷한 색을 직접 발라 보고 살 것. 필요하면 Amazon에서 같은 롬앤 제품이 있는지도 찾아봄. 이유는 반품이 쉽고 직접 색을 볼 수 있으며 배송이 빠르고, 내가 쌓아 둔 Ulta 포인트와 백화점 직원과의 관계가 있기 때문"
+    ,
+    "quote_en": "It's a pretty, well-organized report and for seven bucks I can't complain, but it was written for somebody half my age who shops at Olive Young. I'll take the color names to Ulta and the Clinique counter and buy there.",
+    "quote_ko": "예쁘고 잘 정리된 보고서예요. 7달러에 불만은 없고요. 다만 올리브영에서 쇼핑하는 나이의 절반쯤 되는 사람을 위해 쓴 느낌이에요. 색 이름만 들고 Ulta나 Clinique 카운터에 가서 거기서 살 거예요."
+  }
+}

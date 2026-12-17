@@ -1,0 +1,75 @@
+{
+ "id": "P01",
+ "persona": {
+  "label": "Maya - 오하이오 대학교 2학년, 바리스타 알바, K-pop 팬",
+  "gender": "female",
+  "age": 19,
+  "country": "US (Ohio)",
+  "income": "알바 + 용돈으로 월 약 $400 자유롭게 쓰는 돈",
+  "prior_services": "TikTok 무료 퍼스널컬러 필터, 무료 온라인 퀴즈 몇 개. 유료 분석은 한 번도 안 해봄. 화장품은 Target/Ulta, 가끔 e.l.f. 구매. rom&nd는 써보고 싶었음."
+ },
+ "stage1": {
+  "decision": "not_now",
+  "intent_0_10": 3,
+  "price_feeling": "fair",
+  "drop_point": "paywall",
+  "reasons_to_buy": [
+   "퀴즈가 2분이라 부담이 없고, 무료 결과가 'Light Summer'처럼 8계절로 나뉘어서 TikTok 필터의 '너 Summer야' 수준보다 한 단계 구체적으로 느껴진다",
+   "$6.99 한 번 결제, 구독 아님. 립 하나 값(약 $15)의 절반도 안 돼서, 잘못 산 립 한 개 막는 값으로 생각하면 할 만하다",
+   "한국식 드레이핑이라는 점이 K-pop 팬인 나한테는 끌린다. 리포트에 rom&nd 정확한 색 번호가 나온다는 점이 제일 큰 이유",
+   "14쪽 PDF를 폰에 저장해 두고 Ulta나 올리브영 앱 보면서 쓸 수 있다"
+  ],
+  "hesitations": [
+   "후기가 한국 당근마켓 2개뿐이고, 그것도 번역본이라 미국 사람이 쓴 건 하나도 없다. 신뢰가 안 간다",
+   "회사가 한국 개인사업자이고 연락처가 네이버 이메일과 한국 전화번호다. 문제가 생기면 어떻게 하는지 모르겠고, PayPal 결제까지 가는 게 찜찜하다",
+   "내 셀카를 AI 회사로 보낸다는 게 좀 걸린다. 삭제한다고 하지만 처음 보는 사이트라 그냥 믿기 어렵다",
+   "정확도를 측정한 적이 없다고 한다. TikTok 필터와 결과가 다르게 나오면 어느 쪽이 맞는지 알 길이 없다",
+   "리포트가 나온 뒤에는 기술 오류가 아니면 환불이 안 된다. 마음에 안 들어도 못 돌려받는다",
+   "추천 제품이 Olive Young Global 위주라 배송비와 시간이 얼마나 걸릴지 모르겠다. 이번 달 월세와 교재비를 빼면 쓸 돈이 빠듯하다",
+   "무료 퀴즈 결과로도 '5가지 색'은 이미 나왔다. 이걸로 일단 충분한 것 같다는 생각이 든다"
+  ],
+  "alternatives": [
+   {"name": "TikTok 컬러 분석 필터", "why_used_or_preferred": "이미 써봤고 무료다. 정확하진 않아도 재미로는 충분했다"},
+   {"name": "무료 온라인 퍼스널컬러 퀴즈", "why_used_or_preferred": "몇 개 해봤다. 결과가 퀴즈마다 달라서 못 믿겠지만 돈은 안 든다"},
+   {"name": "TikTok/YouTube 드레이핑 영상과 Pinterest 팔레트", "why_used_or_preferred": "무료로 색 비교를 볼 수 있다. 룸메이트랑 천 대보며 해볼 수도 있다"},
+   {"name": "Ulta/Sephora 매장 직원과 쉐이드 매칭", "why_used_or_preferred": "립이나 파운데이션 색은 매장에서 직접 발라보는 게 제일 확실하다"}
+  ],
+  "what_would_change_mind": [
+   "미국 사람이 쓴 후기나 TikTok에서 실제 사용자의 전후 영상이 올라온 걸 보면",
+   "좋아하는 크리에이터나 친구가 써 봤다고 하면",
+   "가격이 $3~4 정도거나 첫 구매 할인이 있으면",
+   "정확도가 아니어도 '결과가 마음에 안 들면 환불' 같은 보장이 있으면",
+   "Ulta/Target 링크나 미국 배송 안내가 분명하면"
+  ],
+  "quote_en": "Honestly the quiz was kinda fun and Light Summer sounds cute, but $7 and a selfie to a random Korean company with two reviews from an app I've never heard of? Maybe if I see someone on TikTok actually post their results.",
+  "quote_ko": "솔직히 퀴즈는 재밌었고 Light Summer도 귀엽긴 한데, 처음 듣는 앱 후기 2개짜리 한국 회사에 7달러랑 셀카를 준다고? 누가 TikTok에 실제 결과 올린 거 보면 그때 생각해볼래."
+ },
+ "stage2": {
+  "satisfaction_0_10": 6,
+  "liked": [
+   "폰에 맞춘 세로형 14쪽이라 읽기 쉽고 예쁘다. 스크린샷 찍어 저장하기 좋다",
+   "rom&nd, 3CE, CLIO처럼 내가 보던 브랜드의 색 이름과 번호가 정확히 나와서 쇼핑 목록으로 바로 쓸 수 있다",
+   "'Hold off on' 색(머스타드, 러스트, 올리브)과 '검정 대신 소프트 차콜' 같은 피해야 할 것까지 알려 줘서 실용적이다",
+   "팔레트 8색이 헥스 코드까지 있어서 옷 살 때 비교하기 쉽다",
+   "신뢰도 'Medium'과 '조명에 따라 달라질 수 있다'고 솔직하게 써 준 점이 오히려 믿음이 간다",
+   "계절별 코디 4개는 읽는 재미가 있다"
+  ],
+  "disappointed": [
+   "샘플에서 짙은 머리색에 올블랙 옷인데 Light Summer로 나온다. 머리가 어두운 내가 받아도 같은 결과가 나올지 의심이 든다. 맞는지 확인할 방법이 없다",
+   "닮은 연예인이 채수빈, 박소이, 김지원, 김다미라 K-drama 보는 사람이 아니면 모른다. 나는 이름만 들어봤다. TWICE 다현이나 aespa, IVE 멤버였다면 훨씬 공유하고 싶었을 것",
+   "립이 $14~19, 아이섀도 팔레트가 $30~38이라 알바생 예산으로는 한 번에 다 사기 부담스럽다. 같은 느낌의 저렴한 대안(e.l.f., NYX)이 더 있으면 좋겠다",
+   "파운데이션이 '언더톤 예시'일 뿐이라 결국 내 깊이는 내가 알아서 골라야 한다. 제일 어려운 부분이 빠진 느낌이다",
+   "결과가 맞다는 증거가 없다. 내가 아는 건 14쪽이 예쁘다는 것뿐이다",
+   "Olive Young Global 배송이 얼마나 걸리고 배송비가 얼마인지 리포트에는 안 나온다"
+  ],
+  "recommend": "maybe",
+  "nps_0_10": 6,
+  "share_how": "친구 한두 명에게 PDF 몇 쪽을 스크린샷으로 보내는 정도. 룸메이트와 K-pop 좋아하는 친구 단톡방에는 'my result lol' 하면서 팔레트 쪽만 보낸다. IG 스토리는 팔레트 화면에 '이거 맞는 것 같아?' 정도로 올릴 수는 있지만, 올리려면 결과가 내 눈에 진짜 맞아 보여야 한다. TikTok에 올리는 건 아마 안 한다. 셀카가 같이 나오는 웹 리포트는 특히 공유 안 한다.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "rom&nd Juicy Lasting Tint 04 Fig Fig($14.99)는 원래 써보고 싶던 제품이라 제일 먼저 본다. 다만 Olive Young Global 배송비와 소요 기간을 먼저 확인하고, 합치면 Ulta에서 사는 것과 별 차이가 없으면 안 산다. 그러니 한 개 사면서 배송비를 감수할지는 정말 모르겠다. 3CE나 $30짜리 팔레트는 이번엔 안 산다.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "제품 이름을 복사해 Amazon, TikTok Shop, Ulta에서 먼저 검색할 것 같다. rom&nd는 TikTok Shop이나 Amazon 리뷰와 실제 발색 영상을 먼저 보고 싶고, 세일이나 무료배송 조건도 비교한다. 파운데이션은 어차피 Ulta나 Target에서 직접 색을 봐야 한다. 확신이 서기 전에 해외 쇼핑몰에서 바로 결제하지는 않는다.",
+  "quote_en": "The report is pretty and I like that it tells me exact rom&nd shade names, but I'd still google the tint on TikTok first and see if it's cheaper on Amazon or at Ulta. I'd probably send my friends the palette page, not the whole thing.",
+  "quote_ko": "리포트가 예쁘고 rom&nd 정확한 색 이름까지 알려 주는 건 좋아. 그래도 틴트는 TikTok에서 먼저 검색해 보고 Amazon이나 Ulta가 더 싼지 볼 거야. 친구들한테도 전체 말고 팔레트 쪽만 보낼 것 같아."
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "P12",
+ "persona": {
+  "label": "Grace - 시애틀 거주 한인 2세 UX 디자이너, 퍼스널컬러 경험자(서울 봄 라이트 진단)",
+  "gender": "female",
+  "age": 33,
+  "country": "US (Seattle)",
+  "income": "연 약 $140k",
+  "prior_services": "서울에서 대면 퍼스널컬러 진단(봄 라이트) 1회, 올리브영 글로벌·아마존·미국 올리브영 매장에서 K뷰티 구매, 한국어 읽기 가능, rom&nd·3CE·dasique·CLIO 등 브랜드 숙지"
+ },
+ "stage1": {
+  "decision": "not_now",
+  "intent_0_10": 4,
+  "price_feeling": "cheap",
+  "drop_point": "free_result",
+  "reasons_to_buy": [
+    "$6.99는 서울 대면 진단 비용에 비하면 부담 없는 금액이라 호기심으로 낼 수 있다",
+    "내 대면 결과(봄 라이트)와 AI 결과를 비교해 보는 재미가 있다",
+    "8계절 구분과 한국식 드레이핑이라는 설명은 내가 아는 방식과 같아서 신뢰가 간다",
+    "샘플 PDF가 모바일 크기라 보기 편하고 팔레트 칩, 피해야 할 색 구성이 깔끔하다 (UX 직업병으로 보면 완성도는 꽤 높다)"
+  ],
+  "hesitations": [
+    "나는 이미 서울에서 진단을 받았다. 결과가 같으면 새로 얻는 게 없고, 다르면 누굴 믿어야 할지 헷갈린다. 퀴즈 결과가 Light Summer로 나오면 내 봄 라이트와 충돌한다",
+    "사진 한 장과 10문항으로 하는 AI 진단이라 정확도 근거가 없고, 정확도 측정도 공개돼 있지 않다",
+    "후기가 당근마켓 2건뿐이고 그것도 옛 한국어 버전이라 미국 사용자에게는 증거가 안 된다",
+    "사업자가 한국 개인사업자에 네이버 메일 연락처라 환불이나 문제 발생 시 대응이 걱정된다. 결제는 PayPal이라 분쟁은 걸 수 있겠지만 번거롭다",
+    "셀카를 AI 업체(Anthropic)에 보낸다는 점이 마음에 걸린다. 30일 내 삭제라고는 하지만 얼굴 사진이다",
+    "추천 제품이 대부분 내가 이미 아는 K뷰티 인기템일 것 같다. 새로운 정보가 적을 수 있다",
+    "광고로 처음 본 신생 서비스라서 바로 결제할 정도의 신뢰는 아직 없다"
+  ],
+  "alternatives": [
+    {"name": "서울 대면 퍼스널컬러 진단 (이미 받음)", "why_used_or_preferred": "드레이핑 천을 실제로 대보는 경험과 전문가 판단이 AI 추정보다 낫다고 생각한다"},
+    {"name": "TikTok / Instagram 퍼스널컬러 영상, 레딧 r/coloranalysis", "why_used_or_preferred": "무료이고 사례가 많아서 비교할 수 있다. 이미 내 타입은 알고 있어서 추가로 볼 이유가 적다"},
+    {"name": "Olive Young Global / 아마존에서 직접 서칭", "why_used_or_preferred": "제품 고를 때는 브랜드별 후기와 스와치를 직접 찾아본다. 유튜브 스와치 영상이 더 믿을 만하다"}
+  ],
+  "what_would_change_mind": [
+    "무료 결과 페이지에서 8계절 중 정확히 어떤 타입인지, 그리고 내 대면 결과와 비슷한 타입이 나오는지 보여 주는 것(예: 봄 라이트와 여름 라이트 사이에서 어떤 근거로 갈렸는지 설명)",
+    "실제 고객의 before/after나 사진이 있는 미국 후기",
+    "정확도 검증 자료 또는 대면 진단과 일치율 같은 숫자",
+    "얼굴 사진 처리 방식의 더 명확한 설명, 사진 없이 퀴즈만으로 받는 더 싼 옵션",
+    "인플루언서나 뷰티 매체의 실제 언급"
+  ],
+  "quote_en": "I already paid for a real drape session in Seoul, so what I'd be buying for $6.99 is basically curiosity. It looks polished, but a two-review Karrot page and a sole proprietor in Korea isn't enough for me to hand over a selfie today.",
+  "quote_ko": "서울에서 이미 제대로 된 드레이핑 진단을 받았으니, 6.99달러는 사실상 호기심 값이에요. 디자인은 잘 만들었지만 당근 후기 두 개에 한국 개인사업자라는 정보만으로는 오늘 셀카를 맡길 만큼 믿음이 가지 않아요."
+ },
+ "stage2": {
+  "satisfaction_0_10": 6,
+  "liked": [
+    "모바일 PDF 구성이 보기 좋고 한 화면에 한 주제라 저장해 두고 쇼핑할 때 열어보기 편하다",
+    "계절 팔레트 칩과 '피해야 할 색(머스터드, 러스트, 올리브, 제트 블랙)'을 이유와 함께 보여 주는 점이 실용적이다",
+    "립, 블러시, 아이섀도 추천에 정확한 셰이드 이름이 있어서 바로 검색할 수 있다. 제품 풀도 rom&nd, 3CE, dasique, CLIO 등 내가 아는 브랜드라 신뢰가 간다",
+    "제휴 링크가 아니고 수수료를 받지 않는다고 밝힌 점이 솔직해서 좋다",
+    "한국어 번역과 한국식 8계절 설명을 쓰는 점이 이쪽 문화를 아는 사람에게 친숙하다",
+    "'How sure we are · Medium' 처럼 확신 정도를 숨기지 않고 보여 준 점"
+  ],
+  "disappointed": [
+    "새로운 정보가 적다. 추천 립/블러시는 대부분 내가 이미 써 봤거나 아는 인기 제품이라 발견의 즐거움이 약하다",
+    "내 결과가 봄 라이트와 다르게 나오면 신뢰가 흔들리고, 같게 나오면 이미 아는 내용이라 가치가 낮다",
+    "파운데이션은 'pick your depth'라 사실상 아무것도 안 골라 준 것과 같다. 메이블린 Fit Me는 K뷰티 팬에게는 시시한 추천이다",
+    "연예인 추천이 한국 배우 중심이라 미국 사용자에게는 감이 안 올 수 있다. 나는 알아보지만 일반 미국인 친구에게는 의미가 적다",
+    "올리브영 글로벌 링크는 해외 배송비와 배송 기간이 걱정이다. 가격 표시에 배송비가 빠져 있다",
+    "계절별 코디 문구가 다소 일반적이고 AI가 쓴 티가 난다 (예: 'effortlessly graceful' 같은 문장)",
+    "샘플에서 사진 속 '검은 옷' 같은 사진 코멘트는 개인 맞춤처럼 보이지만, 다른 사람이 받았을 때 얼마나 구체적일지는 확인할 수 없다"
+  ],
+  "recommend": "maybe",
+  "nps_0_10": 5,
+  "share_how": "인스타 스토리나 틱톡에는 올리지 않을 것 같다. 한국계 친구들이 있는 카톡/그룹 채팅에 '재미로 해봤는데 이 정도면 괜찮더라'고 한두 명에게만 링크를 보내는 정도. 이미 진단받은 사람에게보다 퍼스널컬러를 한 번도 안 해본 친구에게 추천하는 게 맞다고 본다.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "rom&nd 틴트나 블러시처럼 이미 알고 있는 제품은 올리브영 글로벌에서 살 수도 있다. 다만 배송비와 배송 기간 때문에 한 개만 사진 않고 몇 개 묶어서 살 때만 링크를 쓸 것 같다. 새 브랜드는 스와치 영상부터 찾아본다.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "제품명과 셰이드를 복사해서 아마존이나 미국 올리브영 매장에서 확인한다. 배송이 빠르고 반품이 쉽고 프라임 혜택이 있어서다. 필요한 셰이드가 미국 매장에 없으면 그때 올리브영 글로벌로 간다. 틱톡샵 세일가도 한 번 본다.",
+  "quote_en": "It's a tidy, honest little report and the shade names are actually searchable, which I appreciate. But it mostly told me what a K-beauty regular already knows, so I'd send it to a friend who's never done color analysis, not to the people in my group chat who've been drape-tested.",
+  "quote_ko": "깔끔하고 솔직한 리포트이고 셰이드 이름이 실제로 검색 가능해서 좋아요. 그런데 K뷰티를 자주 사는 사람이 이미 아는 내용이 대부분이라, 퍼스널컬러를 한 번도 안 해본 친구에게는 보내겠지만 이미 드레이핑을 받아 본 단톡방 사람들에게는 안 보낼 것 같아요."
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "P03",
+ "persona": {
+  "label": "Jess - 휴스턴 ER 간호사, 시간 없음, 앱 구독으로 한번 데인 사람",
+  "gender": "여성",
+  "age": 28,
+  "country": "미국 (텍사스 휴스턴)",
+  "income": "연 약 $80k, 교대 근무라 자유 시간 거의 없음",
+  "prior_services": "작년에 AI 퍼스널컬러 구독 앱 결제, 다른 앱에서는 다른 시즌이 나와서 속았다고 느낌. 화장품은 Sephora와 Ulta에서 구매"
+ },
+ "stage1": {
+  "decision": "not_now",
+  "intent_0_10": 3,
+  "price_feeling": "cheap",
+  "drop_point": "paywall",
+  "reasons_to_buy": [
+   "$6.99 일회성이고 구독이 아니라서 작년 앱처럼 매달 빠져나갈 걱정이 없다",
+   "퀴즈가 10문항 2분이라 근무 후 침대에서 해볼 만하다",
+   "무료 결과가 Light Summer처럼 구체적으로 나와서 궁금하긴 하다",
+   "PDF를 폰에서 바로 보고 Ulta 갈 때 열어볼 수 있다는 점은 실용적이다"
+  ],
+  "hesitations": [
+   "작년에 앱 두 개가 서로 다른 시즌을 줘서 이미 한 번 데였다. 세 번째 결과가 또 다르면 아무것도 믿을 수 없게 된다",
+   "정확도를 측정하지도 공개하지도 않았고 실제 고객 전후 사진도 없다",
+   "후기가 한국 중고 앱(당근)의 2건뿐인데 번역본이다. 사실상 후기가 없는 것과 같다",
+   "회사가 한국 개인사업자이고 연락처가 naver 메일과 한국 전화번호라서, 문제가 생기면 누구에게 말할지 막막하다",
+   "얼굴 사진을 AI 업체로 보낸다. 병원에서 일하는 사람으로서 사진·개인정보에 민감하다. '저장 안 한다'는 말은 믿기 어렵다",
+   "PayPal 결제 후에야 사진을 올리는 순서다. 사진을 올리면 환불이 안 된다는 조건이 마음에 걸린다",
+   "'Eight seasons'가 12 season 시스템이 익숙한 나에게는 오히려 또 다른 분류가 생겨서 혼란스럽다",
+   "$7은 큰돈이 아니지만 돈 문제가 아니라 또 속는 기분이 싫은 것이다"
+  ],
+  "alternatives": [
+   {"name": "Sephora/Ulta 매장 뷰티 어드바이저", "why_used_or_preferred": "무료이고 실제 피부 위에 발라볼 수 있다. 쉬는 날 한 번 들르면 된다"},
+   {"name": "TikTok/YouTube 무료 드레이핑 영상", "why_used_or_preferred": "시간이 없을 때 무료로 대충 참고한다. 정확하진 않아도 손해 볼 게 없다"},
+   {"name": "이미 써본 퍼스널컬러 앱 두 곳", "why_used_or_preferred": "결과가 서로 달라서 신뢰를 잃었다. 새 서비스를 쓸 때의 기준점이 되어버렸다"},
+   {"name": "Sephora Color IQ / 매장 파운데이션 매칭", "why_used_or_preferred": "쇼핑 기록이 남고 Beauty Insider 포인트도 쌓인다. 이미 쓰는 계정이라 편하다"}
+  ],
+  "what_would_change_mind": [
+   "정확도를 실제로 어떻게 확인했는지(예: 몇 명의 전문가 판정과 일치했는지) 숫자로 공개",
+   "미국인 실사용자의 전후 사진과 실명 후기, 또는 신뢰할 만한 사람의 영상 후기",
+   "결과가 마음에 안 들면 보고서 생성 후에도 환불해 주는 보장(최소 7일)",
+   "무료 결과 화면에서 '다른 앱과 시즌이 다르게 나오는 이유'를 먼저 솔직하게 설명",
+   "사진을 올리기 전에 환불 조건을 더 눈에 띄게 보여 주기"
+  ],
+  "quote_en": "It's seven bucks, I'm not poor, but I already got burned once by an app that told me one season and a second one told me another. Show me anybody real who got a result that held up, then I'll think about it.",
+  "quote_ko": "7달러가 큰돈은 아니지만, 한 앱은 이 시즌이라 하고 다른 앱은 저 시즌이라 해서 이미 한 번 속았어요. 결과가 실제로 맞았던 진짜 사람이 있다는 걸 보여주면 그때 생각해 볼게요."
+ },
+ "stage2": {
+  "satisfaction_0_10": 6,
+  "liked": [
+   "폰 화면에 맞춘 14쪽 PDF가 훑어보기 편하다. 근무 중 휴게실에서도 볼 수 있다",
+   "팔레트에 헥스 코드가 있어서 옷이나 화장품 고를 때 비교하기 쉽다",
+   "'Jet Black은 얼굴 근처에서 피하라'처럼 구체적이고 이유가 붙은 조언이 있다",
+   "'How sure we are · Medium'처럼 확신도를 솔직하게 밝혀서 오히려 신뢰가 갔다",
+   "쿨/웜, 밝음/어둠 위치 막대가 보기 쉬워서 내 상태를 한눈에 알 수 있다",
+   "립/블러시/섀도우에 정확한 셰이드명과 가격이 있어서 매장에서 그대로 찾을 수 있다",
+   "일회성 결제이고 3개월 다운로드가 가능하다"
+  ],
+  "disappointed": [
+   "제품 대부분이 K-뷰티라 내가 가는 Sephora/Ulta 진열대에 없다. 쉐도우 팔레트 $30~38이면 써보지 않고 사기엔 부담이 크다",
+   "Olive Young Global 배송비와 기간, 관세가 어디에도 안 보인다. 립틴트 하나에 $15면 배송비가 더 비쌀 수도 있다",
+   "Ulta 링크는 Maybelline 파운데이션 정도뿐이라서 쓸 만한 건 거의 베이스뿐이다",
+   "셰이드명 하나만 주고 '직접 깊이를 고르라'고 하니 결국 매장에서 발라봐야 한다. 파운데이션은 도움이 크지 않다",
+   "나는 12시간 근무에 마스크를 쓰고 일한다. 화장이 오래 가는지, 마스크에 묻어나는지 같은 현실적인 정보는 없다",
+   "샘플 보고서에서 짙은 머리색 모델에게 Light Summer가 나왔는데, 보고서도 스스로 '깊이가 일반 Light Summer보다 있다'고 인정한다. 결과가 정확한지 불안하다",
+   "작년 앱과 결과가 또 다르면 어떻게 하라는 안내가 없다",
+   "연예인 4명이 모두 한국 배우라서 나와 잘 안 맞는다. Margot Robbie 같은 인물은 이 샘플에 없다",
+   "AI가 만든 글에 '효과적으로 보이게' 쓴 문구가 많아서 읽다 보면 일반론처럼 느껴진다"
+  ],
+  "recommend": "maybe",
+  "nps_0_10": 5,
+  "share_how": "결과가 내 느낌과 맞고 팔레트 이미지가 예쁘게 나오면 같은 병원 동료 간호사 단톡방에 PDF 캡처 몇 장을 보내는 정도다. 인스타 스토리나 TikTok에 올리지는 않는다. 얼굴 사진이 들어간 웹 리포트는 절대 공개 안 한다. 친구가 물으면 '7달러라 시험 삼아 해볼 만은 하지만 정확한지는 모르겠다'고 솔직하게 말할 것 같다",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "Ulta 링크에 한해서만 가능하다. 예를 들어 TIRTIR Mask Fit Red Cushion $25는 평소 Ulta 앱에서 사니까 포인트가 쌓여서 괜찮다. Olive Young Global 링크는 잘 안 누른다. 낯선 사이트에 카드 정보를 넣기 싫고 배송이 오래 걸릴 것 같다. 그나마 rom&nd 립틴트는 $15 안팎이라 충동구매할 수는 있다",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "제품명(예: rom&nd Juicy Lasting Tint 04 Fig Fig)을 복사해서 Ulta, Sephora, Amazon, TikTok Shop에서 검색할 것 같다. 이유는 배송이 빠르고 반품이 쉽고, 포인트나 쿠폰을 쓸 수 있고, 진짜 사용 후기를 볼 수 있어서다. 특히 립이나 블러시는 리뷰 영상으로 색을 확인한 뒤 사고 싶다. 같은 가격이면 Amazon Prime이나 Ulta 매장 픽업이 훨씬 편하다. 이 링크로는 ColorLab이 수익이 없다는 걸 알지만 그래도 마찬가지다",
+  "quote_en": "Honestly the report looks way more thought out than I expected for seven dollars, and I like that it admits it's only medium confidence. But half of this stuff I'd have to import, and I'm just going to look the shade up on Ulta or TikTok Shop and decide there.",
+  "quote_ko": "솔직히 7달러치고는 생각보다 잘 만들었고, 확신도가 '중간'이라고 인정하는 점도 마음에 들어요. 근데 절반은 수입해야 하는 제품이라, 결국 Ulta나 TikTok Shop에서 그 셰이드를 검색해서 거기서 결정할 것 같아요."
+ }
+}
