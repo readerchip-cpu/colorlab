@@ -1,0 +1,845 @@
+[
+  {
+    "id": "taylor-swift",
+    "name": "Taylor Swift",
+    "profession": "Singer",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light spring colour palette include … Taylor Swift"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Spring Celebrities … Taylor Swift"
+      },
+      {
+        "url": "https://gabriellearruda.com/the-light-spring-seasonal-color-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Light Spring Celebrities (Best Guesses Only) … Taylor Swift"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Spring-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Light Springs … Taylor Swift"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Light Spring … Celeb lookalikes: Kate Hudson, Taylor Swift, Blake Lively"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Spring Celebrities … Taylor Swift"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "amanda-seyfried",
+    "name": "Amanda Seyfried",
+    "profession": "Actress",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light spring colour palette include … Amanda Seyfried"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Spring Celebrities … Amanda Seyfried"
+      },
+      {
+        "url": "https://gabriellearruda.com/the-light-spring-seasonal-color-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Light Spring Celebrities (Best Guesses Only) … Amanda Seyfried"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Spring-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Light Springs … Amanda Seyfried"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Spring Celebrities … Amanda Seyfried"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kate-hudson",
+    "name": "Kate Hudson",
+    "profession": "Actress",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light spring colour palette include … Kate Hudson"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Spring Celebrities … Kate Hudson"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Light Spring … Celeb lookalikes: Kate Hudson, Taylor Swift, Blake Lively"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Spring Celebrities … Kate Hudson"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "scarlett-johansson",
+    "name": "Scarlett Johansson",
+    "profession": "Actress",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light spring colour palette include … Scarlett Johansson"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Spring Celebrities … Scarlett Johansson"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Spring Celebrities … Scarlett Johansson"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kerry-washington",
+    "name": "Kerry Washington",
+    "profession": "Actress",
+    "colorType": "봄 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright spring colour palette include … Kerry Washington"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/bright-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Bright Spring Celebrities … Kerry Washington"
+      },
+      {
+        "url": "https://gabriellearruda.com/bright-spring-seasonal-color-ultimate-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Bright Spring Celebrities … Kerry Washington"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Spring-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Bright Spring … Kerry Washington"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Spring Celebrities … Kerry Washington"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "solange-knowles",
+    "name": "Solange Knowles",
+    "profession": "Singer",
+    "colorType": "봄 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright spring colour palette include … Solange"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Spring-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Bright Spring … Solange Knowles"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Spring Celebrities … Solange"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "milla-jovovich",
+    "name": "Milla Jovovich",
+    "profession": "Actress",
+    "colorType": "봄 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/bright-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Bright Spring Celebrities … Milla Jovovich"
+      },
+      {
+        "url": "https://gabriellearruda.com/bright-spring-seasonal-color-ultimate-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Bright Spring Celebrities … Mila Jovovich"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Spring-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Bright Spring … Milla Jovovich"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Spring Celebrities … Milla Jovovich"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "heather-graham",
+    "name": "Heather Graham",
+    "profession": "Actress",
+    "colorType": "봄 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-spring-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright spring colour palette include … Heather Graham"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/bright-spring-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Bright Spring Celebrities … Heather Graham"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-spring-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Spring Celebrities … Heather Graham"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "margot-robbie",
+    "name": "Margot Robbie",
+    "profession": "Actress",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light summer colour palette include … Margot Robbie"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-summer-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Summer Celebrities … Margot Robbie"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Light Summer … Margot Robbie"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Light Summer … Celeb lookalikes: Reese Witherspoon, Margot Robbie, Cate Blanchett, Marilyn Monroe"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Summer Celebrities … Margot Robbie"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "reese-witherspoon",
+    "name": "Reese Witherspoon",
+    "profession": "Actress",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light summer colour palette include … Reese Witherspoon"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-summer-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Summer Celebrities … Reese Witherspoon"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Light Summer … Celeb lookalikes: Reese Witherspoon, Margot Robbie, Cate Blanchett, Marilyn Monroe"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Summer Celebrities … Reese Witherspoon"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "cate-blanchett",
+    "name": "Cate Blanchett",
+    "profession": "Actress",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light summer colour palette include … Cate Blanchett"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-summer-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Summer Celebrities … Cate Blanchett"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Light Summer … Cate Blanchett"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Light Summer … Celeb lookalikes: Reese Witherspoon, Margot Robbie, Cate Blanchett, Marilyn Monroe"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Summer Celebrities … Cate Blanchett"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kirsten-dunst",
+    "name": "Kirsten Dunst",
+    "profession": "Actress",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/light-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a light summer colour palette include … Kirsten Dunst"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/light-summer-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Light Summer Celebrities … Kirsten Dunst"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Light Summer … Kirsten Dunst"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/light-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Light Summer Celebrities … Kirsten Dunst"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "jennifer-aniston",
+    "name": "Jennifer Aniston",
+    "profession": "Actress",
+    "colorType": "여름 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/soft-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a soft summer colour palette include … Jennifer Aniston"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/soft-summer",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Soft Summer Celebrities … Jennifer Aniston"
+      },
+      {
+        "url": "https://gabriellearruda.com/soft-summer-the-ultimate-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "here are some celebrities that I believe fall into the Soft Summer palette. … Jennifer Aniston"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Soft Summer … Celeb lookalikes: Jennifer Aniston, Rihanna, Sarah Jessica Parker"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Summer Celebrities … Jennifer Aniston"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "sarah-jessica-parker",
+    "name": "Sarah Jessica Parker",
+    "profession": "Actress",
+    "colorType": "여름 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/soft-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a soft summer colour palette include … Sarah Jessica Parker"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/soft-summer",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Soft Summer Celebrities … Sarah Jessica Parker"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Soft Summer … Celeb lookalikes: Jennifer Aniston, Rihanna, Sarah Jessica Parker"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Summer Celebrities … Sarah Jessica Parker"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "dakota-johnson",
+    "name": "Dakota Johnson",
+    "profession": "Actress",
+    "colorType": "여름 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/soft-summer-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a soft summer colour palette include … Dakota Johnson"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Soft Summers … Dakota Johnson"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Summer Celebrities … Dakota Johnson"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "leona-lewis",
+    "name": "Leona Lewis",
+    "profession": "Singer",
+    "colorType": "여름 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/soft-summer",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Soft Summer Celebrities … Leona Lewis"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Soft Summers … Leona Lewis"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-summer-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Summer Celebrities … Leona Lewis"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "gisele-bundchen",
+    "name": "Gisele Bündchen",
+    "profession": "Model",
+    "colorType": "가을 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/soft-autumn-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Soft Autumn Celebrities … Gisele Bundchen"
+      },
+      {
+        "url": "https://gabriellearruda.com/soft-autumn-the-ultimate-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Soft Autumn Celebrities with Palettes … Giselle Bundcheon"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Autumn-Colour-Palette/",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Soft Autumn … Gisele Bündchen"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Autumn Celebrities … Gisele Bündchen"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "drew-barrymore",
+    "name": "Drew Barrymore",
+    "profession": "Actress",
+    "colorType": "가을 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/soft-autumn-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Soft Autumn Celebrities … Drew Barrymore"
+      },
+      {
+        "url": "https://gabriellearruda.com/soft-autumn-the-ultimate-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Soft Autumn Celebrities with Palettes … Drew Barrymore"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Autumn Celebrities … Drew Barrymore"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "angelina-jolie",
+    "name": "Angelina Jolie",
+    "profession": "Actress",
+    "colorType": "가을 뮤트",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/soft-autumn-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Soft Autumn Celebrities … Angelina Jolie"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Autumn-Colour-Palette/",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are a Soft Autumn … Angelina Jolie"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Autumn Celebrities … Angelina Jolie"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "storm-reid",
+    "name": "Storm Reid",
+    "profession": "Actress",
+    "colorType": "가을 뮤트",
+    "sources": [
+      {
+        "url": "https://gabriellearruda.com/soft-autumn-the-ultimate-guide/",
+        "outlet": "Gabrielle Arruda (stylist)",
+        "quote": "Soft Autumn Celebrities with Palettes … Storm Reid … Soft Autumns can go for deeper hues (as long as they aren't too pigmented). Storm Reid looks amazing in the muted deep shade of teal."
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/soft-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Soft Autumn Celebrities … Storm Reid"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "halle-berry",
+    "name": "Halle Berry",
+    "profession": "Actress",
+    "colorType": "가을 딥",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/dark-autumn-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a dark autumn colour palette include … Halle Berry"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/dark-deep-autumn-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Dark (Deep) Autumn Celebrities … Halle Berry"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Autumn-Colour-Palette/",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Dark Autumns … Halle Berry"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Autumn Celebrities … Halle Berry"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "angela-bassett",
+    "name": "Angela Bassett",
+    "profession": "Actress",
+    "colorType": "가을 딥",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/dark-deep-autumn-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Dark (Deep) Autumn Celebrities … Angela Bassett"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Autumn-Colour-Palette/",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Dark Autumns … Angela Bassett"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Autumn Celebrities … Angela Bassett"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "zendaya",
+    "name": "Zendaya",
+    "profession": "Actress",
+    "colorType": "가을 딥",
+    "sources": [
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Autumn-Colour-Palette/",
+        "outlet": "Stylight Magazine",
+        "quote": "Celebrities that are Dark Autumns … Zendaya"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Autumn Celebrities … Zendaya"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "natalie-portman",
+    "name": "Natalie Portman",
+    "profession": "Actress",
+    "colorType": "가을 딥",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/dark-autumn-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a dark autumn colour palette include … Natalie Portman"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/dark-deep-autumn-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Dark (Deep) Autumn Celebrities … Natalie Portman"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Deep Autumn … Celeb lookalikes: Natalie Portman, Oprah Winfrey, Gal Gadot"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-autumn-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Autumn Celebrities … Natalie Portman"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "dua-lipa",
+    "name": "Dua Lipa",
+    "profession": "Singer",
+    "colorType": "겨울 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright winter colour palette include … Dua Lipa"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Winter Celebrities … Dua Lipa"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "olivia-munn",
+    "name": "Olivia Munn",
+    "profession": "Actress",
+    "colorType": "겨울 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright winter colour palette include … Olivia Munn"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Winter Celebrities … Olivia Munn"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "awkwafina",
+    "name": "Awkwafina",
+    "profession": "Actress",
+    "colorType": "겨울 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright winter colour palette include … Awkwafina"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Winter Celebrities … Awkwafina"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "camila-mendes",
+    "name": "Camila Mendes",
+    "profession": "Actress",
+    "colorType": "겨울 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/bright-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a bright winter colour palette include … Camila Mendes"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/bright-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Bright Winter Celebrities … Camila Mendes"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "viola-davis",
+    "name": "Viola Davis",
+    "profession": "Actress",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.mystylebox.com/pages/dark-deep-winter-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Dark (Deep) Winter Celebrities … Viola Davis"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Winter Celebrities … Viola Davis"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "priyanka-chopra-jonas",
+    "name": "Priyanka Chopra Jonas",
+    "profession": "Actress",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/dark-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a dark winter colour palette include … Priyanka Chopra Jones"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Winter Celebrities … Priyanka Chopra Jonas"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kim-kardashian",
+    "name": "Kim Kardashian",
+    "profession": "Media personality",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/dark-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a dark winter colour palette include … Kim Kardashian"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/dark-deep-winter-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Dark (Deep) Winter Celebrities … Kim Kardashian"
+      },
+      {
+        "url": "https://www.stylight.com/Magazine/Fashion/Outfits-For-Winter-Color-Palette",
+        "outlet": "Stylight Magazine",
+        "quote": "Dark Winter boasts a cohort of ultra-stylish celebs you can look to for inspiration. Some of them include: … Kim Kardashian"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Winter Celebrities … Kim Kardashian"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "sandra-bullock",
+    "name": "Sandra Bullock",
+    "profession": "Actress",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.mamamia.com.au/dark-winter-palette",
+        "outlet": "Mamamia (Juna Xu)",
+        "quote": "Some notable people with a dark winter colour palette include … Sandra Bullock"
+      },
+      {
+        "url": "https://www.mystylebox.com/pages/dark-deep-winter-seasonal-color-guide",
+        "outlet": "Mystylebox (image & colour consulting studio)",
+        "quote": "Dark (Deep) Winter Celebrities … Sandra Bullock"
+      },
+      {
+        "url": "https://www.marieclaire.com.au/fashion/what-colour-suits-me/",
+        "outlet": "Marie Claire Australia (Beth Young)",
+        "quote": "Dark or Deep Winter … Celeb lookalikes: Sandra Bullock, Anne Hathaway, Mila Kunis"
+      },
+      {
+        "url": "https://www.spicemarketcolour.com.au/dark-winter-celebrities",
+        "outlet": "Spicemarket Colour (colour analysis studio)",
+        "quote": "Dark Winter Celebrities … Sandra Bullock"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  }
+]

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "winter-aespa",
+    "name": "Winter (aespa)",
+    "profession": "Singer",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://www.allkpop.com/article/2026/03/aespa-winters-personal-color-diagnosis-surprises-fans",
+        "outlet": "allkpop",
+        "quote": "After several draping tests, Winter’s personal color was diagnosed as ‘spring warm light’, characterized by high brightness and low saturation."
+      },
+      {
+        "url": "https://sports.khan.co.kr/article/202603181442013",
+        "outlet": "Sports Kyunghyang (스포츠경향)",
+        "quote": "여러 차례 드레이프 테스트를 진행한 결과, 윈터의 퍼스널 컬러는 고명도·저채도의 ‘봄 웜 라이트’로 진단됐다."
+      },
+      {
+        "url": "https://tonemoa.com/guide/celebrities",
+        "outlet": "Tonemoa (톤모아)",
+        "quote": "컨설턴트는 밝기가 높고 채도가 낮은 따뜻한 쪽으로 보고 최종 결과를 봄 라이트로 정리했어요."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "yoona",
+    "name": "YoonA (Girls’ Generation)",
+    "profession": "Singer & actress",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://world.nol.com/en/content/articles/322c7668-ceea-486a-81aa-954f8e5d0b97",
+        "outlet": "NOL World (Yanolja)",
+        "quote": "Light tone features individuals with bright complexions and a gentle image. … 👉 Yoona (Girls Generation)"
+      },
+      {
+        "url": "https://www.popbeau.com/26/?bmode=view&idx=160449216",
+        "outlet": "Popbeau (팝뷰) letter",
+        "quote": "봄 라이트 톤인 윤아는 딥한 컬러의 립을 발랐을 때 피부가 더 어두워보이지?"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "jeon-hyunmoo",
+    "name": "Jeon Hyun-moo",
+    "profession": "TV host",
+    "colorType": "봄 라이트",
+    "sources": [
+      {
+        "url": "https://enews.imbc.com/News/RetrieveNewsInfo/350605",
+        "outlet": "iMBC Entertainment",
+        "quote": "결국, 전문가가 진단한 그의 퍼스널 컬러는 ‘봄 라이트 웜톤’이었다."
+      },
+      {
+        "url": "https://www.sportschosun.com/entertainment/2022-06-11/202206110100075280004777",
+        "outlet": "Sports Chosun (스포츠조선)",
+        "quote": "고난 끝에 전현무는 \"섹시함은 없다고 봐야한다\"는 '봄 라이트톤'으로 밝혀졌다."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "liz-ive",
+    "name": "Liz (IVE)",
+    "profession": "Singer",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.koreaboo.com/stories/certain-kpop-idols-look-extra-good-in-platinum-blonde-understanding-personal-colors/",
+        "outlet": "Koreaboo",
+        "quote": "Taeyeon, Liz and Dahyun are all considered summer lights."
+      },
+      {
+        "url": "https://blog.delivered.co.kr/k-beauty/korean-beauty-trends/personal-color-introduction-analysis-with-k-pop-idols-examples/",
+        "outlet": "Delivered Korea blog",
+        "quote": "Very similar to “spring light,” the “summer light” palette’s colors include a lot of pastels. … Many of the K-pop idols who look best in bleached or pastel hair also fit this palette, like SNSD’s Taeyeon, IVE’s Liz, and TWICE’s Da-hyun."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "dahyun-twice",
+    "name": "Dahyun (TWICE)",
+    "profession": "Singer",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.koreaboo.com/stories/certain-kpop-idols-look-extra-good-in-platinum-blonde-understanding-personal-colors/",
+        "outlet": "Koreaboo",
+        "quote": "Taeyeon, Liz and Dahyun are all considered summer lights."
+      },
+      {
+        "url": "https://blog.delivered.co.kr/k-beauty/korean-beauty-trends/personal-color-introduction-analysis-with-k-pop-idols-examples/",
+        "outlet": "Delivered Korea blog",
+        "quote": "Very similar to “spring light,” the “summer light” palette’s colors include a lot of pastels. … Many of the K-pop idols who look best in bleached or pastel hair also fit this palette, like SNSD’s Taeyeon, IVE’s Liz, and TWICE’s Da-hyun."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "han-gain",
+    "name": "Han Ga-in",
+    "profession": "Actress",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.osen.co.kr/article/G1112514995",
+        "outlet": "OSEN",
+        "quote": "진단 결과 한가인은 여름 쿨 라이트였다."
+      },
+      {
+        "url": "https://tonemoa.com/guide/celebrities",
+        "outlet": "Tonemoa (톤모아)",
+        "quote": "겨울보다 흰색이 섞인 여름 쪽 색이 더 잘 받았고, 영상 화면 자막은 결론을 여름 쿨 라이트로 정리했어요."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "son-yejin",
+    "name": "Son Ye-jin",
+    "profession": "Actress",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.tatlerasia.com/style/fashion/colour-analysis-summer",
+        "outlet": "Tatler Asia",
+        "quote": "South Korean actress Son Ye-jin is a light summer type."
+      },
+      {
+        "url": "https://www.sisunnews.co.kr/news/articleView.html?idxno=33285",
+        "outlet": "Sisun News (시선뉴스)",
+        "quote": "여름라이트에는 손예진, 여름뮤트에는 전지현이 있다."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "lim-youngwoong",
+    "name": "Lim Young-woong",
+    "profession": "Singer",
+    "colorType": "여름 뮤트",
+    "sources": [
+      {
+        "url": "http://enter.etoday.co.kr/view/news_view.php?varAtcId=220542",
+        "outlet": "BizEnter (비즈엔터)",
+        "quote": "전문가 진단 결과 임영웅의 퍼스널컬러는 파란색 베이스의 '여름 쿨 뮤트'였다."
+      },
+      {
+        "url": "http://www.topstarnews.net/news/articleView.html?idxno=14673316",
+        "outlet": "Topstar News (톱스타뉴스)",
+        "quote": "진단을 통해 임영웅은 퍼스널 컬러가 파란색 베이스의 여름 쿨 뮤트로 나왔고"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "oh-yoonah",
+    "name": "Oh Yoon-ah",
+    "profession": "Actress",
+    "colorType": "가을 뮤트",
+    "sources": [
+      {
+        "url": "https://www.heraldmuse.com/article/2907316",
+        "outlet": "Herald POP (헤럴드뮤즈)",
+        "quote": "결과적으로 오윤아는 가을 뮤트가 가장 잘 어울렸고, 가을 딥도 괜찮은 편이라고 진단을 받았다."
+      },
+      {
+        "url": "https://tonemoa.com/guide/celebrities",
+        "outlet": "Tonemoa (톤모아)",
+        "quote": "본인 채널 'Oh,yoonaTV'(2022-07-07)에서 가을 뮤트가 베스트, 가을 딥이 아우터 등에 쓰기 좋은 세컨드 컬러로 나왔어요."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "jennie",
+    "name": "Jennie (BLACKPINK)",
+    "profession": "Singer",
+    "colorType": "가을 딥",
+    "sources": [
+      {
+        "url": "https://world.nol.com/en/content/articles/322c7668-ceea-486a-81aa-954f8e5d0b97",
+        "outlet": "NOL World (Yanolja)",
+        "quote": "This tone embodies dignity and sophistication. Makeup with heavy shading and deep colors, such as burgundy with gray undertones or mocha brown, adds depth and character. 👉 Jennie (Blackpink)"
+      },
+      {
+        "url": "https://www.mhns.co.kr/news/articleView.html?idxno=412595",
+        "outlet": "The CEN News / 문화뉴스 (더쎈뉴스)",
+        "quote": "제니 역시 딥 타입에 가깝기 때문에 비비드하고 진한 컬러 역시 무난하게 소화해 낸다."
+      },
+      {
+        "url": "https://kbizoom.com/?p=129843",
+        "outlet": "KBIZoom",
+        "quote": "Jennie has a warm undertone, classified as an autumn warm deep tone."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "han-yeseul",
+    "name": "Han Ye-seul",
+    "profession": "Actress",
+    "colorType": "가을 딥",
+    "sources": [
+      {
+        "url": "https://www.heraldmuse.com/article/3602002",
+        "outlet": "Herald POP (헤럴드뮤즈)",
+        "quote": "이날 한예슬은 가을 딥톤이라는 결과를 받았고, 차선으로 겨울 타입을 써도 충분히 예쁘다는 조언을 들었다."
+      },
+      {
+        "url": "http://www.xportsnews.com/?ac=article_view&entry_id=1406591",
+        "outlet": "Xportsnews (엑스포츠뉴스)",
+        "quote": "전반적인 퍼스널 컬러 진단 결과 쿨톤보단 웜톤에 가까웠고 웜톤에서도 가을 딥톤에 잘 어울렸다."
+      },
+      {
+        "url": "http://www.topstarnews.net/news/articleView.html?idxno=869725",
+        "outlet": "Topstar News (톱스타뉴스)",
+        "quote": "또 봄 웜톤과 가을 웜톤 중에는 가을 딥톤 컬러가 가장 잘 어울리고, 차선 컬러는 겨울 딥톤으로 결과가 나왔다."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kim-okvin",
+    "name": "Kim Ok-vin",
+    "profession": "Actress",
+    "colorType": "겨울 브라이트",
+    "sources": [
+      {
+        "url": "https://www.mhns.co.kr/news/articleView.html?idxno=412697",
+        "outlet": "The CEN News / 문화뉴스 (더쎈뉴스)",
+        "quote": "겨울 쿨톤 중에서도 브라이트 타입에 속하는 김옥빈은 다소 화사한 색들이 어울리는 편이다."
+      },
+      {
+        "url": "https://v.daum.net/v/kyNfmcp1wN",
+        "outlet": "데일리 (Daily), via Daum",
+        "quote": "배우 김옥빈은 겨울 쿨톤의 이미지를 보유하고 있다. 겨울 쿨톤 중에서도 브라이트 타입에 속한다."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "jisoo",
+    "name": "Jisoo (BLACKPINK)",
+    "profession": "Singer & actress",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.mydaily.co.kr/page/view/2023042016354402395",
+        "outlet": "My Daily (마이데일리)",
+        "quote": "퍼스널 컬러 진단 선생님은 지수에게 \"명도가 가장 중요한 사람\"이라며 \"(지수는) 겨울 다크 플러스 화이티쉬\"라는 결론을 내렸다."
+      },
+      {
+        "url": "https://vogue.sg/personal-colour-analysis/",
+        "outlet": "Vogue Singapore",
+        "quote": "Jisoo’s a Deep Winter, if anyone’s asking"
+      },
+      {
+        "url": "https://world.nol.com/en/content/articles/322c7668-ceea-486a-81aa-954f8e5d0b97",
+        "outlet": "NOL World (Yanolja)",
+        "quote": "Exuding charisma and confidence, this tone thrives with the lowest-saturation colors of the cool spectrum. … 👉 Karina (aespa), Jisoo (Blackpink)"
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kim-hyesoo",
+    "name": "Kim Hye-soo",
+    "profession": "Actress",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.sisunnews.co.kr/news/articleView.html?idxno=33285",
+        "outlet": "Sisun News (시선뉴스)",
+        "quote": "겨울딥 타입은 진한 검정색의 머리카락이나 옷, 아이라인이 잘 어울리고 대표적 연예인으로는 김혜수가 있다."
+      },
+      {
+        "url": "https://v.daum.net/v/kyNfmcp1wN",
+        "outlet": "데일리 (Daily), via Daum",
+        "quote": "겨울 쿨톤 딥 타입인 김혜수는 비비드한 컬러와 블랙을 통해 대비를 주는 스타일링을 즐기며, 흑발 컬러의 쇼트커트로 도시적인 이미지를 완성한다."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "seolhyun",
+    "name": "Seolhyun",
+    "profession": "Actress & singer",
+    "colorType": "겨울 딥",
+    "sources": [
+      {
+        "url": "https://www.newsis.com/view/NISX20261123_0003879071",
+        "outlet": "Newsis (뉴시스)",
+        "quote": "진단 결과 설현의 퍼스널 컬러는 겨울 다크 타입이었다."
+      },
+      {
+        "url": "https://www.bntnews.co.kr/article/view/bnt202611230107",
+        "outlet": "bnt News",
+        "quote": "진단 결과 김설현의 퍼스널컬러는 쿨톤 계열인 '겨울 다크'로 나타났다."
+      }
+    ],
+    "checkedAt": "2026-12-17"
+  }
+]
