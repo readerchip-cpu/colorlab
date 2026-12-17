@@ -12,7 +12,7 @@ export const BIZ = {
 
 export default function BusinessInfo() {
   return (
-    <address className="not-italic text-xs leading-relaxed text-gray-400 dark:text-gray-500">
+    <address className="not-italic text-xs leading-relaxed text-fog">
       <span>Business name: {BIZ.name}, a sole proprietorship registered in the Republic of Korea</span>
       <br />
       <span>Owner: {BIZ.ceo}</span>
@@ -26,7 +26,7 @@ export default function BusinessInfo() {
       <span>Email: </span>
       <a
         href={`mailto:${BIZ.email}`}
-        className="hover:text-violet-500 dark:hover:text-purple-400 transition-colors"
+        className="underline-offset-2 hover:underline"
       >
         {BIZ.email}
       </a>

@@ -14,7 +14,7 @@ const config: Config = {
         foreground: "var(--foreground)",
         // 2026-12-17 화보 톤: 크림 바탕 + 에스프레소 글자. 색은 여전히 천·사진에서만.
         ink: "#2A1F1A",
-        fog: "#7A6D64",
+        fog: "#6A5D55",   // 크림 5.55:1 · 베이지 5.0:1 (AA 통과, 2026-12-17 모바일 가독성 점검)
         line: "#E4D9CC",
         edge: "#CDBFAF",
         cream: "#F5EFE7",

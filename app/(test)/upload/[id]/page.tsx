@@ -70,7 +70,7 @@ export default async function UploadPage({ params, searchParams }: Props) {
               alt="Example of a good selfie: facing the camera in even light"
               className="h-full w-full object-cover object-[50%_25%]"
             />
-            <span className="absolute left-2 top-1.5 text-[10px] text-white/85">Demo image</span>
+            <span className="absolute left-1.5 top-1.5 rounded-sm bg-black/50 px-1.5 py-0.5 text-white text-[11px]">Demo image</span>
           </div>
           <div className="text-[15px]">
             <p className="font-semibold">What works</p>

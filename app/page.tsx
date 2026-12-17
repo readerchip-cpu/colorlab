@@ -117,14 +117,14 @@ export default function LandingPage() {
                   <span className="block font-serif text-[1.05rem] italic leading-tight">{TYPE_EN[s.type]}</span>
                   <span className="mt-2 flex justify-center gap-1" aria-label={`${TYPE_EN[s.type]} palette`}>
                     {TYPE_PALETTE[s.type].map(({ hex, name }) => (
-                      <span key={hex} title={name} className="fabric h-3.5 w-3.5 rounded-full" style={{ backgroundColor: hex }} />
+                      <span key={hex} title={name} className="fabric h-3.5 w-3.5 rounded-full ring-1 ring-ink/15" style={{ backgroundColor: hex }} />
                     ))}
                   </span>
                 </figcaption>
               </figure>
             ))}
           </div>
-          <p className="mt-5 text-center text-xs text-fog">Demo images of AI-generated models.</p>
+          <p className="mt-5 text-center text-[13px] text-fog">Demo images of AI-generated models.</p>
         </section>
 
         {/* 3. 드레이핑 방식 — 천 견본 사진 */}
@@ -193,8 +193,8 @@ export default function LandingPage() {
           />
           <div className="mt-9 space-y-9">
             {REVIEWS.map((review) => (
-              <figure key={review.name + review.date} className="text-center">
-                <blockquote className="font-serif text-[1.25rem] leading-snug">&ldquo;{review.text}&rdquo;</blockquote>
+              <figure key={review.name + review.date}>
+                <blockquote className="font-serif text-[1.15rem] leading-[1.45]">&ldquo;{review.text}&rdquo;</blockquote>
                 <figcaption className="mt-3 text-sm text-fog">
                   {review.name}, {review.date}
                 </figcaption>
@@ -260,7 +260,7 @@ export default function LandingPage() {
           <div className="mt-6 border-t border-line pt-5 text-left">
             <BusinessInfo />
           </div>
-          <p className="mt-4 text-xs text-fog">© 2026 ColorLab</p>
+          <p className="mt-4 text-[13px] text-fog">© 2026 ColorLab</p>
         </footer>
       </div>
     </main>

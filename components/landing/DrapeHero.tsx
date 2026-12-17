@@ -64,7 +64,7 @@ export default function DrapeHero() {
             }`}
           />
         ))}
-        <p className="absolute bottom-3 left-4 z-30 text-xs text-white/85">Demo image, AI-generated model</p>
+        <p className="absolute bottom-3 left-3 z-30 rounded-sm bg-black/50 px-1.5 py-0.5 text-white text-[13px]">Demo image, AI-generated model</p>
       </div>
 
       <div className="mt-4 flex items-baseline justify-between px-5">
@@ -76,7 +76,7 @@ export default function DrapeHero() {
           <button
             type="button"
             onClick={() => setAuto(false)}
-            className="icon-btn text-xs text-fog underline underline-offset-4"
+            className="icon-btn text-[13px] text-fog underline underline-offset-4"
           >
             Pause
           </button>

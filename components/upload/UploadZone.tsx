@@ -276,9 +276,9 @@ export default function UploadZone({ sessionId, retake = false, defaultName = ''
             onChange={(e) => setCustomerName(e.target.value.slice(0, 30))}
             placeholder="e.g. Emma"
             maxLength={30}
-            className="w-full rounded-lg border border-edge bg-cream px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-fog/70 focus:border-ink"
+            className="w-full rounded-lg border border-edge bg-cream px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-fog focus:border-ink"
           />
-          <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-fog/70">
+          <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-fog">
             {customerName.length}/30
           </span>
         </div>
@@ -297,9 +297,9 @@ export default function UploadZone({ sessionId, retake = false, defaultName = ''
               onChange={(e) => setFreeConcern(e.target.value.slice(0, 200))}
               placeholder="e.g. I&apos;m supposedly cool-toned, so why doesn&apos;t pink suit me?"
               rows={3}
-              className="resize-none w-full rounded-lg border border-edge bg-cream px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-fog/70 focus:border-ink"
+              className="resize-none w-full rounded-lg border border-edge bg-cream px-4 py-3 text-[15px] text-ink outline-none transition-colors placeholder:text-fog focus:border-ink"
             />
-            <span className="absolute bottom-3 right-4 text-xs text-fog/70">
+            <span className="absolute bottom-3 right-4 text-xs text-fog">
               {freeConcern.length}/200
             </span>
           </div>
