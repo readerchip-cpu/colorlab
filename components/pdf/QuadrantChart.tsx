@@ -30,10 +30,7 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
     <View>
       {/* 상단 축 라벨 — LIGHT (Light) */}
       <View style={{ alignItems: 'center', marginBottom: 5 }}>
-        <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
-          LIGHT
-        </Text>
-        <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
+        <Text style={{ fontSize: 8, fontWeight: 700, color: '#5A4E47', fontFamily: 'Pretendard', textAlign: 'center' }}>
           Light
         </Text>
       </View>
@@ -43,10 +40,7 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
 
         {/* 좌측 축 라벨 — WARM (Warm) */}
         <View style={{ width: 38, alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
-            WARM
-          </Text>
-          <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
+          <Text style={{ fontSize: 8, fontWeight: 700, color: '#5A4E47', fontFamily: 'Pretendard', textAlign: 'center' }}>
             Warm
           </Text>
         </View>
@@ -60,7 +54,7 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
             </LinearGradient>
             <LinearGradient id="gSummer" x1="0" y1="0" x2="1" y2="1">
               <Stop offset="0%" stopColor="#C8B0F8" stopOpacity={0.35} />
-              <Stop offset="100%" stopColor="#F4EEFF" stopOpacity={0.15} />
+              <Stop offset="100%" stopColor="#ECE3D8" stopOpacity={0.15} />
             </LinearGradient>
             <LinearGradient id="gAutumn" x1="1" y1="1" x2="0" y2="0">
               <Stop offset="0%" stopColor="#C89060" stopOpacity={0.35} />
@@ -74,7 +68,7 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
 
           {/* 사분면 배경색 */}
           <Rect x={cL} y={cT} width={cW / 2} height={cH / 2} fill="#FFF4EE" />
-          <Rect x={mX} y={cT} width={cW / 2} height={cH / 2} fill="#F4EEFF" />
+          <Rect x={mX} y={cT} width={cW / 2} height={cH / 2} fill="#ECE3D8" />
           <Rect x={cL} y={mY} width={cW / 2} height={cH / 2} fill="#F5F0E2" />
           <Rect x={mX} y={mY} width={cW / 2} height={cH / 2} fill="#E8EFF8" />
 
@@ -85,26 +79,23 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
           <Rect x={mX} y={mY} width={cW / 2} height={cH / 2} fill="url(#gWinter)" />
 
           {/* 외곽 테두리 */}
-          <Rect x={cL} y={cT} width={cW} height={cH} fill="none" stroke="#D8D4CC" strokeWidth={0.6} />
+          <Rect x={cL} y={cT} width={cW} height={cH} fill="none" stroke="#E4D9CC" strokeWidth={0.6} />
 
           {/* 십자 축선 */}
           <Line x1={cL} y1={mY} x2={cR} y2={mY} stroke="#C0BAB4" strokeWidth={0.8} />
           <Line x1={mX} y1={cT} x2={mX} y2={cB} stroke="#C0BAB4" strokeWidth={0.8} />
 
           {/* 외광 */}
-          <Circle cx={dotX} cy={dotY} r={14} fill="#FF3B30" opacity={0.19} />
+          <Circle cx={dotX} cy={dotY} r={14} fill="#A3402E" opacity={0.19} />
           {/* 빨간 점 */}
-          <Circle cx={dotX} cy={dotY} r={6} fill="#FF3B30" />
+          <Circle cx={dotX} cy={dotY} r={6} fill="#A3402E" />
           {/* 흰 중심 */}
           <Circle cx={dotX} cy={dotY} r={2} fill="white" />
         </Svg>
 
         {/* 우측 축 라벨 — COOL (Cool) */}
         <View style={{ width: 38, alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
-            COOL
-          </Text>
-          <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
+          <Text style={{ fontSize: 8, fontWeight: 700, color: '#5A4E47', fontFamily: 'Pretendard', textAlign: 'center' }}>
             Cool
           </Text>
         </View>
@@ -112,10 +103,7 @@ export function QuadrantChart({ warmCool, lightDeep, size = 240 }: QuadrantChart
 
       {/* 하단 축 라벨 — DEEP (Deep) */}
       <View style={{ alignItems: 'center', marginTop: 5 }}>
-        <Text style={{ fontSize: 8, fontWeight: 700, letterSpacing: 2, color: '#666', fontFamily: 'Pretendard', textAlign: 'center' }}>
-          DEEP
-        </Text>
-        <Text style={{ fontSize: 6.5, color: '#999', fontFamily: 'Pretendard', textAlign: 'center', marginTop: 1 }}>
+        <Text style={{ fontSize: 8, fontWeight: 700, color: '#5A4E47', fontFamily: 'Pretendard', textAlign: 'center' }}>
           Deep
         </Text>
       </View>

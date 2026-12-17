@@ -2,7 +2,7 @@ import { cache } from 'react';
 import { notFound, redirect } from 'next/navigation';
 import type { Metadata } from 'next';
 import { adminClient } from '@/lib/supabase/admin';
-import { TYPE_REPRESENTATIVE, TYPE_EN } from '@/lib/colorData';
+import { TYPE_REPRESENTATIVE, readableOnCream, TYPE_EN } from '@/lib/colorData';
 import { WebReport } from '@/components/report/WebReport';
 import type { PersonalColorType } from '@/types';
 import type { ReportData } from '@/types/report';
@@ -84,19 +84,4 @@ export default async function ReportPage({ params }: Props) {
       sessionId={sessionId}
     />
   );
-}
-
-// 크림(#F5EFE7) 위 대비가 4.5:1 이 될 때까지 색을 같은 색조로 어둡게 한다.
-function readableOnCream(hex: string): string {
-  const lum = (r: number, g: number, b: number) =>
-    [r, g, b]
-      .map((v) => v / 255)
-      .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4))
-      .reduce((acc, c, i) => acc + c * [0.2126, 0.7152, 0.0722][i], 0);
-  const creamL = lum(0xf5, 0xef, 0xe7);
-  let [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-  for (let k = 0; k < 40 && (creamL + 0.05) / (lum(r, g, b) + 0.05) < 4.6; k++) {
-    [r, g, b] = [r, g, b].map((v) => Math.round(v * 0.93));
-  }
-  return '#' + [r, g, b].map((v) => v.toString(16).padStart(2, '0')).join('');
 }

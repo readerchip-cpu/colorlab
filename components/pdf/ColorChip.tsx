@@ -25,15 +25,15 @@ export function ColorChip({
       <View style={{
         width: dim, height: dim, borderRadius,
         backgroundColor: hex, opacity,
-        borderWidth: 0.5, borderColor: '#E0DCCC', borderStyle: 'solid',
+        borderWidth: 0.5, borderColor: '#E4D9CC', borderStyle: 'solid',
       }} />
       {name ? (
-        <Text style={{ fontSize: nameFontSize, color: '#555', marginTop: 3, textAlign: 'center', maxWidth: dim + 16 }}>
+        <Text style={{ fontSize: nameFontSize, color: '#4F433C', marginTop: 3, textAlign: 'center', maxWidth: dim + 16 }}>
           {name}
         </Text>
       ) : null}
       {showHex ? (
-        <Text style={{ fontSize: Math.max(5.5, nameFontSize - 2), color: '#AAA', textAlign: 'center' }}>
+        <Text style={{ fontSize: Math.max(5.5, nameFontSize - 2), color: '#7A6D64', textAlign: 'center' }}>
           {hex}
         </Text>
       ) : null}

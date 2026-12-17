@@ -46,10 +46,10 @@ export function hairHex(name: string): string {
 }
 
 export const SEASON_TEXT_META = [
-  { key: 'spring' as const, color: '#E89B8C', label: 'SPRING', labelKo: 'Spring' },
-  { key: 'summer' as const, color: '#6FA8DC', label: 'SUMMER', labelKo: 'Summer' },
-  { key: 'autumn' as const, color: '#C68642', label: 'AUTUMN', labelKo: 'Autumn' },
-  { key: 'winter' as const, color: '#4A5568', label: 'WINTER', labelKo: 'Winter' },
+  { key: 'spring' as const, color: '#C98A86', label: 'SPRING', labelKo: 'Spring' },
+  { key: 'summer' as const, color: '#8C93B5', label: 'SUMMER', labelKo: 'Summer' },
+  { key: 'autumn' as const, color: '#B07F52', label: 'AUTUMN', labelKo: 'Autumn' },
+  { key: 'winter' as const, color: '#4D5A78', label: 'WINTER', labelKo: 'Winter' },
 ];
 
 export const TYPE_EXTRA: Record<PersonalColorType, TypeExtra> = {

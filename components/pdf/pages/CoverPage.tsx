@@ -26,7 +26,7 @@ export default function CoverPage({ data, sessionId, createdAt, accent, customer
         <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 28 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             <View style={{ width: 7, height: 7, borderRadius: 3.5, backgroundColor: accent }} />
-            <Text style={{ fontSize: 10, fontWeight: 700, letterSpacing: 2, color: '#2A2A2A' }}>COLORLAB</Text>
+            <Text style={{ fontSize: 10, fontWeight: 700, color: '#2A1F1A' }}>ColorLab</Text>
           </View>
           <View>
             <Text style={S.coverMeta}>Report ID: {sessionId.slice(0, 8).toUpperCase()}</Text>
@@ -46,19 +46,19 @@ export default function CoverPage({ data, sessionId, createdAt, accent, customer
 
         {/* PERSONAL MESSAGE */}
         <View style={{ backgroundColor: '#F5F2EC', borderRadius: 8, padding: 16, marginBottom: 14, alignItems: 'center' }}>
-          <Text style={{ fontSize: 7.5, fontWeight: 700, letterSpacing: 1.5, color: '#AAA', marginBottom: 10, textAlign: 'center' }}>
-            PERSONAL MESSAGE
+          <Text style={{ fontSize: 7.5, fontWeight: 700, color: '#7A6D64', marginBottom: 10, textAlign: 'center' }}>
+            A note for you
           </Text>
 
           {personalIntro.greeting ? (
-            <Text style={{ fontSize: 12.5, fontWeight: 300, color: '#2A2A2A', lineHeight: 1.7, letterSpacing: 0.3, textAlign: 'center' }}>
+            <Text style={{ fontSize: 12.5, fontWeight: 300, color: '#2A1F1A', lineHeight: 1.7, letterSpacing: 0.3, textAlign: 'center' }}>
               {personalIntro.greeting}
             </Text>
           ) : null}
 
           <View style={{ width: 30, height: 1, backgroundColor: accent, marginVertical: 12 }} />
 
-          <Text style={{ fontSize: 12.5, fontWeight: 300, color: '#444', lineHeight: 1.7, letterSpacing: 0.2, textAlign: 'center', marginBottom: 12 }}>
+          <Text style={{ fontSize: 12.5, fontWeight: 300, color: '#3B302A', lineHeight: 1.7, letterSpacing: 0.2, textAlign: 'center', marginBottom: 12 }}>
             {personalIntro.colorTypeDescription.summary}
           </Text>
 
@@ -66,7 +66,7 @@ export default function CoverPage({ data, sessionId, createdAt, accent, customer
             {personalIntro.colorTypeDescription.characteristics.map((char, i) => (
               <View key={i} style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 5 }}>
                 <View style={{ width: 4, height: 4, borderRadius: 2, backgroundColor: accent, marginRight: 10, flexShrink: 0 }} />
-                <Text style={{ fontSize: 10.5, fontWeight: 300, color: '#555', flex: 1, lineHeight: 1.6 }}>{char}</Text>
+                <Text style={{ fontSize: 10.5, fontWeight: 300, color: '#4F433C', flex: 1, lineHeight: 1.6 }}>{char}</Text>
               </View>
             ))}
           </View>
@@ -78,11 +78,11 @@ export default function CoverPage({ data, sessionId, createdAt, accent, customer
 
         <View style={{ alignItems: 'center', marginTop: 6, marginBottom: 6 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <View style={{ height: 0.5, flex: 1, backgroundColor: '#E8E4DC' }} />
-            <Text style={{ fontSize: 7, color: '#CCC', letterSpacing: 2 }}>MADE BY COLORLAB</Text>
-            <View style={{ height: 0.5, flex: 1, backgroundColor: '#E8E4DC' }} />
+            <View style={{ height: 0.5, flex: 1, backgroundColor: '#E4D9CC' }} />
+            <Text style={{ fontSize: 7, color: '#9C8F86' }}>Made by ColorLab</Text>
+            <View style={{ height: 0.5, flex: 1, backgroundColor: '#E4D9CC' }} />
           </View>
-          <Text style={{ fontSize: 6.5, color: '#DDD', marginTop: 3, letterSpacing: 1 }}>AI PERSONAL COLOR ANALYSIS · colorlab.ai.kr</Text>
+          <Text style={{ fontSize: 6.5, color: '#9C8F86', marginTop: 3 }}>AI personal color analysis · colorlab.ai.kr</Text>
         </View>
       </View>
 

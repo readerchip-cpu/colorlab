@@ -24,7 +24,7 @@ export default function ReportPDF({ data, sessionId, createdAt }: ReportPDFProps
   const name   = data.meta.customerName?.trim() || 'you';
 
   return (
-    <Document title={`ColorLab personal color report for ${name} · ${TYPE_EN[data.meta.typeNameKr as PersonalColorType] ?? data.meta.typeName}`} author="COLORLAB">
+    <Document title={`ColorLab personal color report for ${name} · ${TYPE_EN[data.meta.typeNameKr as PersonalColorType] ?? data.meta.typeName}`} author="ColorLab">
       <CoverPage
         data={data} sessionId={sessionId} createdAt={date}
         accent={accent} customerName={name}

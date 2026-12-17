@@ -73,7 +73,7 @@ export function ShareButtons({ pdfHref, customerName, typeNameKr, accentColor, s
 
   const handleInstagram = async () => {
     try {
-      const res = await fetch(`/api/share-card?session=${sessionId}`);
+      const res = await fetch(`/api/share-card?session_id=${sessionId}`);
       const blob = await res.blob();
       const file = new File([blob], 'colorlab-result.png', { type: 'image/png' });
 

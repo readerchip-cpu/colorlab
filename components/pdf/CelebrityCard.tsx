@@ -12,18 +12,18 @@ interface CelebrityCardProps {
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: '#FBF9F4',
+    backgroundColor: '#F5EFE7',
     borderRadius: 8,
     padding: 12,
     marginBottom: 8,
     borderLeftWidth: 4,
-    borderLeftColor: '#7C3AED',
+    borderLeftColor: '#2A1F1A',
   },
   topRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 6,
+    marginBottom: 4,
   },
   nameSection: {
     flexDirection: 'row',
@@ -34,12 +34,12 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: 'bold',
     fontFamily: 'Pretendard',
-    color: '#2A2A2A',
+    color: '#2A1F1A',
     marginRight: 8,
   },
   profession: {
     fontSize: 9,
-    color: '#888',
+    color: '#7A6D64',
     fontFamily: 'Pretendard',
   },
   colorDots: {
@@ -55,8 +55,8 @@ const styles = StyleSheet.create({
   },
   similarity: {
     fontSize: 10,
-    lineHeight: 1.6,
-    color: '#444',
+    lineHeight: 1.45,
+    color: '#3B302A',
     fontFamily: 'Pretendard',
     marginBottom: 8,
   },
@@ -70,13 +70,13 @@ const styles = StyleSheet.create({
   iconicLabel: {
     fontSize: 8,
     fontWeight: 'bold',
-    color: '#7C3AED',
+    color: '#2A1F1A',
     marginRight: 6,
     marginTop: 1,
   },
   iconicText: {
     fontSize: 9.5,
-    color: '#555',
+    color: '#4F433C',
     fontFamily: 'Pretendard',
     lineHeight: 1.5,
     flex: 1,
@@ -87,7 +87,7 @@ export function CelebrityCard({
   name, profession, similarity, iconicLook, signatureColors,
 }: CelebrityCardProps) {
   return (
-    <View style={[styles.card, { borderLeftColor: signatureColors[0] ?? '#7C3AED' }]}>
+    <View style={[styles.card, { borderLeftColor: signatureColors[0] ?? '#2A1F1A' }]}>
       <View style={styles.topRow}>
         <View style={styles.nameSection}>
           <Text style={styles.name}>{name}</Text>
@@ -103,7 +103,7 @@ export function CelebrityCard({
       <Text style={styles.similarity}>{similarity}</Text>
 
       <View style={styles.iconicBox}>
-        <Text style={styles.iconicLabel}>SIGNATURE LOOK</Text>
+        <Text style={styles.iconicLabel}>Signature look</Text>
         <Text style={styles.iconicText}>{iconicLook}</Text>
       </View>
     </View>

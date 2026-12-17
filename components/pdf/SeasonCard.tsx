@@ -6,10 +6,10 @@ import { SeasonIcon } from './SeasonIcon';
 export { SeasonIcon } from './SeasonIcon';
 
 const SEASON_CONFIG = {
-  spring: { bg: '#FFF0F5', stripe: '#F098B0', label: 'SPRING' },
-  summer: { bg: '#F4F0FF', stripe: '#9878D8', label: 'SUMMER' },
-  autumn: { bg: '#FFF5EB', stripe: '#C87838', label: 'AUTUMN' },
-  winter: { bg: '#EEF4FF', stripe: '#5878C8', label: 'WINTER' },
+  spring: { bg: '#EFE7DD', stripe: '#C98A86', label: 'Spring' },
+  summer: { bg: '#EFE7DD', stripe: '#8C93B5', label: 'Summer' },
+  autumn: { bg: '#EFE7DD', stripe: '#B07F52', label: 'Autumn' },
+  winter: { bg: '#EFE7DD', stripe: '#4D5A78', label: 'Winter' },
 } as const;
 
 interface MustHaveItem { icon?: string; label: string }
@@ -33,19 +33,19 @@ const S = StyleSheet.create({
   topRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 6 },
   titleSection: { flex: 1 },
   seasonName: { fontSize: 14, fontWeight: 700, letterSpacing: 0.8, fontFamily: 'Pretendard' },
-  lookTitle: { fontSize: 13, fontWeight: 700, color: '#2A2A2A', fontFamily: 'Pretendard', lineHeight: 1.4 },
-  description: { fontSize: 10.5, color: '#444', lineHeight: 1.7, fontFamily: 'Pretendard', marginBottom: 8 },
-  itemsLabel: { fontSize: 6.5, fontWeight: 700, letterSpacing: 1.2, color: '#AAA', marginBottom: 5, fontFamily: 'Pretendard' },
+  lookTitle: { fontSize: 13, fontWeight: 700, color: '#2A1F1A', fontFamily: 'Pretendard', lineHeight: 1.4 },
+  description: { fontSize: 10.5, color: '#3B302A', lineHeight: 1.7, fontFamily: 'Pretendard', marginBottom: 8 },
+  itemsLabel: { fontSize: 6.5, fontWeight: 700, color: '#7A6D64', marginBottom: 5, fontFamily: 'Pretendard' },
   itemsRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 8 },
   itemEntry: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   itemDot: { width: 5, height: 5, borderRadius: 2.5 },
-  itemText: { fontSize: 10, color: '#555', fontFamily: 'Pretendard' },
-  colorsLabel: { fontSize: 6.5, fontWeight: 700, letterSpacing: 1.2, color: '#AAA', marginBottom: 5, fontFamily: 'Pretendard' },
+  itemText: { fontSize: 10, color: '#4F433C', fontFamily: 'Pretendard' },
+  colorsLabel: { fontSize: 6.5, fontWeight: 700, color: '#7A6D64', marginBottom: 5, fontFamily: 'Pretendard' },
   colorsRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, alignItems: 'center' },
   colorEntry: { flexDirection: 'row', alignItems: 'center', gap: 4 },
-  colorChip: { width: 12, height: 12, borderRadius: 6, borderWidth: 0.3, borderStyle: 'solid', borderColor: '#CCC' },
-  colorText: { fontSize: 9.5, color: '#666', fontFamily: 'Pretendard' },
-  outfitText: { fontSize: 10.5, color: '#2A2A2A', lineHeight: 1.7, fontFamily: 'Pretendard' },
+  colorChip: { width: 12, height: 12, borderRadius: 6, borderWidth: 0.3, borderStyle: 'solid', borderColor: '#9C8F86' },
+  colorText: { fontSize: 9.5, color: '#5A4E47', fontFamily: 'Pretendard' },
+  outfitText: { fontSize: 10.5, color: '#2A1F1A', lineHeight: 1.7, fontFamily: 'Pretendard' },
 });
 
 export function SeasonCard({ season, title, description, mustHaves, colors, outfit }: SeasonCardProps) {
@@ -69,7 +69,7 @@ export function SeasonCard({ season, title, description, mustHaves, colors, outf
 
       {mustHaves && mustHaves.length > 0 ? (
         <>
-          <Text style={S.itemsLabel}>FOR THIS LOOK</Text>
+          <Text style={S.itemsLabel}>For this look</Text>
           <View style={S.itemsRow}>
             {mustHaves.map((item, i) => (
               <View key={i} style={S.itemEntry}>
@@ -83,7 +83,7 @@ export function SeasonCard({ season, title, description, mustHaves, colors, outf
 
       {colors && colors.length > 0 ? (
         <>
-          <Text style={S.colorsLabel}>COLORS</Text>
+          <Text style={S.colorsLabel}>Colors</Text>
           <View style={S.colorsRow}>
             {colors.map(({ name, hex }) => (
               <View key={hex} style={S.colorEntry}>

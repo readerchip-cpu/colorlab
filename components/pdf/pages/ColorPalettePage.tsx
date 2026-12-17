@@ -43,17 +43,17 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
 
   const combinations = [
     {
-      type: 'Monotone', typeEn: 'MONO TONE',
+      type: 'Monotone', typeEn: 'Mono tone',
       description: 'One color family for a calm, unified look',
       colors: bestColors.slice(0, 3),
     },
     {
-      type: 'Tone on tone', typeEn: 'TONE ON TONE',
+      type: 'Tone on tone', typeEn: 'Tone on tone',
       description: 'Different colors at the same lightness for soft harmony',
       colors: [bestColors[0], bestColors[3], bestColors[5]].filter(Boolean),
     },
     {
-      type: 'Accent', typeEn: 'ACCENT COLOR',
+      type: 'Accent', typeEn: 'Accent color',
       description: `Add life to an outfit with ${accentLabel}`,
       colors: [bestColors[1], bestColors[4], bestColors[7]].filter(Boolean),
     },
@@ -76,7 +76,7 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
         <View style={[S.sectionBlock, { borderLeftWidth: 3, borderLeftColor: accent, borderLeftStyle: 'solid', paddingLeft: 10, marginBottom: 8 }]}>
           <Text style={S.sectionNum}>03</Text>
           <Text style={S.sectionTitle}>Colors that suit {name}</Text>
-          <Text style={{ fontSize: 9, color: '#AAA', marginTop: 2, fontFamily: 'Pretendard' }}>Best Colors · {mainLabel}</Text>
+          <Text style={{ fontSize: 9, color: '#7A6D64', marginTop: 2, fontFamily: 'Pretendard' }}>Best Colors · {mainLabel}</Text>
         </View>
 
         {/* Best Colors Grid 4×2 */}
@@ -89,14 +89,14 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
               <View style={{
                 width: 48, height: 48, borderRadius: 24,
                 backgroundColor: hex,
-                borderWidth: 0.5, borderColor: '#E0DCCC', borderStyle: 'solid',
+                borderWidth: 0.5, borderColor: '#E4D9CC', borderStyle: 'solid',
                 marginBottom: 5,
               }} />
-              <Text style={{ fontSize: 9, fontWeight: 700, color: '#2A2A2A', textAlign: 'center', marginBottom: 2, fontFamily: 'Pretendard' }}>{cName}</Text>
-              <Text style={{ fontSize: 6.5, color: '#BBB', textAlign: 'center', marginBottom: 4, fontFamily: 'Pretendard' }}>{hex}</Text>
+              <Text style={{ fontSize: 9, fontWeight: 700, color: '#2A1F1A', textAlign: 'center', marginBottom: 2, fontFamily: 'Pretendard' }}>{cName}</Text>
+              <Text style={{ fontSize: 6.5, color: '#8E8178', textAlign: 'center', marginBottom: 4, fontFamily: 'Pretendard' }}>{hex}</Text>
               <View style={{ flexDirection: 'row', gap: 2, marginBottom: 4 }}>
                 {[1, 2, 3, 4, 5].map(s => (
-                  <View key={s} style={{ width: 5, height: 5, borderRadius: 2.5, backgroundColor: s <= (i < 4 ? 5 : 4) ? accent : '#E0DCCC' }} />
+                  <View key={s} style={{ width: 5, height: 5, borderRadius: 2.5, backgroundColor: s <= (i < 4 ? 5 : 4) ? accent : '#E4D9CC' }} />
                 ))}
               </View>
               <View style={{ backgroundColor: accent + '18', borderRadius: 10, paddingHorizontal: 6, paddingVertical: 2 }}>
@@ -110,15 +110,15 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
 
         {/* 04. Colors to avoid */}
         <View style={{
-          backgroundColor: '#FFF5F5', borderRadius: 8,
-          borderLeftWidth: 4, borderLeftColor: '#FF3B30', borderLeftStyle: 'solid',
+          backgroundColor: '#F3E4DC', borderRadius: 8,
+          borderLeftWidth: 4, borderLeftColor: '#A3402E', borderLeftStyle: 'solid',
           padding: 9, marginBottom: 8,
         }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 7, marginBottom: 7 }}>
-            <View style={{ width: 15, height: 15, borderRadius: 7.5, backgroundColor: '#FF3B30', alignItems: 'center', justifyContent: 'center' }}>
+            <View style={{ width: 15, height: 15, borderRadius: 7.5, backgroundColor: '#A3402E', alignItems: 'center', justifyContent: 'center' }}>
               <Text style={{ fontSize: 8, fontWeight: 700, color: '#fff', lineHeight: 1 }}>!</Text>
             </View>
-            <Text style={{ fontSize: 10.5, fontWeight: 700, color: '#FF3B30', fontFamily: 'Pretendard' }}>04. Colors to avoid</Text>
+            <Text style={{ fontSize: 10.5, fontWeight: 700, color: '#A3402E', fontFamily: 'Pretendard' }}>04. Colors to avoid</Text>
           </View>
           <View style={{ flexDirection: 'row', gap: 8 }}>
             {worstColors.map(({ hex, name: cName }) => (
@@ -126,11 +126,11 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
                 <View style={{
                   width: 36, height: 36, borderRadius: 18,
                   backgroundColor: hex, opacity: 0.4,
-                  borderWidth: 2, borderColor: '#999', borderStyle: 'dashed',
+                  borderWidth: 2, borderColor: '#6A5D55', borderStyle: 'dashed',
                   marginBottom: 5,
                 }} />
-                <Text style={{ fontSize: 8, fontWeight: 700, color: '#2A2A2A', textAlign: 'center', marginBottom: 1, fontFamily: 'Pretendard' }}>{cName}</Text>
-                <Text style={{ fontSize: 6.5, color: '#888', textAlign: 'center', lineHeight: 1.4, fontFamily: 'Pretendard' }}>Can make skin look dull</Text>
+                <Text style={{ fontSize: 8, fontWeight: 700, color: '#2A1F1A', textAlign: 'center', marginBottom: 1, fontFamily: 'Pretendard' }}>{cName}</Text>
+                <Text style={{ fontSize: 6.5, color: '#7A6D64', textAlign: 'center', lineHeight: 1.4, fontFamily: 'Pretendard' }}>Can make skin look dull</Text>
               </View>
             ))}
           </View>
@@ -141,8 +141,8 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
         {/* 05. 컬러 조합 가이드 */}
         <View style={{ marginBottom: 8 }}>
           <View style={{ marginBottom: 7 }}>
-            <Text style={{ fontSize: 7, fontWeight: 700, letterSpacing: 1, color: '#AAA', fontFamily: 'Pretendard' }}>05. COLOR COMBINATION GUIDE</Text>
-            <Text style={{ fontSize: 11, fontWeight: 700, color: '#2A2A2A', marginTop: 2, fontFamily: 'Pretendard' }}>Color combinations for {name}</Text>
+            <Text style={{ fontSize: 7, fontWeight: 700, color: '#7A6D64', fontFamily: 'Pretendard' }}>05. Color combination guide</Text>
+            <Text style={{ fontSize: 11, fontWeight: 700, color: '#2A1F1A', marginTop: 2, fontFamily: 'Pretendard' }}>Color combinations for {name}</Text>
           </View>
           <View style={{ flexDirection: 'row', gap: 8 }}>
             {combinations.map(({ type, typeEn, description, colors }) => (
@@ -151,16 +151,16 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
                 borderLeftWidth: 3, borderLeftColor: accent, borderLeftStyle: 'solid',
               }}>
                 <Text style={{ fontSize: 6, fontWeight: 700, letterSpacing: 0.5, color: accent, marginBottom: 2, fontFamily: 'Pretendard' }}>{typeEn}</Text>
-                <Text style={{ fontSize: 9, fontWeight: 700, color: '#2A2A2A', marginBottom: 5, fontFamily: 'Pretendard' }}>{type}</Text>
+                <Text style={{ fontSize: 9, fontWeight: 700, color: '#2A1F1A', marginBottom: 5, fontFamily: 'Pretendard' }}>{type}</Text>
                 <View style={{ flexDirection: 'row', gap: 5, marginBottom: 6 }}>
                   {colors.map(c => (
                     <View key={c.hex} style={{ alignItems: 'center' }}>
-                      <View style={{ width: 20, height: 20, borderRadius: 10, backgroundColor: c.hex, borderWidth: 0.5, borderColor: '#DDD', borderStyle: 'solid', marginBottom: 3 }} />
-                      <Text style={{ fontSize: 5.5, color: '#888', textAlign: 'center', maxWidth: 28, fontFamily: 'Pretendard' }}>{c.name}</Text>
+                      <View style={{ width: 20, height: 20, borderRadius: 10, backgroundColor: c.hex, borderWidth: 0.5, borderColor: '#CDBFAF', borderStyle: 'solid', marginBottom: 3 }} />
+                      <Text style={{ fontSize: 5.5, color: '#7A6D64', textAlign: 'center', maxWidth: 28, fontFamily: 'Pretendard' }}>{c.name}</Text>
                     </View>
                   ))}
                 </View>
-                <Text style={{ fontSize: 7.5, color: '#555', lineHeight: 1.5, fontFamily: 'Pretendard' }}>{description}</Text>
+                <Text style={{ fontSize: 7.5, color: '#4F433C', lineHeight: 1.5, fontFamily: 'Pretendard' }}>{description}</Text>
               </View>
             ))}
           </View>
@@ -173,13 +173,13 @@ export default function ColorPalettePage({ data, accent, customerName }: Props) 
           borderLeftWidth: 4, borderLeftColor: accent, borderLeftStyle: 'solid',
           padding: 10,
         }}>
-          <Text style={{ fontSize: 7, fontWeight: 700, letterSpacing: 1, color: accent, marginBottom: 7, fontFamily: 'Pretendard' }}>
+          <Text style={{ fontSize: 7, fontWeight: 700, color: accent, marginBottom: 7, fontFamily: 'Pretendard' }}>
             06. Styling notes for {name}
           </Text>
           {stylingNotes.map((note, i) => (
             <View key={i} style={{ flexDirection: 'row', gap: 7, marginBottom: 4 }}>
               <View style={{ width: 4, height: 4, borderRadius: 2, backgroundColor: accent, marginTop: 3, flexShrink: 0 }} />
-              <Text style={{ flex: 1, fontSize: 9, color: '#444', lineHeight: 1.6, fontFamily: 'Pretendard' }}>{note}</Text>
+              <Text style={{ flex: 1, fontSize: 9, color: '#3B302A', lineHeight: 1.6, fontFamily: 'Pretendard' }}>{note}</Text>
             </View>
           ))}
         </View>

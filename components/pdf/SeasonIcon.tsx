@@ -19,7 +19,7 @@ interface SeasonIconProps {
 }
 
 export function SeasonIcon({ season, size = 24, color }: SeasonIconProps) {
-  const c = color ?? SEASON_COLORS[season] ?? '#2A2A2A';
+  const c = color ?? SEASON_COLORS[season] ?? '#2A1F1A';
 
   if (season === 'spring') {
     return (

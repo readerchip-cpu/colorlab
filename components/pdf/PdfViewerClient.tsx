@@ -24,12 +24,12 @@ interface Props {
 
 function Spinner() {
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-4 bg-[#FAF8F3]">
+    <div className="flex h-full flex-col items-center justify-center gap-4 bg-[#F5EFE7]">
       <div className="relative h-14 w-14">
-        <div className="absolute inset-0 animate-spin rounded-full border-4 border-violet-100 border-t-violet-600" />
-        <span className="absolute inset-0 flex items-center justify-center text-xl">🎨</span>
+        <div className="absolute inset-0 animate-spin rounded-full border-4 border-line border-t-ink" />
+        
       </div>
-      <p className="text-sm font-medium text-gray-500">Creating your PDF…</p>
+      <p className="text-sm font-medium text-fog">Creating your PDF…</p>
     </div>
   );
 }
@@ -56,19 +56,19 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
   return (
     <BlobProvider document={doc}>
       {({ url, loading, error }) => (
-        <div className="flex h-screen flex-col bg-[#FAF8F3]">
+        <div className="flex h-screen flex-col bg-[#F5EFE7]">
 
           {/* ── 상단 툴바 ── */}
-          <div className="relative flex h-14 flex-shrink-0 items-center justify-between border-b border-[#EDE9E1] bg-white px-4 shadow-sm">
+          <div className="relative flex h-14 flex-shrink-0 items-center justify-between border-b border-[#ECE3D8] bg-cream px-4">
             <Link
               href={backHref}
-              className="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium text-gray-600 transition hover:bg-gray-100"
+              className="flex items-center gap-2 rounded-full px-3 py-2 text-sm font-medium text-fog transition hover:bg-sand"
             >
               <ArrowLeft className="h-4 w-4" />
               Back to report
             </Link>
 
-            <span className="absolute left-1/2 -translate-x-1/2 hidden text-sm font-bold text-gray-800 sm:block">
+            <span className="absolute left-1/2 -translate-x-1/2 hidden text-sm font-bold text-ink sm:block">
               {colorType} Report
             </span>
 
@@ -77,10 +77,10 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
               href={url ?? undefined}
               download={fileName}
               aria-disabled={loading || !url}
-              className={`flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold text-white shadow transition ${
+              className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-cream transition ${
                 loading || !url
-                  ? 'pointer-events-none bg-violet-300'
-                  : 'bg-violet-600 hover:bg-violet-700'
+                  ? 'pointer-events-none bg-edge'
+                  : 'bg-ink hover:bg-ink/90'
               }`}
             >
               <Download className="h-4 w-4" />

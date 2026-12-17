@@ -1,7 +1,7 @@
 import { notFound, redirect } from 'next/navigation';
 import { getTestSession } from '@/lib/utils/session';
 import PdfViewerClient from '@/components/pdf/PdfViewerClient';
-import { TYPE_REPRESENTATIVE } from '@/lib/colorData';
+import { TYPE_REPRESENTATIVE, readableOnCream } from '@/lib/colorData';
 import type { PersonalColorType } from '@/types';
 import type { ReportData } from '@/types/report';
 
@@ -34,7 +34,7 @@ export default async function PdfPage({ params }: Props) {
   if (!reportData.meta || !reportData.palette) redirect(`/upload/${params.id}`);
 
   const colorType = (session.result_type ?? reportData.meta.typeNameKr) as PersonalColorType;
-  reportData.meta.accentColor = TYPE_REPRESENTATIVE[colorType] ?? '#7C3AED';
+  reportData.meta.accentColor = readableOnCream(TYPE_REPRESENTATIVE[colorType] ?? '#2A1F1A');
 
   if (!reportData.meta.customerName && session.customer_name) {
     reportData.meta.customerName = session.customer_name;

@@ -30,10 +30,10 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
     : 'Cool skin tone with a pink undertone';
 
   const attrCards = [
-    { key: 'HUE',     label: 'Hue', val: fourAttributes.hue },
-    { key: 'VALUE',   label: 'Value', val: fourAttributes.value },
-    { key: 'CHROMA',  label: 'Chroma', val: fourAttributes.chroma },
-    { key: 'CLARITY', label: 'Clarity', val: fourAttributes.clarity },
+    { key: 'Hue',     label: 'Hue', val: fourAttributes.hue },
+    { key: 'Value',   label: 'Value', val: fourAttributes.value },
+    { key: 'Chroma',  label: 'Chroma', val: fourAttributes.chroma },
+    { key: 'Clarity', label: 'Clarity', val: fourAttributes.clarity },
   ];
 
   return (
@@ -50,7 +50,7 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
             </Text>
             {personalIntro.keyFinding ? (
               <View style={S.keyFindingBox}>
-                <Text style={S.keyFindingLabel}>KEY FINDING</Text>
+                <Text style={S.keyFindingLabel}>Key finding</Text>
                 <Text style={S.keyFindingText}>{personalIntro.keyFinding}</Text>
               </View>
             ) : null}
@@ -58,10 +58,10 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
           <View style={{ alignItems: 'center', paddingTop: 6 }}>
             <QuadrantChart warmCool={quadrant.warmCool} lightDeep={quadrant.lightDeep} size={160} />
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5, marginTop: 7 }}>
-              <View style={{ width: 7, height: 7, borderRadius: 3.5, backgroundColor: '#FF3B30' }} />
-              <Text style={{ fontSize: 9, fontWeight: 700, letterSpacing: 1.2, color: '#FF3B30', fontFamily: 'Pretendard' }}>YOUR POSITION</Text>
+              <View style={{ width: 7, height: 7, borderRadius: 3.5, backgroundColor: '#A3402E' }} />
+              <Text style={{ fontSize: 9, fontWeight: 700, color: '#A3402E', fontFamily: 'Pretendard' }}>Your position</Text>
             </View>
-            <Text style={{ fontSize: 8, color: '#666', textAlign: 'center', marginTop: 3, fontFamily: 'Pretendard' }}>
+            <Text style={{ fontSize: 8, color: '#5A4E47', textAlign: 'center', marginTop: 3, fontFamily: 'Pretendard' }}>
               Warm {quadrant.warmCool}% · Light {100 - quadrant.lightDeep}%
             </Text>
           </View>
@@ -78,20 +78,19 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
           borderLeftWidth: 4, borderLeftColor: accent, borderLeftStyle: 'solid',
           padding: 12,
         }}>
-          <Text style={{ fontSize: 7, fontWeight: 700, letterSpacing: 1, color: accent, marginBottom: 8, fontFamily: 'Pretendard' }}>
+          <Text style={{ fontSize: 7, fontWeight: 700, color: accent, marginBottom: 8, fontFamily: 'Pretendard' }}>
             The Four Color Attributes
           </Text>
           <View style={{ flexDirection: 'row' }}>
-            {attrCards.map(({ key, label, val }, i) => (
+            {attrCards.map(({ key, val }, i) => (
               <View key={key} style={{
                 flex: 1, paddingHorizontal: 10,
                 borderLeftWidth: i > 0 ? 0.5 : 0,
-                borderLeftColor: '#E0DCCC', borderLeftStyle: 'solid',
+                borderLeftColor: '#E4D9CC', borderLeftStyle: 'solid',
               }}>
-                <Text style={{ fontSize: 7.5, fontWeight: 700, letterSpacing: 1.5, color: accent, fontFamily: 'Pretendard' }}>{key}</Text>
-                <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>{label}</Text>
+                <Text style={{ fontSize: 7.5, fontWeight: 700, color: accent, fontFamily: 'Pretendard' }}>{key}</Text>
                 <View style={{ height: 1, width: '60%', backgroundColor: accent + '4D', marginBottom: 6 }} />
-                <Text style={{ fontSize: 13, fontWeight: 700, color: '#2A2A2A', lineHeight: 1.3, fontFamily: 'Pretendard' }}>{val}</Text>
+                <Text style={{ fontSize: 13, fontWeight: 700, color: '#2A1F1A', lineHeight: 1.3, fontFamily: 'Pretendard' }}>{val}</Text>
               </View>
             ))}
           </View>
@@ -103,29 +102,28 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
           borderLeftWidth: 4, borderLeftColor: accent, borderLeftStyle: 'solid',
           flexDirection: 'row',
         }}>
-          <View style={{ flex: 1, padding: 12, borderRightWidth: 0.5, borderRightColor: '#E0DCCC', borderRightStyle: 'solid' }}>
-            <Text style={{ fontSize: 7.5, fontWeight: 700, letterSpacing: 1.5, color: accent, fontFamily: 'Pretendard' }}>BASE TONE</Text>
-            <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>Undertone</Text>
+          <View style={{ flex: 1, padding: 12, borderRightWidth: 0.5, borderRightColor: '#E4D9CC', borderRightStyle: 'solid' }}>
+            <Text style={{ fontSize: 7.5, fontWeight: 700, color: accent, fontFamily: 'Pretendard' }}>Base tone</Text>
+            <Text style={{ fontSize: 8.5, color: '#5A4E47', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>Undertone</Text>
             <View style={{ height: 1, width: '60%', backgroundColor: accent + '4D', marginBottom: 6 }} />
-            <Text style={{ fontSize: 15, fontWeight: 700, color: '#2A2A2A', lineHeight: 1.2, fontFamily: 'Pretendard' }}>{base}</Text>
-            <Text style={{ fontSize: 8, color: '#666', marginTop: 5, lineHeight: 1.5, fontFamily: 'Pretendard' }}>{baseToneDesc}</Text>
+            <Text style={{ fontSize: 15, fontWeight: 700, color: '#2A1F1A', lineHeight: 1.2, fontFamily: 'Pretendard' }}>{base}</Text>
+            <Text style={{ fontSize: 8, color: '#5A4E47', marginTop: 5, lineHeight: 1.5, fontFamily: 'Pretendard' }}>{baseToneDesc}</Text>
           </View>
           <View style={{ flex: 1, padding: 12 }}>
-            <Text style={{ fontSize: 7.5, fontWeight: 700, letterSpacing: 1.5, color: accent, fontFamily: 'Pretendard' }}>CONTRAST</Text>
-            <Text style={{ fontSize: 8.5, color: '#666', marginTop: 2, marginBottom: 5, fontFamily: 'Pretendard' }}>Contrast</Text>
+            <Text style={{ fontSize: 7.5, fontWeight: 700, color: accent, fontFamily: 'Pretendard' }}>Contrast</Text>
             <View style={{ height: 1, width: '60%', backgroundColor: accent + '4D', marginBottom: 6 }} />
-            <Text style={{ fontSize: 15, fontWeight: 700, color: '#2A2A2A', lineHeight: 1.2, fontFamily: 'Pretendard' }}>{contrastLabel} Contrast</Text>
+            <Text style={{ fontSize: 15, fontWeight: 700, color: '#2A1F1A', lineHeight: 1.2, fontFamily: 'Pretendard' }}>{contrastLabel} Contrast</Text>
             <View style={{ flexDirection: 'row', gap: 4, marginTop: 7, marginBottom: 3 }}>
               {[1, 2, 3].map((lv) => (
-                <View key={lv} style={{ flex: 1, height: 5, borderRadius: 2.5, backgroundColor: lv === contrastLevel ? accent : (lv < contrastLevel ? accent + '50' : '#E0DCCC') }} />
+                <View key={lv} style={{ flex: 1, height: 5, borderRadius: 2.5, backgroundColor: lv === contrastLevel ? accent : (lv < contrastLevel ? accent + '50' : '#E4D9CC') }} />
               ))}
             </View>
             <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 5 }}>
               {['Low', 'Mid', 'High'].map((lbl, i) => (
-                <Text key={lbl} style={{ fontSize: 6, fontFamily: 'Pretendard', color: (i + 1) === contrastLevel ? accent : '#BBB', fontWeight: (i + 1) === contrastLevel ? 700 : 400 }}>{lbl}</Text>
+                <Text key={lbl} style={{ fontSize: 6, fontFamily: 'Pretendard', color: (i + 1) === contrastLevel ? accent : '#8E8178', fontWeight: (i + 1) === contrastLevel ? 700 : 400 }}>{lbl}</Text>
               ))}
             </View>
-            <Text style={{ fontSize: 8, color: '#666', lineHeight: 1.4, fontFamily: 'Pretendard' }}>{contrastDesc}</Text>
+            <Text style={{ fontSize: 8, color: '#5A4E47', lineHeight: 1.4, fontFamily: 'Pretendard' }}>{contrastDesc}</Text>
           </View>
         </View>
 
@@ -137,10 +135,10 @@ export default function AnalysisPage({ data, accent, customerName }: Props) {
             borderLeftWidth: 4, borderLeftColor: accent, borderLeftStyle: 'solid',
             padding: 10, marginBottom: 8,
           }}>
-            <Text style={{ fontSize: 7, fontWeight: 700, letterSpacing: 1, color: accent, marginBottom: 5, fontFamily: 'Pretendard' }}>
+            <Text style={{ fontSize: 7, fontWeight: 700, color: accent, marginBottom: 5, fontFamily: 'Pretendard' }}>
               Key insight for {name}
             </Text>
-            <Text style={{ fontSize: 9, color: '#444', lineHeight: 1.65, fontFamily: 'Pretendard' }}>
+            <Text style={{ fontSize: 9, color: '#3B302A', lineHeight: 1.65, fontFamily: 'Pretendard' }}>
               {keyInsight}
             </Text>
           </View>
