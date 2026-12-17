@@ -10,4 +10,4 @@
 
 | 날짜 | 보고서 | 링크 |
 |---|---|---|
-| — | — | — |
+| 2026-12-17 | [Etsy 경쟁 상품 조사](2026-12-17_Etsy_경쟁상품_조사.html) | https://claude.ai/artifact/U54svRxy9nnK1Wn7Sjuxi8 |

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy 퍼스널컬러 경쟁 상품 조사</title>
+<meta name="claude:search" content="Etsy에서 팔리는 퍼스널컬러(color analysis) 상품의 가격·판매량·포지셔닝을 조사한 보고서다. 결론과 가격대 막대, 주요 판매자 표, 컬러랩에 주는 시사점을 한 페이지에 담았다. 짙은 남색 바탕에 하늘색·분홍 강조의 업무 문서 형식이다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a2540);--ink:light-dark(#0a2540,#f2f6fa);--mute:light-dark(#4a5b70,#a9bccf);--sky:#8fd3ff;--pink:#ff5c8a;--line:light-dark(#d9e2ec,#1f3d5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","Noto Sans KR",sans-serif;overflow-x:clip}
+.scroll{overflow-x:auto}
+header{background:#0a2540;color:#fff;padding:48px 20px 40px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header .w{padding:0}
+h1{font-weight:300;font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 16px}
+header p{color:#cfe2f3;max-width:68ch;margin:0}
+.verdict{margin-top:24px;display:inline-block;background:var(--pink);color:#fff;font-weight:600;padding:8px 14px;border-radius:4px}
+h2{font-size:26px;line-height:1.2;margin:48px 0 12px}
+p,li{max-width:70ch}
+.bars{margin:16px 0}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center;margin:8px 0}
+.track{position:relative;height:28px;background:light-dark(#eef3f8,#12314f);border-radius:3px}
+.seg{position:absolute;top:0;bottom:0;background:var(--sky);border-radius:3px;display:flex;align-items:center;padding:0 8px;font-size:13px;color:#0a2540;white-space:nowrap}
+.seg.us{background:var(--pink);color:#fff}
+.lab{font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+.hi{color:var(--pink);font-weight:600}
+.note{color:var(--mute);font-size:14px}
+ol li{margin:8px 0}
+footer{margin:56px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header><div class="w">
+<h1>Etsy 구매자는 &lsquo;AI가 아닌 진단&rsquo;에 돈을 낸다</h1>
+<p>2026-12-17 · Etsy 검색 3종(personal / virtual / ai color analysis) 상위 약 40개와 상위 상품 8개 상세 페이지를 직접 열어 확인. 지금 컬러랩을 Etsy에 올리면 판매자 상위권이 내세우는 &ldquo;No AI&rdquo;와 정면으로 부딪힌다.</p>
+<span class="verdict">결론: 지금은 입점 보류, 자체 사이트에 집중</span>
+</div></header>
+
+<main class="w">
+<h2>가격대: 사람이 해 주는 가상 진단은 $17~135, 중심은 $35~45</h2>
+<div class="bars" id="bars"></div>
+<p class="note">가격은 조사 시점 Etsy 표시가(세일가 포함). 막대는 $0~140 기준.</p>
+
+<h2>상위 판매자는 모두 사람이 직접 진단한다</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>가게</th><th>가격</th><th>가게 판매</th><th>방식·포지셔닝</th></tr></thead>
+<tbody id="tb"></tbody>
+</table>
+</div>
+<p class="note">「가게 판매」는 상품 페이지에 뜨는 가게 누적 판매 수다. 상품 하나의 판매량이 아니다. 리뷰 수는 페이지에 보인 경우만 적었다.</p>
+
+<h2>AI는 Etsy에서 단점으로 팔린다</h2>
+<ul>
+<li>제목에 <span class="hi">&ldquo;No AI&rdquo;</span>나 <span class="hi">&ldquo;Real Virtual Color Analysis vs AI&rdquo;</span>를 넣은 상품이 상위에 있다(ElementaStyle, WOWcolouranalysis, Mirellinda).</li>
+<li>ElementaStyle의 설명 문구: &ldquo;AI analyzes your photo, not you.&rdquo;</li>
+<li>판매 1위 BellaFiguraStyle의 최근 리뷰(2026-12-11): 분석에 AI를 쓰지 않아서 좋았다며, 무료 AI 진단 사이트와 봇은 이미 많으니 진짜 사람을 믿고 싶다고 썼다.</li>
+<li>판매자들은 설명에 &ldquo;Is this done by AI? No&rdquo;를 FAQ로 넣고, &ldquo;copy/paste report가 아니다&rdquo;라고 강조한다.</li>
+<li>AI 쪽 상품은 ChatGPT 프롬프트 묶음($4.85, 가게 판매 4건) 하나뿐이었다. 사진에 색을 입혀 보여 주는 Avrisse($35.69)는 신규라 판매 0건.</li>
+</ul>
+
+<h2>컬러랩에 주는 시사점</h2>
+<ol>
+<li><b>Etsy 입점은 보류한다.</b> 그곳 구매자는 사람 진단을 사러 온다. $6.99 AI 리포트는 ChatGPT 프롬프트급으로 보이고, 결제 후 자동 제공을 하려면 Etsy 밖으로 보내야 하는데 그건 금지돼 있다.</li>
+<li><b>&ldquo;AI는 사진만 본다&rdquo;는 비판에 대한 답은 이미 만들어 뒀다.</b> 사진 1~3장 일관성 판정, 확신도 표시, 직접 대 보는 비교 화면이다. 홍보 문구는 &ldquo;결과를 믿으라&rdquo;가 아니라 &ldquo;직접 비교해 보라&rdquo;로 고정한다.</li>
+<li><b>가격 기준점이 생겼다.</b> 사람 진단이 보통 $35~45라서, $6.99는 &ldquo;사람 진단 받기 전에 먼저 확인해 보는 단계&rdquo;로 자리 잡을 수 있다. 다만 경쟁 판매자를 깎아내리는 문구는 쓰지 않는다.</li>
+<li><b>다시 검토할 조건:</b> 자체 사이트 4주 테스트에서 리포트를 좋다고 하는 반응이 확인되면, 사람이 검수하는 방식의 상품(예: $25~35)으로 Etsy에 따로 시험해 볼 수 있다. 이건 별도 상품이다.</li>
+</ol>
+
+<h2>확인하지 않은 것</h2>
+<ul>
+<li>Etsy 수수료: 공개 요율로는 등록 $0.20 + 거래 6.5% + 결제 처리비가 붙는다. 한국 판매자에게 붙는 결제 처리비·가게 개설비는 확인하지 않았다.</li>
+<li>Etsy의 AI 사용 표기 규정을 정확히 어떻게 적용하는지(Creativity Standards)는 입점을 결정할 때 다시 확인한다.</li>
+<li>검색은 한국 접속(Etsy South Korea) 기준이다. 미국 구매자에게 보이는 순서와 다를 수 있다.</li>
+</ul>
+
+<footer>조사: Etsy 공개 페이지를 브라우저로 직접 열어 확인 · 컬러랩 docs/리포트</footer>
+</main>
+
+<script>{
+const P=[["DIY 키트(인쇄용 프레임)",15,21],["AI 프롬프트(ChatGPT)",4.85,4.85],["사람 가상 진단 — 저가",17.6,38.5],["사람 가상 진단 — 중심",35,45],["사람 가상 진단 — 고가",66,135],["컬러랩",6.99,6.99,1]];
+const M=140;
+document.getElementById('bars').innerHTML=P.map(([n,a,b,u])=>{const l=a/M*100,w=Math.max((b-a)/M*100,1.5);const t=a===b?'$'+a:'$'+a+'–'+b;return `<div class="row"><span class="lab">${n}</span><div class="track"><div class="seg${u?' us':''}" style="left:${l}%;min-width:${w}%">${t}</div></div></div>`}).join('');
+const S=[["BellaFiguraStyle","$44","6.2k","즉시 다운로드 + 개인 PDF, 「AI 안 씀」 리뷰 다수, Bestseller"],["MysaArt","$17.60","2.2k · 리뷰 489","주문 후 제작, 글로 쓴 분석 + 팔레트, 저가 1위"],["ElementaStyle","$87.76~","1.7k · 리뷰 110","「Real vs AI」「No AI」 제목, 20타입 자체 체계, 인터랙티브 팔레트"],["WOWcolouranalysis","$32.64","969 · 리뷰 12","온라인 진단 PDF 이메일 발송, No AI"],["StylebyDC","$42.99","779 · 리뷰 72","16시즌, 공인 분석가, 「copy/paste 아님, AI 안 씀」, 선물권"],["ColorByCarolineCo","$78.38","—","세션 + PDF, 12시즌"],["Mirellinda","$70.16","0(신규)","공인 분석가·No AI, 사진 받은 뒤 5영업일"],["Avrisse","$35.69","0(신규)","내 사진 위 메이크업·머리색 미리보기, 「AI로 하나요? 아니요」"],["VardeDigital","$4.85","4","ChatGPT에 직접 돌리는 AI 프롬프트 묶음"]];
+document.getElementById('tb').innerHTML=S.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+}</script>
+</body>
+</html>
