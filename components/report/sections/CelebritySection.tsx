@@ -26,15 +26,15 @@ export function CelebritySection({ data, customerName }: SectionProps) {
           ))}
         </div>
       ) : (
-        <div className="mb-6 rounded-2xl bg-gray-50 p-6 text-center dark:bg-gray-800">
-          <p className="text-sm text-gray-500 dark:text-gray-400">
+        <div className="mb-6 rounded-lg bg-sand/60 p-6 text-center">
+          <p className="text-sm text-fog">
             Celebrity matches for this type are coming soon.
           </p>
         </div>
       )}
 
       <div className="mb-10 text-center">
-        <p className="text-xs leading-relaxed text-gray-400 dark:text-gray-500">
+        <p className="text-xs leading-relaxed text-fog">
           Celebrity matches are an opinion based on publicly available images.
           <br />
           They are not endorsed by or affiliated with the people named.
@@ -52,16 +52,16 @@ export function CelebritySection({ data, customerName }: SectionProps) {
 
           {customAdvice.isRelated ? (
             <div
-              className="mb-10 rounded-2xl border-l-4 p-5"
+              className="mb-10 rounded-lg border-l-4 p-5"
               style={{ backgroundColor: accent + '12', borderLeftColor: accent }}
             >
-              <p className="text-base leading-relaxed text-gray-800 dark:text-gray-200">
+              <p className="text-base leading-relaxed text-ink">
                 {customAdvice.answer}
               </p>
             </div>
           ) : (
-            <div className="mb-10 rounded-2xl bg-gray-50 p-5 text-center dark:bg-gray-800">
-              <p className="text-sm text-gray-500 dark:text-gray-400">
+            <div className="mb-10 rounded-lg bg-sand/60 p-5 text-center">
+              <p className="text-sm text-fog">
                 Sorry, we can only answer questions about color, beauty, and style.
               </p>
             </div>
@@ -71,35 +71,35 @@ export function CelebritySection({ data, customerName }: SectionProps) {
 
       {/* 마무리 메시지 */}
       <div
-        className="rounded-2xl p-6 text-center"
+        className="rounded-lg p-6 text-center"
         style={{
-          background: `linear-gradient(135deg, ${accent}15 0%, ${accent}08 100%)`,
+          backgroundColor: `${accent}12`,
           border: `1px solid ${accent}30`,
         }}
       >
-        <p className="text-base leading-relaxed text-gray-700 dark:text-gray-300">
+        <p className="font-serif text-[1.4rem] leading-snug text-ink">
           Here's to more confident days, {customerName},
           <br />in colors that truly suit you.
         </p>
-        <p className="mt-4 text-xs text-gray-400 dark:text-gray-500">— ColorLab</p>
+        <p className="mt-4 text-xs text-fog">— ColorLab</p>
       </div>
     </section>
   );
 }
 
 function CelebrityCard({ celebrity }: { celebrity: Celebrity }) {
-  const mainColor = celebrity.signatureColors?.[0] ?? '#7C3AED';
+  const mainColor = celebrity.signatureColors?.[0] ?? '#2A1F1A';
 
   return (
     <div
-      className="rounded-2xl border border-gray-200 border-l-4 p-4 dark:border-gray-700"
+      className="rounded-lg border border-line border-l-4 p-4"
       style={{ borderLeftColor: mainColor }}
     >
       <div className="mb-3 flex items-start justify-between">
         <div>
-          <p className="text-lg font-bold text-gray-900 dark:text-white">{celebrity.name}</p>
+          <p className="text-lg font-bold text-ink">{celebrity.name}</p>
           {celebrity.profession && (
-            <p className="text-xs text-gray-500 dark:text-gray-400">{celebrity.profession}</p>
+            <p className="text-xs text-fog">{celebrity.profession}</p>
           )}
         </div>
 
@@ -108,7 +108,7 @@ function CelebrityCard({ celebrity }: { celebrity: Celebrity }) {
             {celebrity.signatureColors.map((color, i) => (
               <div
                 key={i}
-                className="h-4 w-4 rounded-full border border-white shadow-sm"
+                className="h-4 w-4 rounded-full border border-cream"
                 style={{ backgroundColor: color }}
               />
             ))}
@@ -117,15 +117,15 @@ function CelebrityCard({ celebrity }: { celebrity: Celebrity }) {
       </div>
 
       {celebrity.similarity && (
-        <p className="mb-3 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+        <p className="mb-3 text-sm leading-relaxed text-ink">
           {celebrity.similarity}
         </p>
       )}
 
       {celebrity.iconicLook && (
-        <div className="rounded-xl bg-gray-50 p-3 dark:bg-gray-900">
-          <p className="mb-1 font-mono text-xs tracking-widest text-gray-400">SIGNATURE LOOK</p>
-          <p className="text-sm text-gray-700 dark:text-gray-300">{celebrity.iconicLook}</p>
+        <div className="rounded-md bg-sand/60 p-3">
+          <p className="mb-1 text-xs font-semibold text-fog">Signature look</p>
+          <p className="text-sm text-ink">{celebrity.iconicLook}</p>
         </div>
       )}
     </div>

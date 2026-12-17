@@ -5,21 +5,12 @@ interface SectionHeaderProps {
   accentColor?: string;
 }
 
-export function SectionHeader({ number, title, subtitle, accentColor = '#7C3AED' }: SectionHeaderProps) {
+// 2026-12-17 화보 톤: 세리프 번호(회색) + 세리프 제목. subtitle 은 제목을 영어로 한 번 더 쓴 것이라 그리지 않는다.
+export function SectionHeader({ number, title }: SectionHeaderProps) {
   return (
-    <div className="mb-6">
-      <p
-        className="mb-2 font-mono text-xs font-bold tracking-widest"
-        style={{ color: accentColor }}
-      >
-        {number}
-      </p>
-      <h2 className="mb-1 text-2xl font-black text-gray-900 dark:text-white sm:text-3xl">
-        {title}
-      </h2>
-      {subtitle && (
-        <p className="text-sm text-gray-500 dark:text-gray-400">{subtitle}</p>
-      )}
+    <div className="mb-6 border-t border-line pt-6">
+      <p className="font-serif text-lg leading-none text-fog">{number}</p>
+      <h2 className="mt-2 font-serif text-[2rem] leading-[1.1] text-ink">{title}</h2>
     </div>
   );
 }

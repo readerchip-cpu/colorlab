@@ -22,20 +22,20 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
 
       {/* 첫인상 텍스트 */}
       <div
-        className="mb-4 rounded-2xl border-l-4 p-5"
+        className="mb-4 rounded-lg border-l-4 p-5"
         style={{ backgroundColor: accent + '12', borderLeftColor: accent }}
       >
-        <p className="text-base leading-relaxed text-gray-800 dark:text-gray-200">
+        <p className="text-base leading-relaxed text-ink">
           {personalIntro.photoImpression}
         </p>
       </div>
 
       {/* Key Finding */}
-      <div className="mb-10 rounded-2xl bg-gray-50 p-5 dark:bg-gray-800">
-        <p className="mb-2 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
-          KEY FINDING
+      <div className="mb-10 rounded-lg bg-sand/60 p-5">
+        <p className="mb-2 text-xs font-semibold" style={{ color: accent }}>
+          Key finding
         </p>
-        <p className="text-lg font-bold leading-relaxed text-gray-900 dark:text-white sm:text-xl">
+        <p className="font-serif text-[1.45rem] leading-snug text-ink">
           {personalIntro.keyFinding}
         </p>
       </div>
@@ -49,7 +49,7 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
       />
 
       {/* 4분면 차트 */}
-      <div className="mb-4 rounded-2xl border border-gray-200 p-4 dark:border-gray-700">
+      <div className="mb-4 rounded-lg border border-line p-4">
         <QuadrantChart
           warmCool={analysis.quadrant.warmCool}
           lightDeep={analysis.quadrant.lightDeep}
@@ -74,13 +74,13 @@ export function ImpressionSection({ data, customerName }: SectionProps) {
       {/* 핵심 인사이트 */}
       {analysis.keyInsight && (
         <div
-          className="rounded-2xl border-l-4 p-5"
+          className="rounded-lg border-l-4 p-5"
           style={{ backgroundColor: accent + '12', borderLeftColor: accent }}
         >
-          <p className="mb-3 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
+          <p className="mb-3 text-xs font-semibold" style={{ color: accent }}>
             Key insight for {customerName}
           </p>
-          <p className="text-base leading-relaxed text-gray-800 dark:text-gray-200">
+          <p className="text-base leading-relaxed text-ink">
             {analysis.keyInsight}
           </p>
         </div>
@@ -102,14 +102,11 @@ function AttributeCard({
 }) {
   return (
     <div
-      className="rounded-2xl border border-gray-200 border-l-4 p-3 dark:border-gray-700"
+      className="rounded-lg border border-line border-l-4 p-3"
       style={{ borderLeftColor: accent }}
     >
-      <p className="mb-1 font-mono text-[10px] font-bold tracking-widest" style={{ color: accent }}>
-        {label}
-      </p>
-      <p className="mb-2 text-xs text-gray-500 dark:text-gray-400">{korean}</p>
-      <p className="text-sm font-bold leading-tight text-gray-900 dark:text-white sm:text-base">
+      <p className="mb-2 text-xs font-semibold text-fog" data-label={label}>{korean}</p>
+      <p className="text-sm font-bold leading-tight text-ink sm:text-base">
         {value}
       </p>
     </div>
@@ -129,14 +126,11 @@ function InfoCard({
 }) {
   return (
     <div
-      className="rounded-2xl border border-gray-200 border-l-4 p-4 dark:border-gray-700"
+      className="rounded-lg border border-line border-l-4 p-4"
       style={{ borderLeftColor: accent }}
     >
-      <p className="mb-1 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
-        {label}
-      </p>
-      <p className="mb-3 text-xs text-gray-500 dark:text-gray-400">{labelKo}</p>
-      <p className="text-lg font-bold text-gray-900 dark:text-white sm:text-xl">{value}</p>
+      <p className="mb-3 text-xs font-semibold text-fog" data-label={label}>{labelKo}</p>
+      <p className="text-lg font-bold text-ink sm:text-xl">{value}</p>
     </div>
   );
 }

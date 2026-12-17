@@ -15,31 +15,23 @@ export function CoverSection({ data, customerName }: CoverSectionProps) {
   return (
     <section className="py-10 text-center">
       {/* 상단 레이블 */}
-      <p
-        className="mb-4 font-mono text-xs font-bold uppercase tracking-[0.2em]"
-        style={{ color: accent }}
-      >
-        PERSONAL COLOR REPORT
-      </p>
+      <p className="mb-4 font-serif text-lg italic text-fog">Your personal color report</p>
 
       {/* 이름 + 타이틀 */}
-      <h1 className="mb-1 text-3xl font-black text-gray-900 dark:text-white sm:text-4xl">
-        {customerName}&apos;s
-      </h1>
-      <h1 className="mb-6 text-3xl font-black text-gray-900 dark:text-white sm:text-4xl">
-        Personal Color
+      <h1 className="font-serif text-[2.6rem] leading-[1.05] text-ink sm:text-5xl">
+        {customerName}&apos;s colors
       </h1>
 
       {/* 타입 강조 */}
       <div className="my-8">
-        <p className="mb-1 text-sm text-gray-500 dark:text-gray-400">{meta.typeName}</p>
+        <p className="mb-1 text-sm text-fog">{meta.typeName}</p>
         <p
-          className="text-4xl font-black sm:text-5xl"
+          className="font-serif text-[2.4rem] leading-tight sm:text-5xl"
           style={{ color: accent }}
         >
           {TYPE_DISPLAY[meta.typeNameKr as PersonalColorType] ?? meta.typeName}
         </p>
-        <p className="mt-2 text-sm text-gray-400 dark:text-gray-500">{meta.toneStrength}</p>
+        <p className="mt-2 text-sm text-fog">{meta.toneStrength}</p>
       </div>
 
       {/* 대표 컬러 3개 */}
@@ -54,21 +46,21 @@ export function CoverSection({ data, customerName }: CoverSectionProps) {
 
       {/* 인사말 */}
       <div className="mx-auto max-w-md">
-        <p className="mb-5 text-base leading-relaxed text-gray-700 dark:text-gray-300">
+        <p className="mb-5 text-base leading-relaxed text-ink">
           {personalIntro.greeting}
         </p>
 
         <div className="mx-auto my-6 h-px w-10" style={{ backgroundColor: accent }} />
 
         {/* 타입 요약 */}
-        <p className="mb-4 text-base font-semibold text-gray-900 dark:text-white">
+        <p className="mb-4 text-base font-semibold text-ink">
           {personalIntro.colorTypeDescription.summary}
         </p>
 
         {/* 3가지 특징 */}
         <ul className="mx-auto mb-5 max-w-xs space-y-2.5 text-left">
           {personalIntro.colorTypeDescription.characteristics.map((char, i) => (
-            <li key={i} className="flex items-start gap-2.5 text-sm text-gray-600 dark:text-gray-400">
+            <li key={i} className="flex items-start gap-2.5 text-sm text-fog">
               <span className="mt-0.5 flex-shrink-0" style={{ color: accent }}>•</span>
               <span>{char}</span>
             </li>

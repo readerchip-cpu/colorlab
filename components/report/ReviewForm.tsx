@@ -23,15 +23,15 @@ export default function ReviewForm() {
     return (
       <div className="py-6 text-center">
         <p className="mb-2 text-3xl">💜</p>
-        <p className="font-bold text-gray-800">Thanks for your feedback!</p>
-        <p className="mt-1 text-sm text-gray-500">It helps us make ColorLab better.</p>
+        <p className="font-bold text-ink">Thanks for your feedback!</p>
+        <p className="mt-1 text-sm text-fog">It helps us make ColorLab better.</p>
       </div>
     );
   }
 
   return (
     <div className="space-y-4">
-      <h3 className="font-bold text-gray-800">How was your ColorLab analysis?</h3>
+      <h3 className="font-bold text-ink">How was your ColorLab analysis?</h3>
 
       {/* 별점 */}
       <div className="flex gap-1.5">
@@ -61,14 +61,14 @@ export default function ReviewForm() {
             onChange={(e) => setComment(e.target.value)}
             placeholder="Leave a short review (optional)"
             maxLength={100}
-            className="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm outline-none transition-colors focus:border-violet-400"
+            className="w-full rounded-md border border-line px-4 py-3 text-sm outline-none transition-colors focus:border-ink"
           />
-          <p className="text-right text-xs text-gray-400">{comment.length} / 100</p>
+          <p className="text-right text-xs text-fog">{comment.length} / 100</p>
           <button
             onClick={handleSubmit}
             disabled={isLoading}
             className={cn(
-              'w-full rounded-xl bg-gray-900 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-80 disabled:opacity-50',
+              'w-full rounded-md bg-gray-900 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-80 disabled:opacity-50',
             )}
           >
             {isLoading ? 'Sending...' : 'Submit review'}

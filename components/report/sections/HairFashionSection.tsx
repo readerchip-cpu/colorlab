@@ -24,26 +24,26 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
         {hair.recommended.map((h, i) => (
           <div
             key={i}
-            className="rounded-2xl border border-gray-200 border-l-4 p-4 dark:border-gray-700"
+            className="rounded-lg border border-line border-l-4 p-4"
             style={{ borderLeftColor: accent }}
           >
-            <p className="mb-1 text-base font-bold text-gray-900 dark:text-white">{h.name}</p>
-            <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400">{h.description}</p>
+            <p className="mb-1 text-base font-bold text-ink">{h.name}</p>
+            <p className="text-sm leading-relaxed text-fog">{h.description}</p>
           </div>
         ))}
       </div>
 
       {/* 피해야 할 헤어 */}
       {hair.avoid && hair.avoid.length > 0 && (
-        <div className="mb-10 rounded-2xl border-l-4 border-red-400 bg-red-50 p-4 dark:bg-red-950/20">
-          <p className="mb-2 text-sm font-bold text-red-700 dark:text-red-400">
+        <div className="mb-10 rounded-lg border-l-4 border-red-400 bg-red-50 p-4">
+          <p className="mb-2 text-sm font-bold text-red-700">
             Hair colors to avoid
           </p>
           <ul className="space-y-1">
             {hair.avoid.map((item, i) => (
-              <li key={i} className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+              <li key={i} className="text-sm leading-relaxed text-ink">
                 <span className="font-medium">{item.name}</span>
-                {item.reason && <span className="text-gray-500"> — {item.reason}</span>}
+                {item.reason && <span className="text-fog"> — {item.reason}</span>}
               </li>
             ))}
           </ul>
@@ -85,17 +85,17 @@ export function HairFashionSection({ data, customerName }: SectionProps) {
       {/* 코디 팁 */}
       {fashion.tips && fashion.tips.length > 0 && (
         <div
-          className="mb-10 rounded-2xl border-l-4 p-5"
+          className="mb-10 rounded-lg border-l-4 p-5"
           style={{ backgroundColor: accent + '10', borderLeftColor: accent }}
         >
-          <p className="mb-3 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
+          <p className="mb-3 text-xs font-semibold" style={{ color: accent }}>
             Outfit tips for {customerName}
           </p>
           <ul className="space-y-2">
             {fashion.tips.map((tip, i) => (
               <li key={i} className="flex items-start gap-2">
                 <span className="mt-1 flex-shrink-0" style={{ color: accent }}>▸</span>
-                <span className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{tip}</span>
+                <span className="text-sm leading-relaxed text-ink">{tip}</span>
               </li>
             ))}
           </ul>
@@ -135,21 +135,16 @@ function ColorGroupCard({
 }) {
   return (
     <div
-      className="rounded-2xl border border-gray-200 border-l-4 p-4 dark:border-gray-700"
+      className="rounded-lg border border-line border-l-4 p-4"
       style={{ borderLeftColor: accent }}
     >
-      <div className="mb-1 flex items-baseline gap-2">
-        <p className="font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
-          {label}
-        </p>
-        <p className="text-base font-bold text-gray-900 dark:text-white">{korean}</p>
-      </div>
-      <p className="mb-3 text-xs text-gray-500 dark:text-gray-400">{description}</p>
+      <p className="mb-1 font-serif text-xl text-ink" data-label={label}>{korean}</p>
+      <p className="mb-3 text-xs text-fog">{description}</p>
       <div className="flex flex-wrap gap-2">
         {colors.map((color, i) => (
           <span
             key={i}
-            className="rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-700 dark:bg-gray-800 dark:text-gray-300"
+            className="rounded-full bg-sand px-3 py-1 text-sm text-ink"
           >
             {color}
           </span>
@@ -172,41 +167,36 @@ function SeasonCard({
 }) {
   return (
     <div
-      className="rounded-2xl border border-gray-200 border-l-4 p-5 dark:border-gray-700"
+      className="rounded-lg border border-line border-l-4 p-5"
       style={{ borderLeftColor: color }}
     >
-      <div className="mb-1 flex items-baseline gap-2">
-        <p className="font-bold tracking-widest" style={{ color }}>
-          {season}
-        </p>
-        <p className="text-lg font-bold text-gray-900 dark:text-white">{korean}</p>
-      </div>
+      <p className="mb-1 font-serif text-2xl text-ink" data-label={season}>{korean}</p>
 
       <div className="my-3 h-0.5 w-8 opacity-40" style={{ backgroundColor: color }} />
 
-      <p className="mb-2 text-base font-bold text-gray-900 dark:text-white">{data.title}</p>
-      <p className="mb-4 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+      <p className="mb-2 text-base font-bold text-ink">{data.title}</p>
+      <p className="mb-4 text-sm leading-relaxed text-fog">
         {data.description}
       </p>
 
-      <p className="mb-2 font-mono text-xs tracking-widest text-gray-400">FOR THIS LOOK</p>
+      <p className="mb-2 text-xs font-semibold text-fog">For this look</p>
       <ul className="mb-4 space-y-1">
         {data.mustHaves.map((item, i) => (
-          <li key={i} className="text-sm text-gray-700 dark:text-gray-300">
+          <li key={i} className="text-sm text-ink">
             {item.icon} {item.label}
           </li>
         ))}
       </ul>
 
-      <p className="mb-2 font-mono text-xs tracking-widest text-gray-400">COLORS</p>
+      <p className="mb-2 text-xs font-semibold text-fog">Colors</p>
       <div className="flex flex-wrap gap-2">
         {data.colors.map((c, i) => (
-          <div key={i} className="flex items-center gap-1.5 rounded-full bg-gray-50 px-2 py-1 dark:bg-gray-800">
+          <div key={i} className="flex items-center gap-1.5 rounded-full bg-sand/60 px-2 py-1">
             <div
               className="h-3 w-3 rounded-full"
               style={{ backgroundColor: c.hex }}
             />
-            <span className="text-xs text-gray-700 dark:text-gray-300">{c.name}</span>
+            <span className="text-xs text-ink">{c.name}</span>
           </div>
         ))}
       </div>

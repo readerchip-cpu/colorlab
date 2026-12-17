@@ -24,11 +24,11 @@ export function PaletteSection({ data, customerName }: SectionProps) {
         {palette.best.map((color) => (
           <div key={color.hex} className="text-center">
             <div
-              className="mb-2 aspect-square rounded-2xl shadow-sm"
+              className="mb-2 aspect-square rounded-lg"
               style={{ backgroundColor: color.hex }}
             />
-            <p className="text-sm font-bold text-gray-900 dark:text-white">{color.name}</p>
-            <p className="font-mono text-xs text-gray-400">{color.hex}</p>
+            <p className="text-sm font-bold text-ink">{color.name}</p>
+            <p className="font-mono text-xs text-fog">{color.hex}</p>
           </div>
         ))}
       </div>
@@ -41,15 +41,15 @@ export function PaletteSection({ data, customerName }: SectionProps) {
         accentColor={accent}
       />
 
-      <div className="mb-10 rounded-2xl border-l-4 border-red-400 bg-red-50 p-4 dark:bg-red-950/20">
+      <div className="mb-10 rounded-lg border-l-4 border-red-400 bg-red-50 p-4">
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {palette.worst.map((color) => (
             <div key={color.hex} className="text-center">
               <div
-                className="mb-2 aspect-square rounded-2xl border-2 border-dashed border-gray-300 opacity-60"
+                className="mb-2 aspect-square rounded-lg border-2 border-dashed border-edge opacity-60"
                 style={{ backgroundColor: color.hex }}
               />
-              <p className="text-sm font-bold text-gray-700 dark:text-gray-300">{color.name}</p>
+              <p className="text-sm font-bold text-ink">{color.name}</p>
             </div>
           ))}
         </div>
@@ -65,14 +65,14 @@ export function PaletteSection({ data, customerName }: SectionProps) {
             accentColor={accent}
           />
           <div
-            className="rounded-2xl border-l-4 p-5"
+            className="rounded-lg border-l-4 p-5"
             style={{ backgroundColor: accent + '10', borderLeftColor: accent }}
           >
             <ul className="space-y-3">
               {palette.stylingNotes.map((note, i) => (
                 <li key={i} className="flex items-start gap-2">
                   <span className="mt-1 flex-shrink-0" style={{ color: accent }}>▸</span>
-                  <span className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{note}</span>
+                  <span className="text-sm leading-relaxed text-ink">{note}</span>
                 </li>
               ))}
             </ul>

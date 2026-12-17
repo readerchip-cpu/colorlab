@@ -25,15 +25,15 @@ export default function TableOfContents({ sections }: Props) {
   };
 
   return (
-    <div className="sticky top-0 z-10 -mx-5 overflow-x-auto border-b border-gray-100 bg-white/95 px-5 py-2.5 backdrop-blur-sm">
+    <div className="sticky top-0 z-10 -mx-5 overflow-x-auto border-b border-line bg-cream/95 px-5 py-2.5 backdrop-blur-sm">
       <div className="flex min-w-max gap-2">
         {sections.map((s) => (
           <button
             key={s.number}
             onClick={() => scrollTo(`section-${s.number}`)}
             className={cn(
-              'flex items-center gap-1.5 whitespace-nowrap rounded-full border border-gray-100 bg-gray-50 px-3 py-1.5 text-xs font-medium text-gray-600',
-              'transition-colors hover:border-violet-200 hover:bg-violet-50 hover:text-violet-700',
+              'flex items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-sand/60 px-3 py-1.5 text-xs font-medium text-fog',
+              'transition-colors hover:border-edge hover:bg-sand hover:text-ink',
             )}
           >
             <span>{SECTION_ICON[s.number]}</span>

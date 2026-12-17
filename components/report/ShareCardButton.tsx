@@ -42,11 +42,11 @@ export default function ShareCardButton({ sessionId }: Props) {
       <button
         onClick={handleClick}
         disabled={isLoading}
-        className="flex w-full items-center justify-center gap-2.5 rounded-2xl border-2 border-violet-200 bg-violet-50 py-3.5 text-sm font-semibold text-violet-700 transition-all hover:bg-violet-100 disabled:opacity-60"
+        className="flex w-full items-center justify-center gap-2.5 rounded-lg border-2 border-edge bg-sand py-3.5 text-sm font-semibold text-ink transition-all hover:bg-sand disabled:opacity-60"
       >
         {isLoading ? (
           <>
-            <span className="h-4 w-4 animate-spin rounded-full border-2 border-violet-400 border-t-transparent" />
+            <span className="h-4 w-4 animate-spin rounded-full border-2 border-edge border-t-transparent" />
             Creating card...
           </>
         ) : (

@@ -126,8 +126,7 @@ export function ShareButtons({ pdfHref, customerName, typeNameKr, accentColor, s
     <div className="space-y-3">
       <a
         href={pdfHref}
-        className="flex w-full items-center justify-center rounded-2xl py-4 text-base font-bold text-white shadow-lg transition hover:opacity-90"
-        style={{ backgroundColor: accentColor }}
+        className="flex w-full items-center justify-center rounded-full bg-ink py-4 text-base font-medium text-cream transition hover:bg-ink/90"
       >
         View / download PDF
       </a>
@@ -136,37 +135,36 @@ export function ShareButtons({ pdfHref, customerName, typeNameKr, accentColor, s
         {/* 카카오톡 공유는 영어판에서 숨김(코드는 남김) */}
         <button
           onClick={handleInstagram}
-          className="rounded-2xl bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 py-4 text-sm font-bold text-white transition hover:opacity-90"
+          className="rounded-full border border-edge py-3.5 text-sm font-medium text-ink transition hover:border-ink"
         >
           Share to Instagram
         </button>
 
         <button
           onClick={handleCopy}
-          className="rounded-2xl border-2 py-4 text-sm font-bold transition"
-          style={{ borderColor: accentColor, color: copied ? '#16a34a' : accentColor }}
+          className="rounded-full border border-edge py-3.5 text-sm font-medium text-ink transition hover:border-ink"
         >
-          {copied ? '✓ Copied' : 'Copy link'}
+          {copied ? 'Copied' : 'Copy link'}
         </button>
 
         {isMobile && typeof navigator !== 'undefined' && 'share' in navigator ? (
           <button
             onClick={handleNativeShare}
-            className="rounded-2xl border-2 border-gray-200 py-4 text-sm font-bold text-gray-600 transition hover:border-gray-300 dark:border-gray-700 dark:text-gray-300"
+            className="rounded-full border border-edge py-3.5 text-sm font-medium text-ink transition hover:border-ink"
           >
             More
           </button>
         ) : (
           <a
             href={pdfHref}
-            className="flex items-center justify-center rounded-2xl border-2 border-gray-200 py-4 text-sm font-bold text-gray-600 transition hover:border-gray-300 dark:border-gray-700 dark:text-gray-300"
+            className="flex items-center justify-center rounded-full border border-edge py-3.5 text-sm font-medium text-ink transition hover:border-ink"
           >
             Save PDF
           </a>
         )}
       </div>
 
-      <p className="mt-4 text-center text-xs text-gray-500 dark:text-gray-400">
+      <p className="mt-4 text-center text-xs text-fog">
         Want to show a friend?
         <br />
         Use the share buttons above.

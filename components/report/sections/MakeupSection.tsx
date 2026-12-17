@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { SectionHeader } from '@/components/report/components/SectionHeader';
 import type { ReportData } from '@/types/report';
@@ -55,17 +55,17 @@ export function MakeupSection({ data, customerName }: SectionProps) {
 
       {makeup.tips && makeup.tips.length > 0 && (
         <div
-          className="mt-10 rounded-2xl border-l-4 p-5"
+          className="mt-10 rounded-lg border-l-4 p-5"
           style={{ backgroundColor: accent + '10', borderLeftColor: accent }}
         >
-          <p className="mb-4 font-mono text-xs font-bold tracking-widest" style={{ color: accent }}>
+          <p className="mb-4 text-xs font-semibold" style={{ color: accent }}>
             Makeup tips for {customerName}
           </p>
           <ul className="space-y-2">
             {makeup.tips.map((tip, i) => (
               <li key={i} className="flex items-start gap-2">
                 <span className="mt-1 flex-shrink-0" style={{ color: accent }}>▸</span>
-                <span className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{tip}</span>
+                <span className="text-sm leading-relaxed text-ink">{tip}</span>
               </li>
             ))}
           </ul>
@@ -73,7 +73,7 @@ export function MakeupSection({ data, customerName }: SectionProps) {
       )}
 
       <div className="mt-6 text-center">
-        <p className="text-xs leading-relaxed text-gray-400 dark:text-gray-500">
+        <p className="text-xs leading-relaxed text-fog">
           Shop links go to regular store pages. We don&apos;t earn a commission.
           <br />
           Prices were checked when we built this list and may change.
@@ -105,21 +105,21 @@ function MakeupCategory({
         {items.map((item) => (
           <div
             key={item.id}
-            className="flex items-center gap-4 rounded-2xl border border-gray-200 p-4 dark:border-gray-700"
+            className="flex items-center gap-4 rounded-lg border border-line p-4"
           >
             <div
-              className="h-14 w-14 flex-shrink-0 rounded-full shadow-sm"
+              className="h-14 w-14 flex-shrink-0 rounded-full"
               style={{ backgroundColor: item.hex }}
             />
             <div className="min-w-0 flex-1">
-              <p className="font-bold text-gray-900 dark:text-white">
+              <p className="font-bold text-ink">
                 {item.brand} {item.product}
               </p>
-              <p className="text-sm text-gray-500 dark:text-gray-400">{item.shade}</p>
+              <p className="text-sm text-fog">{item.shade}</p>
               {item.shadeRange && (
-                <p className="text-xs text-gray-400">Shade range: {item.shadeRange}. Pick the depth that matches your skin.</p>
+                <p className="text-xs text-fog">Shade range: {item.shadeRange}. Pick the depth that matches your skin.</p>
               )}
-              <p className="text-xs text-gray-400">
+              <p className="text-xs text-fog">
                 ${item.price.toFixed(2)}{item.retailer ? ` · ${item.retailer}` : ''}
               </p>
             </div>
@@ -128,10 +128,9 @@ function MakeupCategory({
                 href={item.purchaseLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-shrink-0 rounded-xl px-3 py-1.5 text-xs font-bold text-white"
-                style={{ backgroundColor: accent }}
+                className="flex-shrink-0 rounded-full border border-edge px-4 py-1.5 text-xs font-medium text-ink transition hover:border-ink"
               >
-                Shop →
+                Shop
               </a>
             )}
           </div>

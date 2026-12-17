@@ -16,17 +16,17 @@ export function ColorChip({ hex, name, size = 'md', showName = true, showHex = f
   return (
     <div className="flex flex-col items-center gap-1.5">
       <div
-        className={`${SIZE[size]} rounded-full shadow-sm ring-1 ring-black/5`}
+        className={`${SIZE[size]} rounded-full ring-1 ring-ink/10`}
         style={{ backgroundColor: hex }}
         title={name}
       />
       {showName && (
-        <span className="max-w-[72px] text-center text-xs text-gray-600 dark:text-gray-400 leading-tight">
+        <span className="max-w-[72px] text-center text-xs text-fog leading-tight">
           {name}
         </span>
       )}
       {showHex && (
-        <span className="font-mono text-[10px] text-gray-400">{hex}</span>
+        <span className="font-mono text-[10px] text-fog">{hex}</span>
       )}
     </div>
   );

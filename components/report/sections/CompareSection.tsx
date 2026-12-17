@@ -119,7 +119,7 @@ function DrapePanel({ face, swatch, small }: { face: string; swatch: Swatch; sma
   return (
     <figure className="min-w-0">
       <div
-        className="relative aspect-square w-full overflow-hidden rounded-2xl"
+        className="relative aspect-square w-full overflow-hidden rounded-lg"
         style={{ background: swatch.fill }}
       >
         {/* 얼굴 둘레를 색이 감싸도록: 원형 얼굴 + 아래쪽(목·어깨 자리)까지 색 */}
@@ -131,7 +131,7 @@ function DrapePanel({ face, swatch, small }: { face: string; swatch: Swatch; sma
           style={{ aspectRatio: '1 / 1' }}
         />
       </div>
-      <figcaption className={`mt-1.5 text-center ${small ? 'text-[11px]' : 'text-xs'} text-gray-600 dark:text-gray-300`}>
+      <figcaption className={`mt-1.5 text-center ${small ? 'text-[11px]' : 'text-xs'} text-fog`}>
         {swatch.label}
       </figcaption>
     </figure>
@@ -157,18 +157,18 @@ function PhotoCheckCard({ check, sessionId, typeName }: { check: PhotoCheck; ses
           : `Your photo leans differently from your quiz answers (${typeName}). Light often causes this. Check it below before you buy anything.`;
 
   return (
-    <div className="mb-6 rounded-2xl border border-gray-100 bg-gray-50 p-4 dark:border-gray-800 dark:bg-gray-800/50">
+    <div className="mb-6 rounded-lg border border-line bg-sand/60 p-4">
       <div className="flex flex-wrap items-center gap-2">
         <span className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${style.cls}`}>{style.label}</span>
-        <span className="text-xs text-gray-500">
+        <span className="text-xs text-fog">
           {check.photos.length} photo{check.photos.length > 1 ? 's' : ''} checked separately
         </span>
       </div>
-      <p className="mt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-200">{summary}</p>
+      <p className="mt-2 text-sm leading-relaxed text-ink">{summary}</p>
       <ul className="mt-3 space-y-1">
         {check.photos.map((p, i) => (
-          <li key={i} className="text-xs text-gray-500 dark:text-gray-400">
-            Photo {i + 1}: <b className="text-gray-700 dark:text-gray-200">{p.season}, {p.undertone.toLowerCase()}</b>
+          <li key={i} className="text-xs text-fog">
+            Photo {i + 1}: <b className="text-ink">{p.season}, {p.undertone.toLowerCase()}</b>
             {' '}({p.confidence}/100){p.lightingNote ? ` · ${p.lightingNote}` : ''}
           </li>
         ))}
@@ -176,9 +176,9 @@ function PhotoCheckCard({ check, sessionId, typeName }: { check: PhotoCheck; ses
       {check.confidence === 'low' && check.retakeAvailable && (
         <Link
           href={`/upload/${sessionId}?retake=1`}
-          className="mt-3 inline-block rounded-xl bg-[#7C3AED] px-4 py-2.5 text-sm font-bold text-white hover:opacity-90"
+          className="mt-3 inline-block rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-cream hover:opacity-90"
         >
-          Retake in better light (free) →
+          Retake in better light (free)
         </Link>
       )}
     </div>
@@ -230,9 +230,9 @@ export function CompareSection({ data, sessionId }: { data: ReportData; sessionI
 
   return (
     <section aria-labelledby="compare-title">
-      <p className="text-xs font-semibold uppercase tracking-widest text-violet-400">See it yourself</p>
-      <h2 id="compare-title" className="mt-1 text-xl font-bold text-gray-900 dark:text-white">Side-by-side color check</h2>
-      <p className="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
+      <p className="font-serif text-lg italic text-fog">See it yourself</p>
+      <h2 id="compare-title" className="mt-1 font-serif text-[2rem] leading-[1.1] text-ink">Side-by-side color check</h2>
+      <p className="mt-2 text-sm leading-relaxed text-fog">
         Don&apos;t just take our word for it. Look at your <b>skin</b>, not the color: the right color makes skin look even
         and clear; the wrong one makes shadows, redness or dullness stand out. If your eyes disagree with the label, trust your eyes.
       </p>
@@ -243,15 +243,15 @@ export function CompareSection({ data, sessionId }: { data: ReportData; sessionI
         )}
       </div>
 
-      {state === 'loading' && <p className="text-sm text-gray-400">Loading…</p>}
+      {state === 'loading' && <p className="text-sm text-fog">Loading…</p>}
 
       {(state === 'none' || state === 'working') && (
-        <div className="rounded-2xl border-2 border-dashed border-gray-200 p-5 text-center dark:border-gray-700">
-          <p className="text-sm text-gray-600 dark:text-gray-300">
+        <div className="rounded-lg border-2 border-dashed border-line p-5 text-center">
+          <p className="text-sm text-fog">
             Your photo is only kept on the device you uploaded it from. Choose a selfie to use here.
             It stays on this device and isn&apos;t uploaded.
           </p>
-          <label className="mt-3 inline-block cursor-pointer rounded-xl bg-[#7C3AED] px-4 py-2.5 text-sm font-bold text-white hover:opacity-90">
+          <label className="mt-3 inline-block cursor-pointer rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-cream hover:opacity-90">
             <input type="file" accept="image/jpeg,image/png,image/webp" className="hidden" onChange={onPick} disabled={state === 'working'} />
             {state === 'working' ? 'Preparing…' : 'Choose a selfie'}
           </label>
@@ -267,8 +267,8 @@ export function CompareSection({ data, sessionId }: { data: ReportData; sessionI
                 onClick={() => { setPresetId(p.id); setLeftOverride(null); }}
                 className={`flex-shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${
                   p.id === preset.id
-                    ? 'border-[#7C3AED] bg-[#7C3AED] text-white'
-                    : 'border-gray-200 bg-white text-gray-600 hover:border-violet-300 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-300'
+                    ? 'border-ink bg-ink text-cream'
+                    : 'border-line bg-cream text-fog hover:border-edge'
                 }`}
               >
                 {p.title}
@@ -276,7 +276,7 @@ export function CompareSection({ data, sessionId }: { data: ReportData; sessionI
             ))}
           </div>
 
-          <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">{preset.hint}</p>
+          <p className="mt-2 text-xs text-fog">{preset.hint}</p>
 
           <div className={`mt-3 grid gap-3 ${swatches.length > 2 ? 'grid-cols-2' : 'grid-cols-2'}`}>
             {swatches.map(s => (
@@ -286,13 +286,13 @@ export function CompareSection({ data, sessionId }: { data: ReportData; sessionI
 
           {preset.id === 'mine' && best.length > 1 && (
             <div className="mt-4">
-              <p className="mb-2 text-xs text-gray-500">Try your other best colors on the left:</p>
+              <p className="mb-2 text-xs text-fog">Try your other best colors on the left:</p>
               <div className="flex flex-wrap gap-2">
                 {best.map(c => (
                   <button
                     key={c.hex + c.name}
                     onClick={() => setLeftOverride({ label: `Best: ${c.name}`, fill: c.hex })}
-                    className="h-8 w-8 rounded-full border-2 border-white shadow ring-1 ring-gray-200 hover:scale-110"
+                    className="h-8 w-8 rounded-full border-2 border-cream ring-1 ring-line hover:scale-110"
                     style={{ backgroundColor: c.hex }}
                     aria-label={c.name}
                     title={c.name}
@@ -302,10 +302,10 @@ export function CompareSection({ data, sessionId }: { data: ReportData; sessionI
             </div>
           )}
 
-          <p className="mt-4 text-[11px] leading-relaxed text-gray-400">
+          <p className="mt-4 text-[11px] leading-relaxed text-fog">
             Screens show color differently, and your photo&apos;s light affects how this looks. For the truest check, hold real
             fabric or a piece of clothing under your chin in daylight. This photo is stored only on this device.{' '}
-            <button onClick={onRemove} className="underline hover:text-gray-600">Remove it from this device</button>
+            <button onClick={onRemove} className="underline hover:text-fog">Remove it from this device</button>
           </p>
         </>
       )}

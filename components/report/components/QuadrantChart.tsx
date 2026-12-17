@@ -7,7 +7,7 @@ interface QuadrantChartProps {
   size?: number;
 }
 
-export function QuadrantChart({ warmCool, lightDeep, accentColor = '#7C3AED', size = 240 }: QuadrantChartProps) {
+export function QuadrantChart({ warmCool, lightDeep, accentColor = '#2A1F1A', size = 240 }: QuadrantChartProps) {
   const dotX = (warmCool / 100) * size;
   const dotY = (lightDeep / 100) * size;
   const half = size / 2;
@@ -40,7 +40,7 @@ export function QuadrantChart({ warmCool, lightDeep, accentColor = '#7C3AED', si
         <circle cx={dotX} cy={dotY} r={7} fill={accentColor} opacity={0.2} />
         <circle cx={dotX} cy={dotY} r={4} fill={accentColor} />
       </svg>
-      <p className="text-xs text-gray-500 dark:text-gray-400">
+      <p className="text-xs text-fog">
         Warm {warmCool}% · Light {100 - lightDeep}%
       </p>
     </div>
