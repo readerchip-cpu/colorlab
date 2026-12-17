@@ -218,7 +218,7 @@ export default function PrivacyPage() {
         <Section number="9" title="Privacy Officer">
           <Table
             rows={[
-              ['Name', 'Hyungjin Lee'],
+              ['Name', 'Lee Hyeongjin'],
               ['Email', 'kumokiri@naver.com'],
               ['Phone', '+82 10-2060-7039'],
               ['Response time', 'Within 10 business days of receipt'],

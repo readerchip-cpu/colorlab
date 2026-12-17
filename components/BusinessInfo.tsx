@@ -1,8 +1,8 @@
-// 영문 표기 2026-12-17 — 대표자 이름은 여권 영문 철자와 같아야 한다(사용자 확인 필요).
+// 영문 표기 2026-12-17 — 대표자 이름은 여권 철자 Lee Hyeongjin (2026-12-17 사용자 확인).
 // 주소는 도로명주소 공식 영문 표기(juso.go.kr) 순서: 동-호, 건물번호 도로명, 시, 도, 국가.
 export const BIZ = {
   name:       'ColorLab (컬러랩)',
-  ceo:        'Hyungjin Lee',
+  ceo:        'Lee Hyeongjin',
   regNo:      '602-18-96743',
   mailOrder:  '2026-Gyeonggi Yangju-1851',
   address:    '704-103, 141 Samsung-ro 58beon-gil, Yangju-si, Gyeonggi-do, Republic of Korea',
