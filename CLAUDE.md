@@ -24,10 +24,10 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 **Don't assume. Don't hide confusion. Surface tradeoffs.**
 
 Before implementing:
-- State your assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them - don't pick silently.
+- State your assumptions explicitly.
+- Simple or low-risk requests: proceed on a reasonable assumption and say what you assumed.
+- Ask (1–3 questions) only when interpretations would lead to meaningfully different results, or the change is hard to undo (payments, DB, production deploy, legal text).
 - If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop. Name what's confusing. Ask.
 
 ## 2. Simplicity First
 
