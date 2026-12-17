@@ -5,7 +5,7 @@
 """
 import pathlib, sys
 
-sys.path.insert(0, str(pathlib.Path.home() / "Documents" / "사이다참교육" / "tools"))
+sys.path.insert(0, str(next(p for p in (pathlib.Path.home() / "Documents" / n for n in ("saida", "사이다참교육")) if p.exists()) / "tools"))   # 2026-12-17 폴더명 saida 로 통일(옛 이름도 찾음)
 import grok_web as G  # noqa: E402
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "docs" / "리포트" / "2026-12-17_디자인시안2" / "grok"
