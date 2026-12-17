@@ -4,6 +4,9 @@ export interface CelebrityEntry {
   id: string;
   name: string;
   profession: string;
+  origin?: 'KR' | 'West';
+  /** 이 타입으로 분류한 공개 기사(2곳 이상). 근거 원문은 docs/리포트/2026-12-17_유명인DB조사/ */
+  sources?: Array<{ outlet: string; url: string }>;
 }
 
 const CELEBRITY_DB: Record<PersonalColorType, CelebrityEntry[]> = {
@@ -56,4 +59,21 @@ const CELEBRITY_DB: Record<PersonalColorType, CelebrityEntry[]> = {
 
 export function getCelebritiesByType(colorType: PersonalColorType): CelebrityEntry[] {
   return CELEBRITY_DB[colorType] ?? [];
+}
+
+/** 리포트마다 조금씩 다른 유명인 — 시드(리포트 id)로 섞어 count 명. 한국·영어권을 번갈아 고른다(2026-12-17) */
+export function pickCelebrities(colorType: PersonalColorType, seed: string, count = 4): CelebrityEntry[] {
+  let h = 2166136261;
+  for (const ch of seed) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  const rand = () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296;
+  const shuffle = <T,>(a: T[]) => a.map(v => [rand(), v] as const).sort((x, y) => x[0] - y[0]).map(([, v]) => v);
+  const pool = getCelebritiesByType(colorType);
+  const kr = shuffle(pool.filter(c => c.origin !== 'West'));
+  const west = shuffle(pool.filter(c => c.origin === 'West'));
+  const out: CelebrityEntry[] = [];
+  while (out.length < count && (kr.length || west.length)) {
+    const from = (out.length % 2 === 0 ? west : kr).length ? (out.length % 2 === 0 ? west : kr) : (kr.length ? kr : west);
+    out.push(from.shift()!);
+  }
+  return out;
 }

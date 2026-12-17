@@ -35,9 +35,9 @@ export function CelebritySection({ data, customerName }: SectionProps) {
 
       <div className="mb-10 text-center">
         <p className="text-xs leading-relaxed text-fog">
-          Celebrity matches are an opinion based on publicly available images.
+          These matches come from published color-analysis articles and are opinions, not facts.
           <br />
-          They are not endorsed by or affiliated with the people named.
+          The people named have not endorsed or worked with ColorLab.
         </p>
       </div>
 

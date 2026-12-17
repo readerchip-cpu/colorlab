@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import type { PersonalColorType, TestAnswers } from '@/types';
 import { getProductsByType, type CosmeticProduct } from '@/lib/data/cosmetics';
-import { getCelebritiesByType } from '@/lib/data/celebrities';
+import { pickCelebrities } from '@/lib/data/celebrities';
 import { TYPE_EN } from '@/lib/colorData';
 
 const anthropic = new Anthropic({
@@ -136,17 +136,6 @@ You are an AI. Never claim credentials, years of experience, certifications, or 
 - Plain US English only. No Korean text in the output.
 - If information is uncertain (no photo, many "not sure" answers), say so gently instead of sounding certain.`;
 
-// ── 유명인 후보풀 (DB에서 동적 생성) ────────────────────────
-
-function buildCelebrityPoolText(colorType: PersonalColorType): string {
-  const pool = getCelebritiesByType(colorType);
-  if (pool.length === 0) return '■ Celebrity pool: none available. Return an empty "celebrities" array.';
-  const lines = pool
-    .map(c => `  { "id": "${c.id}", "name": "${c.name}", "profession": "${c.profession}" }`)
-    .join('\n');
-  return `■ Celebrity pool (choose ONLY from this list; copy id, name, profession exactly):\n${lines}`;
-}
-
 // 사용자별 개인화 지침 (이름 포함 → 캐시 불가)
 function buildPersonalizationInstructions(name: string): string {
   const n = name || 'there';
@@ -158,12 +147,6 @@ Addressing:
 - Use the name naturally now and then ("${n}, your…"); otherwise speak to "you". Don't overuse it.
 - Talk to the reader directly in a warm tone, not like a textbook.
 - Answer their own question (customAdvice) with extra empathy.
-
-Celebrities:
-- Use only people from the pool; output their id exactly.
-- Pick 4–5, each with a short reason why they share this palette (tone, value, overall mood).
-- These are style references only — never say the reader looks like them.
-- signatureColors: 2–3 hex colors of tones that person often wears.
 
 Photo (if provided):
 - In personalIntro.photoImpression describe skin lightness and undertone, overall mood, and makeup styles that would suit.
@@ -342,7 +325,7 @@ export interface Celebrity {
   profession: string;
   signatureColors: string[];
   similarity: string;
-  iconicLook: string;
+  iconicLook?: string;
 }
 
 export interface ReportData {
@@ -460,7 +443,7 @@ Their question: "${freeConcern}"
 1. Output pure JSON only. First character '{', last character '}'.
 2. No markdown code fences, no explanations, no comments.
 3. makeup.lipstick, foundation, eyeshadow and blusher must be empty arrays [].
-4. celebrities: 4–5 people, each with signatureColors (2–3 hex).
+4. "celebrities" must be an empty array [] (the server fills it from a sourced list).
 5. It must parse with JSON.parse().
 6. All text values in plain US English.
 
@@ -499,17 +482,7 @@ Use the color terms (hue/value/chroma/clarity, Yellow/Pink/Neutral Base, contras
     "photoImpression": "first impression from the photo — skin lightness/undertone, overall mood, makeup styles that suit (2–3 sentences; if no photo, base it on the quiz and say so)",
     "keyFinding": "the single most important finding in one sentence"
   },
-  "celebrities": [
-    {
-      "id": "id from the pool, exactly",
-      "name": "name from the pool, exactly",
-      "profession": "profession from the pool, exactly",
-      "signatureColors": ["#RRGGBB", "#RRGGBB", "#RRGGBB"],
-      "similarity": "why they share this palette — tone, value, mood",
-      "iconicLook": "their signature style"
-    },
-    (4–5 total, only from the pool)
-  ],
+  "celebrities": [],
   "analysis": {
     "summary": "2–3 sentences on this type through the attributes of color",
     "quadrant": {
@@ -642,11 +615,6 @@ Those four arrays must be []. Real products are filled in from our database afte
       },
       {
         type: 'text',
-        text: buildCelebrityPoolText(colorType),
-        cache_control: { type: 'ephemeral' }, // 블록 2: 타입별 셀럽 풀 — 8종 캐시
-      },
-      {
-        type: 'text',
         text: buildPersonalizationInstructions(name), // 블록 3: 이름 포함 — 캐시 불가
       },
     ] as Anthropic.TextBlockParam[],
@@ -705,17 +673,16 @@ Those four arrays must be []. Real products are filled in from our database afte
   if (data.makeup.eyeshadow.length === 0)  console.warn(`⚠️ ${colorType} 아이섀도우 DB 제품 없음 — PDF에 표시 안 됨`);
   if (data.makeup.blusher.length === 0)    console.warn(`⚠️ ${colorType} 블러셔 DB 제품 없음 — PDF에 표시 안 됨`);
 
-  // 셀럽 DB 검증 — 후보풀에 없는 id 제거
-  const availableCelebrities = getCelebritiesByType(colorType);
-  const validIds = new Set(availableCelebrities.map(c => c.id));
-  if (data.celebrities?.length) {
-    data.celebrities = data.celebrities.filter((c) => {
-      if (!validIds.has(c.id)) {
-        console.warn(`⚠️ DB에 없는 셀럽 제거: ${c.name} (id: ${c.id})`);
-        return false;
-      }
-      return true;
-    });
-  }
+  // 유명인: AI 가 고르거나 설명을 쓰지 않는다 — 출처 있는 DB 에서 리포트마다 다르게 4명(2026-12-17)
+  const bestHex = (data.palette?.best ?? []).map((c) => c.hex);
+  data.celebrities = pickCelebrities(colorType, reportId).map((c, i) => ({
+    id: c.id,
+    name: c.name,
+    profession: c.profession,
+    similarity: c.sources?.length
+      ? `Listed as a ${typeEn} in ${c.sources.slice(0, 2).map((x) => x.outlet).join(' and ')}.`
+      : `Often listed as a ${typeEn}.`,
+    signatureColors: bestHex.length ? [0, 1, 2].map((k) => bestHex[(i + k) % bestHex.length]) : [],
+  }));
   return data;
 }

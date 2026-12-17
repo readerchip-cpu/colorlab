@@ -468,7 +468,7 @@ function Closing({ data, name }: Ctx) {
               {c.iconicLook ? <Text style={[S.small, { marginTop: 3 }]}>Signature look · {c.iconicLook}</Text> : null}
             </View>
           ))}
-          <Text style={[S.small, { marginTop: 'auto' }]}>Celebrity matches are an opinion based on publicly available images. They are not endorsed by or affiliated with the people named.</Text>
+          <Text style={[S.small, { marginTop: 'auto' }]}>These matches come from published color-analysis articles and are opinions, not facts. The people named have not endorsed or worked with ColorLab.</Text>
         </Sheet>
       ) : null}
       <Sheet>
