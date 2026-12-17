@@ -3,8 +3,8 @@ import { notFound, redirect } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getTestSession } from '@/lib/utils/session';
-import { getSeasonFromType, getToneFromType } from '@/lib/colorLogic';
-import { TYPE_EN, TYPE_DISPLAY, TONE_EN, SEASON_GRADIENT, TYPE_PALETTE, TYPE_DESCRIPTION } from '@/lib/colorData';
+import { getToneFromType } from '@/lib/colorLogic';
+import { TYPE_EN, TYPE_DISPLAY, TONE_EN, TYPE_PALETTE, TYPE_DESCRIPTION } from '@/lib/colorData';
 import ColorPalette from '@/components/result/ColorPalette';
 import ShareModal from '@/components/share/ShareModal';
 import MetaPixelEvent from '@/components/MetaPixelEvent';
@@ -55,210 +55,137 @@ export default async function ResultPage({ params }: Props) {
   }
 
   const colorType = session.result_type as PersonalColorType;
-  const season = getSeasonFromType(colorType);
   const tone = getToneFromType(colorType);
-  const displayName = TYPE_DISPLAY[colorType];
   const palette = TYPE_PALETTE[colorType];
-  const gradient = SEASON_GRADIENT[season];
   const aiDescription = session.report_content || TYPE_DESCRIPTION[colorType];
 
+
+  const ctaLabel = `Get the full report for $${PRICE_USD}`;
+
   return (
-    <main className="min-h-screen bg-white pb-28 dark:bg-gray-900">
+    <main className="min-h-screen bg-white pb-28 text-black dark:bg-black dark:text-white">
       <MetaPixelEvent event="ViewContent" />
 
-      {/* ── 1. 헤더 ── */}
-      <header
-        className={`bg-gradient-to-b ${gradient} to-white px-5 pb-12 pt-14 text-center dark:bg-gray-900 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900`}
-      >
-        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500">
-          Your personal color
-        </p>
-        <h1 className="mb-3 text-5xl font-black tracking-tight text-gray-900 dark:text-gray-100">
-          {TYPE_EN[colorType]}
-        </h1>
-        <p className="mb-5 text-sm font-medium text-gray-500 dark:text-gray-400">{displayName}</p>
-        <span
-          className={`inline-block rounded-full px-5 py-1.5 text-sm font-bold ${
-            tone === '웜톤'
-              ? 'bg-amber-100 text-amber-700'
-              : 'bg-indigo-100 text-indigo-700'
-          }`}
-        >
-          {TONE_EN[tone]}
-        </span>
-      </header>
-
-      {/* ── 2. 대표 컬러 팔레트 ── */}
-      <ColorPalette palette={palette} />
-
-      {/* ── 3. AI 서사형 설명 ── */}
-      <section className="mx-auto max-w-xl px-5 py-10">
-        <div className="mb-10 border-t border-gray-100 dark:border-gray-700" />
-        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500">
-          Your result (AI-written from your quiz answers)
-        </p>
-        <p className="font-serif text-[17px] leading-[2] tracking-wide text-gray-700 dark:text-gray-300">
-          {aiDescription}
-        </p>
-      </section>
-
-      {/* ── 4. 전환 포인트 섹션 ── */}
-      <section className="mx-auto max-w-xl px-5 pb-4 pt-0">
-        <div
-          style={{
-            background: '#F5F0FF',
-            border: '1px solid #7C3AED',
-            borderRadius: '12px',
-            padding: '20px',
-          }}
-        >
-          <p style={{ fontSize: '16px', fontWeight: 600, color: '#7C3AED', marginBottom: '12px' }}>
-            ⚠️ A quiz can only go so far
-          </p>
-          <p style={{ fontSize: '14px', color: '#555', lineHeight: 1.7, marginBottom: '16px' }}>
-            This result is an estimate based on 10 questions.
-            <br />
-            When your selfie is analyzed for skin tone, value and chroma,
-            <br />
-            you get a more precise type and colors picked for you.
-          </p>
-          <div style={{ borderTop: '1px solid #DDD4FF', margin: '16px 0' }} />
-          <div className="flex flex-wrap gap-3">
-            <div className="min-w-[120px] flex-1">
-              <p style={{ fontSize: '13px', color: '#999', fontWeight: 600, marginBottom: '8px' }}>
-                Quiz only
-              </p>
-              <ul className="space-y-1.5">
-                {['Skin tone not measured', 'Based on self-reported answers', 'An estimate'].map(
-                  (item) => (
-                    <li
-                      key={item}
-                      style={{ fontSize: '13px', color: '#999', display: 'flex', gap: '6px', alignItems: 'flex-start' }}
-                    >
-                      <span>✗</span>
-                      <span>{item}</span>
-                    </li>
-                  )
-                )}
-              </ul>
-            </div>
-            <div className="min-w-[120px] flex-1">
-              <p style={{ fontSize: '13px', color: '#7C3AED', fontWeight: 600, marginBottom: '8px' }}>
-                Selfie analysis (AI)
-              </p>
-              <ul className="space-y-1.5">
-                {['Reads your skin tone from a photo', 'Just one selfie', 'Makeup and hair colors too'].map(
-                  (item) => (
-                    <li
-                      key={item}
-                      style={{ fontSize: '13px', color: '#7C3AED', display: 'flex', gap: '6px', alignItems: 'flex-start' }}
-                    >
-                      <span>✓</span>
-                      <span>{item}</span>
-                    </li>
-                  )
-                )}
-              </ul>
-            </div>
-          </div>
+      <div className="mx-auto max-w-xl">
+        <div className="px-5 py-4">
+          <Link href="/" className="text-xl font-semibold tracking-tight">ColorLab</Link>
         </div>
-      </section>
 
-      {/* ── 5. 정밀 분석 리포트 blur 미리보기 ── */}
-      <section className="mx-auto max-w-xl px-5 py-4">
-        <div className="rounded-3xl bg-gradient-to-br from-violet-600 to-purple-800 p-6 shadow-xl">
-          <p className="mb-4 text-center text-xs font-bold uppercase tracking-widest text-white/80">
-            ✨ Inside your full report
+        {/* 1. 결과 — 설문 기반 추정이라는 걸 제목에서 밝힌다 */}
+        <header className="px-5 pb-6 pt-4">
+          <p className="text-[15px] text-fog dark:text-neutral-400">From your quiz answers</p>
+          <h1 className="mt-1 text-[2.5rem] font-bold leading-[1.05] tracking-[-0.02em]">
+            You&apos;re likely a {TYPE_EN[colorType]}
+          </h1>
+          <p className="mt-2 text-[17px] text-fog dark:text-neutral-400">
+            {TONE_EN[tone]} undertone. Your best colors:
           </p>
-          <div className="space-y-3">
+        </header>
+
+        {/* 2. 대표 컬러 */}
+        <ColorPalette palette={palette} />
+
+        {/* 3. AI 설명 */}
+        <section className="px-5 py-10">
+          <p className="text-[17px] leading-[1.7]">{aiDescription}</p>
+          <p className="mt-3 text-sm text-fog dark:text-neutral-400">Written by AI from your quiz answers.</p>
+        </section>
+
+        {/* 4. 설문의 한계 */}
+        <section className="border-t border-line px-5 py-10 dark:border-neutral-800">
+          <h2 className="text-[1.75rem] font-bold leading-tight tracking-[-0.01em]">A quiz can only go so far</h2>
+          <p className="mt-2 text-[15px] leading-relaxed text-fog dark:text-neutral-400">
+            This is an estimate from 10 questions about how you see yourself. A selfie lets the AI read your actual
+            skin tone, value and chroma, and check your type against it.
+          </p>
+          <dl className="mt-6 grid grid-cols-2 gap-x-5 text-[15px]">
+            <div>
+              <dt className="font-semibold">Quiz only</dt>
+              <dd className="mt-2 space-y-1 text-fog dark:text-neutral-400">
+                <p>Self-reported answers</p>
+                <p>Skin tone not measured</p>
+                <p>An estimate</p>
+              </dd>
+            </div>
+            <div>
+              <dt className="font-semibold">With your selfie</dt>
+              <dd className="mt-2 space-y-1">
+                <p>Skin tone read from the photo</p>
+                <p>Light checked on your phone</p>
+                <p>Makeup and hair colors too</p>
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        {/* 5. 전체 리포트 — 천 비교를 시연 사진으로 보여 준다 */}
+        <section className="border-t border-line py-10 dark:border-neutral-800">
+          <h2 className="px-5 text-[1.75rem] font-bold leading-tight tracking-[-0.01em]">
+            See your colors next to your face
+          </h2>
+          <p className="mt-2 px-5 text-[15px] leading-relaxed text-fog dark:text-neutral-400">
+            The full report puts your own photo on your best and worst colors, side by side.
+          </p>
+          <div className="mt-6 grid grid-cols-2 gap-1">
             {[
-              {
-                title: 'Celebrities who share your coloring',
-                preview: 'Stars with the same season as you, what makes their colors work, and the makeup and outfits you can borrow from them.',
-              },
-              {
-                title: 'Colors to avoid',
-                preview: 'The shades that wash you out or make your skin look dull, and why, so you can skip them when you shop.',
-              },
-              {
-                title: 'Looks for every season',
-                preview: 'Outfit ideas in your colors for spring, summer, fall and winter, ready to use the next time you pick out clothes.',
-              },
-            ].map((item) => (
-              <div
-                key={item.title}
-                className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/10 backdrop-blur-sm"
-              >
-                <div className="select-none px-4 py-4">
-                  <p className="mb-1.5 text-xs font-bold text-white">{item.title}</p>
-                  <p
-                    className="text-xs leading-relaxed text-white/90"
-                    style={{ filter: 'blur(5px)', userSelect: 'none' }}
-                  >
-                    {item.preview}
-                  </p>
+              { file: 'sky', label: 'Best' },
+              { file: 'orange', label: 'Avoid' },
+            ].map((x) => (
+              <figure key={x.file}>
+                <div className="relative aspect-square overflow-hidden bg-[#8f8f8f]">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`/demo/drape-${x.file}.webp`}
+                    alt=""
+                    loading="lazy"
+                    className="h-full w-full object-cover object-[50%_32%]"
+                  />
+                  <span className="absolute bottom-2 left-2.5 text-[11px] text-white/85">Demo image</span>
                 </div>
-                <div className="absolute inset-0 flex items-center justify-end bg-gradient-to-r from-transparent via-transparent to-purple-800/60 px-4">
-                  <span className="text-sm">🔒</span>
-                </div>
-              </div>
+                <figcaption className="px-5 pt-2 text-[15px] font-semibold">{x.label}</figcaption>
+              </figure>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* ── 6. 인페이지 CTA 버튼 ── */}
-      <section className="mx-auto max-w-xl px-5 py-4">
-        <Link
-          href={`/upload/${params.id}`}
-          className="block w-full rounded-2xl bg-[#7C3AED] py-4 text-center text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90"
-        >
-          Get my full analysis · ${PRICE_USD} →
-        </Link>
-      </section>
-
-      {/* ── 7. 가격 카드 ── */}
-      <section className="mx-auto max-w-xl px-5 py-2 pb-6">
-        <div className="overflow-hidden rounded-3xl border border-violet-100 bg-gradient-to-b from-violet-50 to-white dark:border-violet-800 dark:bg-gray-800 dark:from-gray-800 dark:to-gray-800">
-          <div className="p-7">
-            <p className="mb-4 text-center text-xs font-bold uppercase tracking-widest text-violet-400">
-              What's in the full analysis
-            </p>
-            <ul className="mb-6 space-y-2">
+          <div className="px-5">
+            <h3 className="mt-10 text-[17px] font-semibold">Also in the full report</h3>
+            <ul className="mt-3 divide-y divide-line border-y border-line text-[15px] dark:divide-neutral-800 dark:border-neutral-800">
               {[
-                'Photo-based re-check of your type',
-                'Makeup color picks (lip, foundation, eyeshadow)',
-                'Hair color guide',
-                'Clothing color palette',
-                'Styling for every season',
-                'Personal advice for your question',
+                'Your type re-checked from your photo',
+                'Makeup picks: lip, base and eyeshadow, with shop links',
+                'Hair colors that work with your skin',
+                'Colors to avoid, and why',
+                'Outfits in your colors for every season',
+                'Celebrities who share your coloring',
+                'An answer to your own question',
               ].map((item) => (
-                <li key={item} className="flex items-center gap-2.5 text-sm text-gray-700 dark:text-gray-300">
-                  <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-violet-100 text-[11px] font-bold text-violet-600">
-                    ✓
-                  </span>
-                  {item}
-                </li>
+                <li key={item} className="py-3">{item}</li>
               ))}
             </ul>
-            <div className="flex items-baseline justify-center gap-3">
-              <span className="text-3xl font-black text-violet-700">${PRICE_USD}</span>
-              <span className="text-sm text-gray-400">USD · one-time</span>
-            </div>
+            <p className="mt-6 text-[15px]">
+              <span className="text-2xl font-bold">${PRICE_USD}</span>
+              <span className="ml-2 text-fog dark:text-neutral-400">USD, one time</span>
+            </p>
+            <Link
+              href={`/upload/${params.id}`}
+              className="mt-4 flex w-full items-center justify-center rounded-lg bg-black py-4 text-[17px] font-semibold text-white transition-colors hover:bg-neutral-800 dark:bg-white dark:text-black"
+            >
+              {ctaLabel}
+            </Link>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* ── 8. SNS 공유 ── */}
-      <ShareModal sessionId={params.id} colorType={colorType} />
+        {/* 6. 공유 */}
+        <ShareModal sessionId={params.id} colorType={colorType} />
+      </div>
 
-      {/* ── 하단 고정 CTA 버튼 ── */}
-      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-gray-100 bg-white/95 px-5 pb-8 pt-3 backdrop-blur-sm dark:border-gray-700 dark:bg-gray-900/95">
+      {/* 하단 고정 버튼 */}
+      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-line bg-white px-5 pb-8 pt-3 dark:border-neutral-800 dark:bg-black">
         <Link
           href={`/upload/${params.id}`}
-          className="mx-auto block max-w-xl rounded-2xl bg-[#7C3AED] py-4 text-center text-lg md:text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90"
+          className="mx-auto flex max-w-xl items-center justify-center rounded-lg bg-black py-4 text-[17px] font-semibold text-white transition-colors hover:bg-neutral-800 dark:bg-white dark:text-black"
         >
-          Get my full analysis · ${PRICE_USD} →
+          {ctaLabel}
         </Link>
       </div>
     </main>

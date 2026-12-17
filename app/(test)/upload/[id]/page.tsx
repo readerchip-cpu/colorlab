@@ -42,103 +42,62 @@ export default async function UploadPage({ params, searchParams }: Props) {
   }
 
   return (
-    <main className="min-h-screen bg-gray-50 pb-16">
+    <main className="min-h-screen bg-white pb-16 text-black dark:bg-black dark:text-white">
       {!retake && <MetaPixelEvent event="Purchase" />}
-      <div className="mx-auto max-w-lg px-5 pt-10">
+      <div className="mx-auto max-w-lg px-5">
 
-        {/* 헤더 */}
-        <div className="mb-8 flex items-center gap-3">
-          <Link
-            href={`/result/${params.id}`}
-            className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-500 shadow-sm transition-colors hover:text-gray-800"
-            aria-label="Go back"
-          >
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path d="M10 12L6 8L10 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
+        <div className="flex items-center justify-between py-4">
+          <Link href="/" className="text-xl font-semibold tracking-tight">ColorLab</Link>
+          <Link href={`/result/${params.id}`} className="text-[15px] text-fog underline-offset-4 hover:underline dark:text-neutral-400">
+            Back
           </Link>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-violet-400">Photo analysis</p>
-            <h1 className="text-xl font-bold text-gray-900">Upload your selfie</h1>
-          </div>
         </div>
 
-        {/* ── 1. 안심 문구 배너 ── */}
-        <div className="bg-gradient-to-br from-purple-50 to-purple-100 dark:from-purple-950/30 dark:to-purple-900/20 rounded-2xl p-5 mb-6 border-l-4 border-purple-600">
-          <div className="flex items-start gap-3">
-            <span className="text-3xl flex-shrink-0">💄</span>
-            <div className="flex-1">
-              <p className="text-base font-bold text-gray-900 dark:text-white mb-2">
-                No need to remove your makeup
-              </p>
-              <p className="text-sm text-gray-700 dark:text-gray-300 mb-3 leading-relaxed">
-                Your photo is analyzed by AI to read your skin tone and undertone.
-                Natural makeup is fine. Bold lip or eye colors can skew the result.
-              </p>
-              <div className="flex flex-wrap gap-2">
-                <span className="inline-flex items-center gap-1 px-2 py-1 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-md">
-                  🔒 Analyzed by AI
-                </span>
-                <span className="inline-flex items-center gap-1 px-2 py-1 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-md">
-                  ⚡ We don&apos;t save it
-                </span>
-                <span className="inline-flex items-center gap-1 px-2 py-1 bg-white dark:bg-gray-800 text-xs text-gray-700 dark:text-gray-300 rounded-md">
-                  📸 Take it now
-                </span>
-              </div>
-            </div>
+        <h1 className="mt-4 text-[2.25rem] font-bold leading-[1.05] tracking-[-0.02em]">
+          {retake ? 'Retake your selfie' : 'Add your selfie'}
+        </h1>
+        <p className="mt-2 text-[17px] leading-relaxed text-fog dark:text-neutral-400">
+          The AI reads your skin tone and undertone from it. Natural makeup is fine; a bold lip or eye color can skew
+          the result.
+        </p>
+
+        {/* 좋은 사진 예시 — 시연 사진 */}
+        <section className="mt-8 grid grid-cols-[7.5rem_1fr] gap-4">
+          <div className="relative aspect-[3/4] overflow-hidden bg-[#8f8f8f]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/demo/drape-white.webp"
+              alt="Example of a good selfie: facing the camera in even light"
+              className="h-full w-full object-cover object-[50%_25%]"
+            />
+            <span className="absolute left-2 top-1.5 text-[10px] text-white/85">Demo image</span>
           </div>
-        </div>
-
-        {/* ── 2. 업로드 가이드 ── */}
-        <div className="mb-5 rounded-3xl bg-white p-6 shadow-sm">
-          <h2 className="mb-4 text-sm font-bold text-gray-800">📸 What makes a good photo</h2>
-
-          <div className="grid grid-cols-2 gap-3">
-            {/* 올바른 예 */}
-            <div>
-              <div className="mb-2 flex h-32 items-center justify-center overflow-hidden rounded-2xl bg-amber-50">
-                <span className="text-6xl flex-shrink-0" aria-hidden="true">😊</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <span className="flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-emerald-500 text-[10px] font-bold text-white">✓</span>
-                <span className="text-xs font-semibold text-gray-700">Do</span>
-              </div>
-              <ul className="mt-1.5 space-y-0.5 text-xs text-gray-500">
-                <li><span className="flex-shrink-0">👤</span> Face the camera</li>
-                <li><span className="flex-shrink-0">✨</span> Daylight or bright light</li>
-                <li><span className="flex-shrink-0">💄</span> Light makeup is OK</li>
-              </ul>
-            </div>
-
-            {/* 잘못된 예 */}
-            <div>
-              <div className="mb-2 flex h-32 items-center justify-center overflow-hidden rounded-2xl bg-gray-100">
-                <span className="text-6xl flex-shrink-0" aria-hidden="true">😷</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <span className="flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-red-400 text-[10px] font-bold text-white">✕</span>
-                <span className="text-xs font-semibold text-gray-700">Avoid</span>
-              </div>
-              <ul className="mt-1.5 space-y-0.5 text-xs text-gray-500">
-                <li><span className="flex-shrink-0">📐</span> Side or back views</li>
-                <li><span className="flex-shrink-0">🌑</span> Dark or backlit photos</li>
-                <li><span className="flex-shrink-0">🕶️</span> Sunglasses or face masks</li>
-              </ul>
-            </div>
+          <div className="text-[15px]">
+            <p className="font-semibold">What works</p>
+            <ul className="mt-1 space-y-0.5 text-fog dark:text-neutral-400">
+              <li>Facing the camera</li>
+              <li>Daylight from a window</li>
+              <li>Hair off your face</li>
+            </ul>
+            <p className="mt-3 font-semibold">What doesn’t</p>
+            <ul className="mt-1 space-y-0.5 text-fog dark:text-neutral-400">
+              <li>Yellow room light or backlight</li>
+              <li>Side views</li>
+              <li>Sunglasses or a mask</li>
+            </ul>
           </div>
+        </section>
 
-          <p className="mt-4 rounded-xl bg-violet-50 px-3 py-2.5 text-xs text-violet-600">
-            💡 A front-facing selfie in daylight gives the most accurate result.
-          </p>
-        </div>
+        <p className="mt-6 border-t border-line pt-4 text-sm text-fog dark:border-neutral-800 dark:text-neutral-400">
+          Nobody on our team opens your photo, and we never save it.{' '}
+          <Link href="/privacy#photos" className="underline underline-offset-4">Photo policy</Link>
+        </p>
 
-        {/* ── 3 & 4. 업로드 영역 + 분석 버튼 ── */}
-        <div className="rounded-3xl bg-white p-6 shadow-sm">
+        {/* 업로드 영역 + 분석 버튼 */}
+        <div className="mt-8">
           <UploadZone sessionId={params.id} retake={retake} defaultName={retake ? session.customer_name ?? '' : ''} />
         </div>
       </div>
     </main>
   );
 }
-

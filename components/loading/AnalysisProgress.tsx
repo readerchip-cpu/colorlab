@@ -72,7 +72,7 @@ export function AnalysisProgress({ customerName = '' }: Props) {
         <p className="mb-1 text-base text-gray-600 dark:text-gray-400">
           {customerName ? `Taking a close look at ${customerName}'s photo` : 'Taking a close look at your photo'}
         </p>
-        <p className="text-sm font-bold text-violet-600 dark:text-violet-400">
+        <p className="text-sm font-bold text-black dark:text-white">
           Time left: {remainingDisplay}
         </p>
       </div>
@@ -89,7 +89,7 @@ export function AnalysisProgress({ customerName = '' }: Props) {
               className={[
                 'flex items-center gap-3 rounded-xl border-l-4 p-4 transition-all duration-500',
                 isActive
-                  ? 'scale-[1.02] border-violet-600 bg-violet-50 dark:bg-violet-950/30'
+                  ? 'scale-[1.02] border-black bg-neutral-100 dark:border-white dark:bg-neutral-900'
                   : isDone
                     ? 'border-green-500 bg-green-50 dark:bg-green-950/20'
                     : 'border-gray-300 bg-gray-50 opacity-50 dark:border-gray-700 dark:bg-gray-800',
@@ -103,7 +103,7 @@ export function AnalysisProgress({ customerName = '' }: Props) {
                   className={[
                     'mb-0.5 text-sm font-bold',
                     isActive
-                      ? 'text-violet-700 dark:text-violet-400'
+                      ? 'text-black dark:text-white'
                       : isDone
                         ? 'text-green-700 dark:text-green-400'
                         : 'text-gray-500 dark:text-gray-400',
@@ -127,7 +127,7 @@ export function AnalysisProgress({ customerName = '' }: Props) {
       <div className="mb-6">
         <div className="h-2 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
           <div
-            className="h-full rounded-full bg-violet-600 transition-all duration-1000"
+            className="h-full bg-black dark:bg-white transition-all duration-1000"
             style={{ width: `${progressPercent}%` }}
           />
         </div>

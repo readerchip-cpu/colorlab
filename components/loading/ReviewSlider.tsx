@@ -33,7 +33,7 @@ export default function ReviewSlider() {
           opacity: visible ? 1 : 0,
           transition: `opacity ${FADE_MS}ms ease-in-out`,
         }}
-        className="rounded-3xl bg-white px-6 py-5 shadow-lg ring-1 ring-gray-100 dark:bg-gray-800 dark:ring-gray-700"
+        className="border-y border-line py-5 dark:border-neutral-800"
       >
         {/* 별점 */}
         <div className="mb-3 flex gap-0.5">
@@ -69,7 +69,7 @@ export default function ReviewSlider() {
             key={i}
             className={`h-1 rounded-full transition-all duration-300 ${
               i === currentIdx
-                ? 'w-4 bg-violet-400'
+                ? 'w-4 bg-black dark:bg-white'
                 : 'w-1.5 bg-gray-200 dark:bg-gray-700'
             }`}
           />

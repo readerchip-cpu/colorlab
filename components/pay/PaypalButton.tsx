@@ -99,7 +99,7 @@ export default function PaypalButton({ sessionId }: Props) {
     }
 
     const script = document.createElement('script');
-    script.src = `https://www.paypal.com/sdk/js?client-id=${CLIENT_ID}&currency=USD&disable-funding=venmo`;
+    script.src = `https://www.paypal.com/sdk/js?client-id=${CLIENT_ID}&currency=USD&locale=en_US&disable-funding=venmo`;
     script.async = true;
     script.dataset.paypalSdk = 'true';
     script.onload = renderButtons;
@@ -117,7 +117,7 @@ export default function PaypalButton({ sessionId }: Props) {
   if (status === 'processing') {
     return (
       <div className="flex items-center justify-center gap-3 py-6 text-sm text-gray-500 dark:text-gray-400">
-        <span className="h-4 w-4 animate-spin rounded-full border-2 border-gray-200 border-t-[#7C3AED]" />
+        <span className="h-4 w-4 animate-spin rounded-full border-2 border-gray-200 border-t-black" />
         Confirming your payment...
       </div>
     );

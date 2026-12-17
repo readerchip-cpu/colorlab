@@ -1,8 +1,7 @@
 import type { Metadata, Viewport } from 'next';
-import { Noto_Sans_KR } from 'next/font/google';
+import { Familjen_Grotesk, Noto_Sans_KR } from 'next/font/google';
 import localFont from 'next/font/local';
 import { ThemeProvider } from 'next-themes';
-import ThemeToggle from '@/components/ui/ThemeToggle';
 import KakaoScript from '@/components/KakaoScript';
 import { SessionTracker } from '@/components/analytics/SessionTracker';
 import Script from 'next/script';
@@ -13,6 +12,14 @@ const notoSansKR = Noto_Sans_KR({
   subsets: ['latin'],
   weight: 'variable',
   variable: '--font-noto',
+  display: 'swap',
+});
+
+// 영문 본문·제목용 — 한 가지 서체로 통일(2026-12-17 디자인 개편)
+const grotesk = Familjen_Grotesk({
+  subsets: ['latin'],
+  weight: 'variable',
+  variable: '--font-grotesk',
   display: 'swap',
 });
 
@@ -78,12 +85,12 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${notoSansKR.variable} ${geistMono.variable} scroll-smooth`} suppressHydrationWarning>
-      <body className="font-[family-name:var(--font-noto)] antialiased">
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+    <html lang="en" className={`${grotesk.variable} ${notoSansKR.variable} ${geistMono.variable} scroll-smooth`} suppressHydrationWarning>
+      <body className="font-sans antialiased">
+        {/* 2026-12-17 개편: 흰 스튜디오 화면 하나로 고정(다크 전환 버튼 제거) */}
+        <ThemeProvider attribute="class" forcedTheme="light">
           <SessionTracker />
           {children}
-          <ThemeToggle />
           <KakaoScript />
           <Script id="meta-pixel" strategy="afterInteractive">{`
             !function(f,b,e,v,n,t,s)

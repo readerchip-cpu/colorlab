@@ -99,7 +99,7 @@ export default function TestPage() {
   const showBottomBar = !isLoading && (currentStep > 0 || isMulti);
 
   return (
-    <main className="min-h-screen bg-white dark:bg-gray-900">
+    <main className="min-h-screen bg-white text-black dark:bg-black dark:text-white">
       {/* 상단 진행 바 */}
       <ProgressBar current={currentStep + 1} total={QUESTIONS.length} />
 
@@ -121,7 +121,7 @@ export default function TestPage() {
       {/* 오류 메시지 */}
       {error && (
         <div className="fixed bottom-24 left-0 right-0 z-30 px-5">
-          <div className="mx-auto max-w-xl rounded-2xl bg-red-50 px-4 py-3 text-center text-sm text-red-500 dark:bg-red-900/30 dark:text-red-400">
+          <div className="mx-auto max-w-xl rounded-lg border border-red-300 bg-white px-4 py-3 text-center text-sm text-red-700 dark:bg-black dark:text-red-400">
             {error}
           </div>
         </div>
@@ -129,14 +129,14 @@ export default function TestPage() {
 
       {/* 하단 고정 버튼 영역 */}
       {showBottomBar && (
-        <div className="fixed bottom-0 left-0 right-0 bg-gradient-to-t from-white via-white/90 to-transparent pb-8 pt-6 dark:bg-gray-900 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900">
+        <div className="fixed bottom-0 left-0 right-0 border-t border-line bg-white pb-8 pt-4 dark:border-neutral-800 dark:bg-black">
           <div className="mx-auto flex max-w-xl flex-col gap-3 px-5">
             {/* 다중 선택 "다음" 버튼 */}
             {isMulti && (
               <button
                 onClick={handleNext}
                 disabled={!hasMultiSelection}
-                className="w-full rounded-2xl bg-[#7C3AED] py-4 text-lg md:text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
+                className="w-full rounded-lg bg-black py-4 text-[17px] font-semibold text-white transition-colors hover:bg-neutral-800 disabled:cursor-not-allowed disabled:opacity-30 dark:bg-white dark:text-black"
               >
                 Next
               </button>
@@ -146,7 +146,7 @@ export default function TestPage() {
             {currentStep > 0 && (
               <button
                 onClick={handleBack}
-                className="flex items-center gap-1.5 text-sm text-gray-400 transition-colors hover:text-gray-700 dark:text-gray-500 dark:hover:text-gray-300"
+                className="flex items-center gap-1.5 text-[15px] text-fog transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
               >
                 <svg
                   width="16"
@@ -173,20 +173,17 @@ export default function TestPage() {
 
       {/* 분석 로딩 오버레이 */}
       {isLoading && (
-        <div className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-6 bg-white px-5 dark:bg-gray-900">
+        <div className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-6 bg-white px-5 dark:bg-black">
           {/* 스피너 */}
-          <div className="relative flex h-16 w-16 items-center justify-center">
-            <div className="absolute inset-0 animate-spin rounded-full border-4 border-violet-100 border-t-[#7C3AED]" />
-            <span className="text-xl">🎨</span>
-          </div>
+          <div className="h-10 w-10 animate-spin rounded-full border-[3px] border-line border-t-black dark:border-neutral-800 dark:border-t-white" />
 
           {/* 상태 텍스트 */}
           <div className="text-center">
-            <p className="text-lg font-bold text-gray-800 dark:text-gray-100">
+            <p className="text-xl font-bold">
               Finding your personal color
             </p>
-            <p className="mt-1 text-sm text-gray-400 dark:text-gray-500">
-              Just a moment...
+            <p className="mt-1 text-[15px] text-fog dark:text-neutral-400">
+              This takes a few seconds.
             </p>
           </div>
 

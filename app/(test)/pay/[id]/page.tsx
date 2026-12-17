@@ -56,30 +56,23 @@ export default async function PayPage({ params, searchParams }: Props) {
   const failError = searchParams.error;
 
   return (
-    <main className="min-h-screen bg-gray-50 pb-16 dark:bg-gray-950">
+    <main className="min-h-screen bg-white pb-16 text-black dark:bg-black dark:text-white">
       <MetaPixelEvent event="InitiateCheckout" />
-      <div className="mx-auto max-w-lg px-5 pt-10">
+      <div className="mx-auto max-w-lg px-5">
 
-        {/* 헤더 */}
-        <div className="mb-8 flex items-center gap-3">
-          <Link
-            href={`/result/${params.id}`}
-            className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-500 shadow-sm transition-colors hover:text-gray-800 dark:bg-gray-800 dark:text-gray-400 dark:hover:text-gray-200"
-            aria-label="Back"
-          >
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path d="M10 12L6 8L10 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
+        <div className="flex items-center justify-between py-4">
+          <Link href="/" className="text-xl font-semibold tracking-tight">ColorLab</Link>
+          <Link href={`/result/${params.id}`} className="text-[15px] text-fog underline-offset-4 hover:underline dark:text-neutral-400">
+            Back to my result
           </Link>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-violet-400">Checkout</p>
-            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">Get your full report</h1>
-          </div>
         </div>
+
+        <h1 className="mt-4 text-[2.25rem] font-bold leading-[1.05] tracking-[-0.02em]">Get your full report</h1>
+        <p className="mt-2 text-[17px] text-fog dark:text-neutral-400">Tailored to your {displayName} result.</p>
 
         {/* 결제 실패 알림 (failUrl에서 리다이렉트 시) */}
         {failError && (
-          <div className="mb-5 rounded-2xl border border-red-100 bg-red-50 px-4 py-3.5 text-sm text-red-600 dark:border-red-800/50 dark:bg-red-900/20 dark:text-red-400">
+          <div className="mt-6 rounded-lg border border-red-300 px-4 py-3.5 text-[15px] text-red-700 dark:text-red-400">
             {failError === 'USER_CANCEL'
               ? 'Payment was canceled. Please try again.'
               : failError === 'amount_mismatch'
@@ -92,144 +85,78 @@ export default async function PayPage({ params, searchParams }: Props) {
           </div>
         )}
 
-        {/* 상단 안심 안내 배너 */}
-        <div className="mb-5 rounded-3xl bg-gradient-to-br from-purple-600 to-purple-700 dark:from-purple-700 dark:to-purple-900 p-6 shadow-xl text-white">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full mb-4">
-            <span className="text-sm">💡</span>
-            <span className="text-xs font-bold">Before you start</span>
-          </div>
-          <h2 className="text-2xl sm:text-3xl font-black mb-3 leading-tight">
-            All it takes is<br />
-            one selfie
-          </h2>
-          <p className="text-sm sm:text-base text-white/90 mb-6 leading-relaxed">
-            Your photo is analyzed by AI, together with your quiz answers,<br />
-            to read your skin tone and undertone
-          </p>
-          <div className="grid grid-cols-2 gap-3">
-            <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
-              <div className="text-xl mb-1.5">💄</div>
-              <p className="text-xs font-bold mb-0.5">Light makeup is fine</p>
-              <p className="text-[11px] text-white/80 leading-tight">Bare skin works best</p>
-            </div>
-            <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
-              <div className="text-xl mb-1.5">📸</div>
-              <p className="text-xs font-bold mb-0.5">Take it now</p>
-              <p className="text-[11px] text-white/80 leading-tight">No prep needed</p>
-            </div>
-            <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
-              <div className="text-xl mb-1.5">🔒</div>
-              <p className="text-xs font-bold mb-0.5">Automated analysis</p>
-              <p className="text-[11px] text-white/80 leading-tight">No one reviews it by hand</p>
-            </div>
-            <div className="bg-white/15 backdrop-blur-sm rounded-xl p-3 border border-white/20">
-              <div className="text-xl mb-1.5">⚡</div>
-              <p className="text-xs font-bold mb-0.5">Not stored</p>
-              <p className="text-[11px] text-white/80 leading-tight">Discarded after analysis</p>
-            </div>
-          </div>
-        </div>
-
         {/* 주문 요약 */}
-        <div className="mb-5 overflow-hidden rounded-3xl bg-white shadow-sm dark:bg-gray-800">
-          {/* 상품 정보 */}
-          <div className="border-b border-gray-50 px-6 py-5 dark:border-gray-700">
-            <div className="mb-1 flex items-start justify-between gap-3">
-              <div>
-                <p className="font-bold text-gray-900 dark:text-gray-100">ColorLab Full Personal Color Report</p>
-                <p className="mt-0.5 text-sm text-gray-500 dark:text-gray-400">Tailored to your {displayName} result</p>
-              </div>
-              <span className="mt-0.5 flex-shrink-0 rounded-full bg-violet-100 px-2.5 py-0.5 text-xs font-semibold text-violet-700 dark:bg-violet-900/30 dark:text-violet-300">
-                1 report
-              </span>
-            </div>
-          </div>
-
-          {/* 포함 항목 */}
-          <div className="border-b border-gray-50 px-6 py-4 dark:border-gray-700">
-            <p className="mb-2.5 text-xs font-semibold text-gray-400 dark:text-gray-500">What you get</p>
-            <ul className="space-y-1.5">
-              {[
-                'Photo-based re-check of your type',
-                'Makeup color picks',
-                'Hair color guide',
-                'Clothing color palette',
-                'Styling for every season',
-                'Personal advice for your question',
-              ].map((item) => (
-                <li key={item} className="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400">
-                  <span className="text-violet-400">✓</span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* 금액 */}
-          <div className="px-6 py-5">
-            <div className="flex items-center justify-between">
-              <span className="font-bold text-gray-900 dark:text-gray-100">Total</span>
-              <div className="text-right">
-                <span className="text-2xl font-black text-violet-700 dark:text-violet-400">
-                  ${PRICE_USD}
-                </span>
-                <p className="text-xs text-gray-400 dark:text-gray-500">USD · one-time payment</p>
-              </div>
-            </div>
-          </div>
+        <section className="mt-8 border-y border-line dark:border-neutral-800">
+          <ul className="divide-y divide-line text-[15px] dark:divide-neutral-800">
+            {[
+              'Your type re-checked from your photo',
+              'Your photo on your best and worst colors',
+              'Makeup picks with shop links',
+              'Hair and clothing colors',
+              'Outfits for every season',
+              'An answer to your own question',
+            ].map((item) => (
+              <li key={item} className="py-3">{item}</li>
+            ))}
+          </ul>
+        </section>
+        <div className="flex items-baseline justify-between py-5">
+          <span className="text-[17px] font-semibold">Total</span>
+          <span>
+            <span className="text-2xl font-bold">${PRICE_USD}</span>
+            <span className="ml-2 text-[15px] text-fog dark:text-neutral-400">USD, one time</span>
+          </span>
         </div>
 
         {/* 결제 수단 선택 + 이메일 입력 (국내 결제, 영어판에서는 숨김) */}
         {SHOW_KR_CHECKOUT && (
-          <div className="rounded-3xl bg-white px-6 py-6 shadow-sm dark:bg-gray-800">
+          <div className="rounded-lg border border-line px-6 py-6">
             <PaymentWidget sessionId={params.id} amount={PRICE} />
           </div>
         )}
 
         {/* PayPal */}
-        <div className="mt-4 rounded-3xl bg-white px-6 py-6 shadow-sm dark:bg-gray-800">
-          <div className="mb-2 flex items-center gap-2">
-            <span className="text-sm font-bold text-gray-900 dark:text-gray-100">Pay with PayPal or card</span>
-            <span className="rounded-full bg-blue-50 px-2 py-0.5 text-xs font-semibold text-blue-600 dark:bg-blue-900/30 dark:text-blue-300">
-              USD ${PRICE_USD}
-            </span>
-          </div>
-          <p className="mb-4 text-xs text-gray-500 dark:text-gray-400">
-            No PayPal account needed. You can pay with a debit or credit card.
+        <section className="mt-2">
+          <p className="mb-4 text-[15px] text-fog dark:text-neutral-400">
+            Pay with PayPal, or with a debit or credit card. No PayPal account needed.
           </p>
           <PaypalButton sessionId={params.id} />
-        </div>
+          <p className="mt-3 text-sm text-fog dark:text-neutral-400">Payments are processed securely by PayPal.</p>
+        </section>
 
-        <p className="mt-5 text-center text-xs text-gray-400 dark:text-gray-500">
-          Payments are processed securely by PayPal
-        </p>
+        {/* 다음 단계 — 결제 뒤 순서 */}
+        <section className="mt-10 border-t border-line pt-8 dark:border-neutral-800">
+          <h2 className="text-[1.375rem] font-bold">After you pay</h2>
+          <ol className="mt-4 space-y-3 text-[15px]">
+            {[
+              'Take a selfie on the next screen. Light makeup is fine.',
+              'Your phone checks the light before anything is sent.',
+              'Your report is ready in about 1–2 minutes.',
+            ].map((t, i) => (
+              <li key={t} className="grid grid-cols-[1.5rem_1fr]">
+                <span className="font-semibold tabular-nums">{i + 1}</span>
+                <span>{t}</span>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-4 text-sm text-fog dark:text-neutral-400">
+            Nobody on our team opens your photo, and we never save it.
+          </p>
+        </section>
 
-        {/* 서비스 제공 안내 */}
-        <div className="mt-5 rounded-2xl border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-800">
-          <p className="mb-3 text-sm font-bold text-gray-900 dark:text-white">How it works</p>
-          <ul className="space-y-2 text-xs text-gray-600 dark:text-gray-400">
-            <li>
-              <strong className="text-gray-900 dark:text-gray-200">Delivery:</strong>
-              <span className="ml-1">View your report online and download the PDF right after payment</span>
-            </li>
-            <li>
-              <strong className="text-gray-900 dark:text-gray-200">Access:</strong>
-              <span className="ml-1">Available right away; downloads stay available for 3 months from payment</span>
-            </li>
-            <li>
-              <strong className="text-gray-900 dark:text-gray-200">Email:</strong>
-              <span className="ml-1">We email the PDF report to the address on your PayPal payment</span>
-            </li>
-            <li>
-              <strong className="text-gray-900 dark:text-gray-200">Refunds:</strong>
-              <span className="ml-1">Full refund within 7 days if you haven&apos;t uploaded a photo yet. Once your report is created, refunds are for technical errors or duplicate charges only.</span>
-            </li>
-            <li>
-              <strong className="text-gray-900 dark:text-gray-200">Contact:</strong>
-              <span className="ml-1">kumokiri@naver.com</span>
-            </li>
-          </ul>
-        </div>
+        <dl className="mt-10 space-y-3 border-t border-line pt-8 text-sm dark:border-neutral-800">
+          {[
+            ['Access', 'View online and download the PDF right away. Downloads stay available for 3 months'],
+            ['Email', 'We email the PDF to the address on your PayPal payment'],
+            ['Refunds', 'Full refund within 7 days if you haven’t uploaded a photo yet. Once your report is created, refunds are for technical errors or duplicate charges only'],
+            ['Contact', 'kumokiri@naver.com'],
+          ].map(([k, v]) => (
+            <div key={k} className="grid grid-cols-[5rem_1fr] gap-x-3">
+              <dt className="font-semibold">{k}</dt>
+              <dd className="text-fog dark:text-neutral-400">{v}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </main>
   );
