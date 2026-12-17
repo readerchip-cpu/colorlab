@@ -44,14 +44,6 @@ export function hairHex(name: string): string {
   if (has('라이트', '밝', 'light')) return '#A87840';
   return '#6B4423';
 }
-
-export const SEASON_TEXT_META = [
-  { key: 'spring' as const, color: '#C98A86', label: 'SPRING', labelKo: 'Spring' },
-  { key: 'summer' as const, color: '#8C93B5', label: 'SUMMER', labelKo: 'Summer' },
-  { key: 'autumn' as const, color: '#B07F52', label: 'AUTUMN', labelKo: 'Autumn' },
-  { key: 'winter' as const, color: '#4D5A78', label: 'WINTER', labelKo: 'Winter' },
-];
-
 export const TYPE_EXTRA: Record<PersonalColorType, TypeExtra> = {
   '봄 라이트': {
     bestColors: [

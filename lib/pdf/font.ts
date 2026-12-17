@@ -14,3 +14,12 @@ Font.register({
   family: 'InstrumentSerif',
   src: '/fonts/InstrumentSerif-Regular.ttf',
 });
+
+// 2026-12-17 모바일 PDF 본문 — 웹과 같은 Instrument Sans
+Font.register({
+  family: 'InstrumentSans',
+  fonts: [
+    { src: '/fonts/InstrumentSans-Regular.ttf', fontWeight: 400 },
+    { src: '/fonts/InstrumentSans-SemiBold.ttf', fontWeight: 600 },
+  ],
+});

@@ -386,10 +386,10 @@ export interface ReportData {
     worst: WorstColorItem[];    // 4개 (name, hex, reason 포함)
   };
   makeup: {
-    lipstick:   CosmeticProduct[]; // 3개 — DB에서 주입
-    foundation: CosmeticProduct[]; // 2개 — DB에서 주입
-    eyeshadow:  CosmeticProduct[]; // 2개 — DB에서 주입
-    blusher:    CosmeticProduct[]; // 2개 — DB에서 주입
+    lipstick:   CosmeticProduct[]; // 4개 — DB에서 주입
+    foundation: CosmeticProduct[]; // 3개 — DB에서 주입
+    eyeshadow:  CosmeticProduct[]; // 3개 — DB에서 주입
+    blusher:    CosmeticProduct[]; // 3개 — DB에서 주입
     tips: string[];                // 4-5개 맞춤 팁 (Claude 생성)
   };
   hair: {
@@ -433,10 +433,10 @@ export async function generateReportData(
 
   // ⭐ DB에서 실제 제품 사전 로드 — AI가 생성하지 않음
   const realProducts = {
-    lipstick:   getProductsByType(colorType, 'lipstick',   3),
-    foundation: getProductsByType(colorType, 'foundation', 2),
-    eyeshadow:  getProductsByType(colorType, 'eyeshadow',  2),
-    blusher:    getProductsByType(colorType, 'blusher',    2),
+    lipstick:   getProductsByType(colorType, 'lipstick',   4),
+    foundation: getProductsByType(colorType, 'foundation', 3),
+    eyeshadow:  getProductsByType(colorType, 'eyeshadow',  3),
+    blusher:    getProductsByType(colorType, 'blusher',    3),
   };
 
   const photoInstruction = images.length > 1

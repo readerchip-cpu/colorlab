@@ -2,9 +2,11 @@
 
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, Download } from 'lucide-react';
-import ReportPDF from './ReportPDF';
+import '@/lib/pdf/font';
+import MobileReport, { fabricColors } from './mobile/MobileReport';
+import { buildFabric, type FabricImages } from '@/lib/pdf/fabric';
 import type { ReportData } from '@/types/report';
 import { TYPE_EN } from '@/lib/colorData';
 import type { PersonalColorType } from '@/types';
@@ -41,17 +43,35 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
   const fileName = safeName ? `ColorLab_${safeName}_${dateStr}.pdf` : `ColorLab_${colorType.replace(/\s/g, '_')}_${dateStr}.pdf`;
   const backHref = `/report/${sessionId}`;
 
+  // 페이지 안에 PDF 를 띄울 수 있는지(데스크톱 크롬·사파리 true, 안드로이드 크롬 false)
+  const [canEmbed, setCanEmbed] = useState(true);
+  useEffect(() => {
+    setCanEmbed((navigator as Navigator & { pdfViewerEnabled?: boolean }).pdfViewerEnabled !== false);
+  }, []);
+
+  // 천 사진은 팔레트 색으로 브라우저에서 칠한다(lib/pdf/fabric). 실패하면 단색으로 그린다.
+  const [fabric, setFabric] = useState<FabricImages | null>(null);
+  useEffect(() => {
+    const c = fabricColors(reportData);
+    buildFabric(c.drapes, c.chips).then(setFabric).catch(() => setFabric({ drape: [], chip: {} }));
+  }, [reportData]);
+
   // useMemo로 doc을 안정화 — 재렌더마다 새 객체가 생성되지 않도록
   const doc = useMemo(
-    () => (
-      <ReportPDF
+    () => (fabric ? (
+      <MobileReport
         data={reportData}
         sessionId={sessionId}
-        createdAt={createdAt.slice(0, 10)}
+        date={createdAt.slice(0, 10)}
+        fabric={fabric}
       />
-    ),
-    [reportData, sessionId, createdAt],
+    ) : null),
+    [reportData, sessionId, createdAt, fabric],
   );
+
+  if (!doc) {
+    return <div className="h-screen"><Spinner /></div>;
+  }
 
   return (
     <BlobProvider document={doc}>
@@ -96,6 +116,14 @@ export default function PdfViewerClient({ reportData, sessionId, customerName, c
               </div>
             ) : loading || !url ? (
               <Spinner />
+            ) : !canEmbed ? (
+              // 안드로이드 크롬 등 페이지 안에 PDF 를 못 띄우는 브라우저 — 새 탭으로 열거나 내려받게 한다
+              <div className="flex h-full flex-col items-center justify-center gap-4 px-8 text-center">
+                <p className="font-serif text-3xl text-ink">Your report is ready</p>
+                <p className="text-sm text-fog">Made for your phone screen. Open it, or save it to keep.</p>
+                <a href={url} target="_blank" rel="noopener" className="rounded-full bg-ink px-6 py-3 text-sm font-medium text-cream">Open PDF</a>
+                <a href={url} download={fileName} className="text-sm text-ink underline">Download</a>
+              </div>
             ) : (
               // blob URL은 브라우저 네이티브 PDF 뷰어로 표시
               <iframe

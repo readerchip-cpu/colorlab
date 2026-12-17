@@ -1,0 +1,1934 @@
+[
+ {
+  "id": "esteelauder_doublewear_warm",
+  "brand": "Estée Lauder",
+  "product": "Double Wear Stay-in-Place Longwear Matte Foundation",
+  "shade": "W (warm) shades, e.g. 4W1 Honey Bronze",
+  "hex": "#B98A62",
+  "hexSource": "description",
+  "price": 52.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "W = warm undertone family on the shade list",
+  "tags": [
+   "wide shade range",
+   "warm undertone",
+   "long-wear",
+   "oil control"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/double-wear-stay-in-place-longwear-matte-foundation-pimprod2057355?sku=2652025",
+  "shadeRange": "0N1 Alabaster to 9N1 Ebony (57 shades on Ulta)",
+  "finish": "matte",
+  "skinTypes": [
+   "normal",
+   "oily",
+   "dry",
+   "combination",
+   "sensitive"
+  ],
+  "skinClaimQuote": "For all skintypes. Safe for sensitive skin and acne-prone skin.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$52.00 · Color: 8N1 Espresso \"deepest with neutral rich-brown undertones\" · shades incl. 4W1 Honey Bronze, 7W1 Deep Spice",
+  "verified": true
+ },
+ {
+  "id": "esteelauder_doublewear_neutral",
+  "brand": "Estée Lauder",
+  "product": "Double Wear Stay-in-Place Longwear Matte Foundation",
+  "shade": "N (neutral) shades, e.g. 8N1 Espresso",
+  "hex": "#5A3A28",
+  "hexSource": "description",
+  "price": 52.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "N = neutral undertone; page describes 8N1 Espresso as \"neutral rich-brown\"",
+  "tags": [
+   "wide shade range",
+   "neutral undertone",
+   "deep shades",
+   "oil control"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/double-wear-stay-in-place-longwear-matte-foundation-pimprod2057355?sku=2652025",
+  "shadeRange": "0N1 Alabaster to 9N1 Ebony (57 shades on Ulta)",
+  "finish": "matte",
+  "skinTypes": [
+   "normal",
+   "oily",
+   "dry",
+   "combination",
+   "sensitive"
+  ],
+  "skinClaimQuote": "For all skintypes. Safe for sensitive skin and acne-prone skin.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$52.00 · Color: 8N1 Espresso \"deepest with neutral rich-brown undertones\" · 57 shades",
+  "verified": true
+ },
+ {
+  "id": "esteelauder_doublewear_cool",
+  "brand": "Estée Lauder",
+  "product": "Double Wear Stay-in-Place Longwear Matte Foundation",
+  "shade": "C (cool) shades, e.g. 2C0 Cool Vanilla",
+  "hex": "#E8C7AE",
+  "hexSource": "description",
+  "price": 52.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "C = cool undertone family on the shade list",
+  "tags": [
+   "wide shade range",
+   "cool undertone",
+   "long-wear"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/double-wear-stay-in-place-longwear-matte-foundation-pimprod2057355?sku=2652025",
+  "shadeRange": "0N1 Alabaster to 9N1 Ebony (57 shades on Ulta)",
+  "finish": "matte",
+  "skinTypes": [
+   "normal",
+   "oily",
+   "dry",
+   "combination",
+   "sensitive"
+  ],
+  "skinClaimQuote": "For all skintypes. Safe for sensitive skin and acne-prone skin.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$52.00 · shades incl. 1C1 Cool Bone, 2C0 Cool Vanilla, 8C1 Rich Java",
+  "verified": true
+ },
+ {
+  "id": "loreal_truematch_warm",
+  "brand": "L'Oréal Paris",
+  "product": "True Match Super-Blendable Foundation",
+  "shade": "W (warm) shades, e.g. W9.5 Warm Deep",
+  "hex": "#7A4E33",
+  "hexSource": "description",
+  "price": 13.99,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "W = warm undertone; page groups shades by cool, neutral or warm",
+  "tags": [
+   "budget",
+   "wide shade range",
+   "warm undertone",
+   "deep shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/true-match-super-blendable-foundation-pimprod2034733?sku=2602400",
+  "shadeRange": "C0.5 Cool Light to C12 Cool Deep (47 shades on Ulta, C/N/W undertones)",
+  "finish": "natural",
+  "skinTypes": [],
+  "skinClaimQuote": "Locks in moisture & provides medium coverage with a natural finish that adapts to any skin color and texture",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$13.99 · Color: W9.5 Warm Deep · \"match your skin cool, neutral or warm undertone\"",
+  "verified": true
+ },
+ {
+  "id": "loreal_truematch_neutral",
+  "brand": "L'Oréal Paris",
+  "product": "True Match Super-Blendable Foundation",
+  "shade": "N (neutral) shades, e.g. N6 Neutral Medium",
+  "hex": "#C39470",
+  "hexSource": "description",
+  "price": 13.99,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "N = neutral undertone family",
+  "tags": [
+   "budget",
+   "wide shade range",
+   "neutral undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/true-match-super-blendable-foundation-pimprod2034733?sku=2602400",
+  "shadeRange": "C0.5 Cool Light to C12 Cool Deep (47 shades on Ulta, C/N/W undertones)",
+  "finish": "natural",
+  "skinTypes": [],
+  "skinClaimQuote": "Locks in moisture & provides medium coverage with a natural finish that adapts to any skin color and texture",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$13.99 · shades incl. N0.5 Neutral Light to N11 Neutral Deep",
+  "verified": true
+ },
+ {
+  "id": "loreal_truematch_cool",
+  "brand": "L'Oréal Paris",
+  "product": "True Match Super-Blendable Foundation",
+  "shade": "C (cool) shades, e.g. C2 Cool Light",
+  "hex": "#EBC9B5",
+  "hexSource": "description",
+  "price": 13.99,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "C = cool undertone family",
+  "tags": [
+   "budget",
+   "wide shade range",
+   "cool undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/true-match-super-blendable-foundation-pimprod2034733?sku=2602400",
+  "shadeRange": "C0.5 Cool Light to C12 Cool Deep (47 shades on Ulta, C/N/W undertones)",
+  "finish": "natural",
+  "skinTypes": [],
+  "skinClaimQuote": "Locks in moisture & provides medium coverage with a natural finish that adapts to any skin color and texture",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$13.99 · shades incl. C0.5 Cool Light to C12 Cool Deep",
+  "verified": true
+ },
+ {
+  "id": "fenty_fluidflex_warm",
+  "brand": "FENTY BEAUTY",
+  "product": "Pro Filt'r Fluid Flex Natural Matte Longwear Foundation",
+  "shade": "W (warm) shades, e.g. 456W",
+  "hex": "#8E5E3E",
+  "hexSource": "description",
+  "price": 48.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "page: 456W \"for medium deep skintones with warm golden undertones\"",
+  "tags": [
+   "wide shade range",
+   "warm undertone",
+   "deep shades",
+   "long-wear"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/pro-filtr-fluid-flex-natural-matte-longwear-foundation-pimprod2060701?sku=2660774",
+  "shadeRange": "106N to 596N (50 shades on Ulta, N/C/W undertones)",
+  "finish": "matte",
+  "skinTypes": [],
+  "skinClaimQuote": "Infused with starfruit extract for all-day oil + shine control",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$48.00 · Color: 456W \"for medium deep skintones with warm golden undertones\" · natural matte finish",
+  "verified": true
+ },
+ {
+  "id": "fenty_fluidflex_neutral",
+  "brand": "FENTY BEAUTY",
+  "product": "Pro Filt'r Fluid Flex Natural Matte Longwear Foundation",
+  "shade": "N (neutral) shades, e.g. 596N",
+  "hex": "#4A2E22",
+  "hexSource": "description",
+  "price": 48.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "N = neutral; page: \"More neutral undertones offer more flexibility\"",
+  "tags": [
+   "wide shade range",
+   "neutral undertone",
+   "deep shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/pro-filtr-fluid-flex-natural-matte-longwear-foundation-pimprod2060701?sku=2660774",
+  "shadeRange": "106N to 596N (50 shades on Ulta, N/C/W undertones)",
+  "finish": "matte",
+  "skinTypes": [],
+  "skinClaimQuote": "Infused with starfruit extract for all-day oil + shine control",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$48.00 · shades 106N … 596N · \"More neutral undertones offer more flexibility for easy shade matching\"",
+  "verified": true
+ },
+ {
+  "id": "fenty_fluidflex_cool",
+  "brand": "FENTY BEAUTY",
+  "product": "Pro Filt'r Fluid Flex Natural Matte Longwear Foundation",
+  "shade": "C (cool) shades, e.g. 176C",
+  "hex": "#E3BDA3",
+  "hexSource": "description",
+  "price": 48.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "C = cool undertone code on the shade list",
+  "tags": [
+   "wide shade range",
+   "cool undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/pro-filtr-fluid-flex-natural-matte-longwear-foundation-pimprod2060701?sku=2660774",
+  "shadeRange": "106N to 596N (50 shades on Ulta, N/C/W undertones)",
+  "finish": "matte",
+  "skinTypes": [],
+  "skinClaimQuote": "Infused with starfruit extract for all-day oil + shine control",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$48.00 · C shades listed: 116C, 156C, 176C, 266C",
+  "verified": true
+ },
+ {
+  "id": "fenty_softmatte_warm",
+  "brand": "FENTY BEAUTY",
+  "product": "Pro Filt'r Soft Matte Longwear Liquid Foundation",
+  "shade": "warm shades, e.g. 160",
+  "hex": "#E4BE9C",
+  "hexSource": "description",
+  "price": 40.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "page: 160 \"light with warm peach undertones\"",
+  "tags": [
+   "warm undertone",
+   "long-wear",
+   "oil control"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/pro-filtr-soft-matte-longwear-liquid-foundation-pimprod2029862?sku=2592531",
+  "shadeRange": "140 to 470 currently listed on Ulta (10 shades shown; brand says 50 shades)",
+  "finish": "matte",
+  "skinTypes": [
+   "normal",
+   "oily"
+  ],
+  "skinClaimQuote": "For all skin types (best for normal to oily)",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$40.00 · Color: 160 \"light with warm peach undertones\" · \"Soft matte finish\"",
+  "verified": true
+ },
+ {
+  "id": "clinique_evenbetter_coolneutral",
+  "brand": "Clinique",
+  "product": "Even Better Makeup Broad Spectrum SPF 15 Foundation with Vitamin C",
+  "shade": "CN (cool-neutral) shades, e.g. CN 40 Cream Chamois",
+  "hex": "#EBCDB3",
+  "hexSource": "description",
+  "price": 39.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥",
+   "가을 뮤트"
+  ],
+  "typeReason": "page: CN 40 Cream Chamois \"very fair, cool-neutral undertones\"",
+  "tags": [
+   "wide shade range",
+   "cool-neutral undertone",
+   "SPF 15"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/even-better-makeup-broad-spectrum-spf-15-foundation-with-vitamin-c-xlsImpprod10791919?sku=2206258",
+  "shadeRange": "CN 0.5 Shell to CN 127 Truffle (50 shades on Ulta)",
+  "finish": "natural",
+  "skinTypes": [
+   "dry",
+   "combination",
+   "oily"
+  ],
+  "skinClaimQuote": "Finish: Natural ... Skin Types: Dry Combination, Combination Oily",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$39.00 · Color: CN 40 Cream Chamois \"very fair, cool-neutral undertones\" · deepest CN 127 Truffle",
+  "verified": true
+ },
+ {
+  "id": "clinique_evenbetter_warmneutral",
+  "brand": "Clinique",
+  "product": "Even Better Makeup Broad Spectrum SPF 15 Foundation with Vitamin C",
+  "shade": "WN (warm-neutral) shades, e.g. WN 46 Golden Neutral",
+  "hex": "#D9B08A",
+  "hexSource": "description",
+  "price": 39.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥",
+   "여름 뮤트"
+  ],
+  "typeReason": "WN = warm-neutral undertone family on the shade list",
+  "tags": [
+   "wide shade range",
+   "warm-neutral undertone",
+   "SPF 15"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/even-better-makeup-broad-spectrum-spf-15-foundation-with-vitamin-c-xlsImpprod10791919?sku=2206258",
+  "shadeRange": "CN 0.5 Shell to CN 127 Truffle (50 shades on Ulta)",
+  "finish": "natural",
+  "skinTypes": [
+   "dry",
+   "combination",
+   "oily"
+  ],
+  "skinClaimQuote": "Finish: Natural ... Skin Types: Dry Combination, Combination Oily",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$39.00 · shades incl. WN 46 Golden Neutral, WN 125 Mahogany",
+  "verified": true
+ },
+ {
+  "id": "elf_haloglow_warm",
+  "brand": "e.l.f. Cosmetics",
+  "product": "Halo Glow Skin Tint Mineral SPF 50",
+  "shade": "Warm shades, e.g. 14 Deep Warm",
+  "hex": "#7C4E34",
+  "hexSource": "description",
+  "price": 14.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "shade names state the undertone (Warm)",
+  "tags": [
+   "budget",
+   "skin tint",
+   "SPF 50",
+   "warm undertone",
+   "deep shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/halo-glow-skin-tint-mineral-spf-50-pimprod2052569?sku=2639751",
+  "shadeRange": "1 Fair Neutral to 18 Rich Neutral (18 shades on Ulta: 6 depths x warm/neutral/cool)",
+  "finish": "dewy",
+  "skinTypes": [],
+  "skinClaimQuote": "Hydrating skin tint delivers light, buildable coverage with a natural dewy finish",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$14.00 · Color: 14 Deep Warm · \"6 shade families with 3 undertones each\"",
+  "verified": true
+ },
+ {
+  "id": "elf_haloglow_neutral",
+  "brand": "e.l.f. Cosmetics",
+  "product": "Halo Glow Skin Tint Mineral SPF 50",
+  "shade": "Neutral shades, e.g. 8 Medium Neutral",
+  "hex": "#C49A76",
+  "hexSource": "description",
+  "price": 14.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "shade names state the undertone (Neutral)",
+  "tags": [
+   "budget",
+   "skin tint",
+   "SPF 50",
+   "neutral undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/halo-glow-skin-tint-mineral-spf-50-pimprod2052569?sku=2639751",
+  "shadeRange": "1 Fair Neutral to 18 Rich Neutral (18 shades on Ulta: 6 depths x warm/neutral/cool)",
+  "finish": "dewy",
+  "skinTypes": [],
+  "skinClaimQuote": "Hydrating skin tint delivers light, buildable coverage with a natural dewy finish",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$14.00 · shades incl. 8 Medium Neutral, 18 Rich Neutral",
+  "verified": true
+ },
+ {
+  "id": "elf_haloglow_cool",
+  "brand": "e.l.f. Cosmetics",
+  "product": "Halo Glow Skin Tint Mineral SPF 50",
+  "shade": "Cool shades, e.g. 9 Medium Cool",
+  "hex": "#C69A80",
+  "hexSource": "description",
+  "price": 14.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "shade names state the undertone (Cool)",
+  "tags": [
+   "budget",
+   "skin tint",
+   "SPF 50",
+   "cool undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/halo-glow-skin-tint-mineral-spf-50-pimprod2052569?sku=2639751",
+  "shadeRange": "1 Fair Neutral to 18 Rich Neutral (18 shades on Ulta: 6 depths x warm/neutral/cool)",
+  "finish": "dewy",
+  "skinTypes": [],
+  "skinClaimQuote": "Hydrating skin tint delivers light, buildable coverage with a natural dewy finish",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$14.00 · shades incl. 3 Fair Cool, 9 Medium Cool, 16 Rich Cool",
+  "verified": true
+ },
+ {
+  "id": "itcosmetics_cc_neutral",
+  "brand": "IT Cosmetics",
+  "product": "CC+ Cream with SPF 50+",
+  "shade": "Neutral shades, e.g. Neutral Deep",
+  "hex": "#6E4630",
+  "hexSource": "description",
+  "price": 39.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "page: Neutral Deep \"deep with neutral undertones\"",
+  "tags": [
+   "full coverage",
+   "SPF 50",
+   "neutral undertone",
+   "deep shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/cc-cream-with-spf-50-xlsImpprod5770257?sku=2599628",
+  "shadeRange": "Fair Porcelain to Deep Cool (30 shades on Ulta)",
+  "finish": "natural",
+  "skinTypes": [],
+  "skinClaimQuote": "CC+ Cream provides all-in-one complexion perfection with a natural finish.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$39.00 · Color: Neutral Deep \"deep with neutral undertones\"",
+  "verified": true
+ },
+ {
+  "id": "itcosmetics_cc_cool",
+  "brand": "IT Cosmetics",
+  "product": "CC+ Cream with SPF 50+",
+  "shade": "Cool shades, e.g. Light Cool",
+  "hex": "#E6C3AA",
+  "hexSource": "description",
+  "price": 39.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "shade names state Cool (Light Cool, Medium Cool, Tan Cool, Rich Cool, Deep Cool)",
+  "tags": [
+   "full coverage",
+   "SPF 50",
+   "cool undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/cc-cream-with-spf-50-xlsImpprod5770257?sku=2599628",
+  "shadeRange": "Fair Porcelain to Deep Cool (30 shades on Ulta)",
+  "finish": "natural",
+  "skinTypes": [],
+  "skinClaimQuote": "CC+ Cream provides all-in-one complexion perfection with a natural finish.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$39.00 · shades incl. Light Cool, Rich Cool, Deep Cool",
+  "verified": true
+ },
+ {
+  "id": "itcosmetics_cc_warm",
+  "brand": "IT Cosmetics",
+  "product": "CC+ Cream with SPF 50+",
+  "shade": "Warm/Honey shades, e.g. Tan Warm",
+  "hex": "#B98660",
+  "hexSource": "description",
+  "price": 39.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "shade names state Warm/Honey (Fair Warm, Light Medium Warm, Tan Warm, Rich Honey, Deep Honey)",
+  "tags": [
+   "full coverage",
+   "SPF 50",
+   "warm undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/cc-cream-with-spf-50-xlsImpprod5770257?sku=2599628",
+  "shadeRange": "Fair Porcelain to Deep Cool (30 shades on Ulta)",
+  "finish": "natural",
+  "skinTypes": [],
+  "skinClaimQuote": "CC+ Cream provides all-in-one complexion perfection with a natural finish.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$39.00 · shades incl. Tan Warm, Rich Honey, Deep Honey",
+  "verified": true
+ },
+ {
+  "id": "lancome_teintidole_cool",
+  "brand": "Lancôme",
+  "product": "Teint Idole Ultra Wear Natural Matte Foundation",
+  "shade": "C (cool) shades, e.g. 220C",
+  "hex": "#E4BFA6",
+  "hexSource": "description",
+  "price": 53.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "page: 220C \"light with pinky undertones\"",
+  "tags": [
+   "wide shade range",
+   "cool undertone",
+   "long-wear"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/teint-idole-ultra-wear-natural-matte-foundation-pimprod2039028?sku=2608122",
+  "shadeRange": "090N to 560C (55 shades on Ulta, N/W/C undertones)",
+  "finish": "matte",
+  "skinTypes": [],
+  "skinClaimQuote": "A buildable, medium-to-full coverage foundation that provides up to 24 hours of wear with a natural matte finish.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$53.00 · Color: 220C \"light with pinky undertones\"",
+  "verified": true
+ },
+ {
+  "id": "lancome_teintidole_warm",
+  "brand": "Lancôme",
+  "product": "Teint Idole Ultra Wear Natural Matte Foundation",
+  "shade": "W (warm) shades, e.g. 415W",
+  "hex": "#A9774F",
+  "hexSource": "description",
+  "price": 53.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "W = warm undertone code on the shade list",
+  "tags": [
+   "wide shade range",
+   "warm undertone",
+   "long-wear"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/teint-idole-ultra-wear-natural-matte-foundation-pimprod2039028?sku=2608122",
+  "shadeRange": "090N to 560C (55 shades on Ulta, N/W/C undertones)",
+  "finish": "matte",
+  "skinTypes": [],
+  "skinClaimQuote": "A buildable, medium-to-full coverage foundation that provides up to 24 hours of wear with a natural matte finish.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$53.00 · W shades incl. 095W … 530W",
+  "verified": true
+ },
+ {
+  "id": "lancome_teintidole_neutral",
+  "brand": "Lancôme",
+  "product": "Teint Idole Ultra Wear Natural Matte Foundation",
+  "shade": "N (neutral) shades, e.g. 510N",
+  "hex": "#5E3B29",
+  "hexSource": "description",
+  "price": 53.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "N = neutral undertone code on the shade list",
+  "tags": [
+   "wide shade range",
+   "neutral undertone",
+   "deep shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/teint-idole-ultra-wear-natural-matte-foundation-pimprod2039028?sku=2608122",
+  "shadeRange": "090N to 560C (55 shades on Ulta, N/W/C undertones)",
+  "finish": "matte",
+  "skinTypes": [],
+  "skinClaimQuote": "A buildable, medium-to-full coverage foundation that provides up to 24 hours of wear with a natural matte finish.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$53.00 · N shades incl. 090N … 535N",
+  "verified": true
+ },
+ {
+  "id": "tirtir_red_warm",
+  "brand": "TIRTIR",
+  "product": "Mask Fit Red Cushion",
+  "shade": "W (warm) shades, e.g. 24W Soft Beige",
+  "hex": "#E2BB96",
+  "hexSource": "description",
+  "price": 25.0,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "page: 24W Soft Beige \"light medium with warm undertone\"",
+  "tags": [
+   "K-beauty",
+   "cushion",
+   "wide shade range",
+   "warm undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/mask-fit-red-cushion-pimprod2053403?sku=2642691",
+  "shadeRange": "10C Shell to 55N Espresso (40 shades on Ulta)",
+  "finish": "semi-matte",
+  "skinTypes": [
+   "oily",
+   "combination"
+  ],
+  "skinClaimQuote": "Oily, Combination skin types (All skin types)",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$25.00 · Color: 24W SOFT BEIGE \"light medium with warm undertone\" · \"natural, semi-matte finish\"",
+  "verified": true
+ },
+ {
+  "id": "maybelline_fitme_matte",
+  "brand": "Maybelline",
+  "product": "Fit Me Matte + Poreless Liquid Foundation",
+  "shade": "pick your depth, e.g. Natural Beige 220",
+  "hex": "#DDB592",
+  "hexSource": "description",
+  "price": 11.99,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥",
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "undertone not coded on the page (names only); listed for all types as a budget oily-skin option",
+  "tags": [
+   "budget",
+   "oily skin",
+   "undertone not coded"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/fit-me-matte-poreless-liquid-foundation-xlsImpprod11861007?sku=2282913",
+  "shadeRange": "Fair Porcelain 102 to Espresso 380 (40 shades on Ulta)",
+  "finish": "matte",
+  "skinTypes": [
+   "normal",
+   "oily"
+  ],
+  "skinClaimQuote": "Formulated with clay for normal to oily skin",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$11.99 · Color: Natural Beige 220 · \"natural matte and poreless-looking finish\"",
+  "verified": true
+ },
+ {
+  "id": "maybelline_fitme_dewy",
+  "brand": "Maybelline",
+  "product": "Fit Me Dewy + Smooth Foundation",
+  "shade": "pick your depth, e.g. Classic Beige",
+  "hex": "#D9AE89",
+  "hexSource": "description",
+  "price": 11.99,
+  "category": "foundation",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트",
+   "가을 뮤트",
+   "가을 딥",
+   "여름 라이트",
+   "여름 뮤트",
+   "겨울 브라이트",
+   "겨울 딥"
+  ],
+  "typeReason": "undertone not coded on the page; listed for all types as a budget dry-skin option",
+  "tags": [
+   "budget",
+   "dry skin",
+   "SPF 18",
+   "undertone not coded",
+   "limited shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/fit-me-dewy-smooth-foundation-xlsImpprod2980151?sku=2225228",
+  "shadeRange": "Light Beige to Java (only 5 shades listed on Ulta now)",
+  "finish": "dewy",
+  "skinTypes": [
+   "normal",
+   "dry",
+   "sensitive"
+  ],
+  "skinClaimQuote": "Ideal for normal to dry skin.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$11.99 · Color: Java · \"naturally luminous finish\" · \"Allergy tested and suitable for sensitive skin\"",
+  "verified": true
+ },
+ {
+  "id": "mac_studiofix_fluid_neutral",
+  "brand": "MAC",
+  "product": "Studio Fix Fluid SPF15 24HR Matte Foundation + Oil Control",
+  "shade": "e.g. NW58 (neutral, deep)",
+  "hex": "#4E3123",
+  "hexSource": "description",
+  "price": 39.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "page: NW58 \"rich espresso with neutral undertones for deep dark skin\"",
+  "tags": [
+   "wide shade range",
+   "deep shades",
+   "neutral undertone",
+   "long-wear"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-pimprod2044825?sku=2622201",
+  "shadeRange": "NC5 to NW65 (67 shades on Ulta)",
+  "finish": "semi-matte",
+  "skinTypes": [
+   "sensitive"
+  ],
+  "skinClaimQuote": "Suitable for sensitive skin",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$39.00 · Color: NW58 \"rich espresso with neutral undertones for deep dark skin\" · \"soft-matte finish\"",
+  "verified": true
+ },
+ {
+  "id": "nars_lightreflecting_neutral",
+  "brand": "NARS",
+  "product": "Light Reflecting Advanced Skincare Foundation",
+  "shade": "e.g. Mont Blanc (L2, neutral)",
+  "hex": "#EFD3BC",
+  "hexSource": "description",
+  "price": 55.0,
+  "category": "foundation",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트",
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "page: Mont Blanc \"L2 - very light with neutral undertones\"",
+  "tags": [
+   "skincare hybrid",
+   "neutral undertone"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/light-reflecting-advanced-skincare-foundation-pimprod2030141?sku=2591117",
+  "shadeRange": "Siberia to Ambato (46 shades on Ulta)",
+  "finish": null,
+  "skinTypes": [
+   "sensitive"
+  ],
+  "skinClaimQuote": "For most skin types, including sensitive.",
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$55.00 · Color: Mont Blanc \"L2 - very light with neutral undertones\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_03",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "03 Rosebud Garden",
+  "hex": "#D69A9A",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트"
+  ],
+  "typeReason": "name: soft rosy pink tones (proposal)",
+  "tags": [
+   "rose",
+   "everyday"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 03 Rosebud Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_04",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "04 Dusty Fog Garden",
+  "hex": "#A99090",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "겨울 딥"
+  ],
+  "typeReason": "name: dusty, greyed cool mauve (proposal)",
+  "tags": [
+   "cool",
+   "muted"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 04 Dusty Fog Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_06",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "06 Peony Nude Garden",
+  "hex": "#DDA79C",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 라이트",
+   "봄 라이트"
+  ],
+  "typeReason": "name: light pink nude (proposal)",
+  "tags": [
+   "pink nude",
+   "everyday"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 06 Peony Nude Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_07",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "07 Very Fuchsia Garden",
+  "hex": "#C4507A",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "겨울 브라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "name: fuchsia, clear cool pink (proposal)",
+  "tags": [
+   "fuchsia",
+   "vivid"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 07 Very Fuchsia Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_09",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "09 Dreamy Lilac Garden",
+  "hex": "#B9A2C8",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 라이트",
+   "겨울 브라이트"
+  ],
+  "typeReason": "name: lilac, light cool purple (proposal)",
+  "tags": [
+   "lilac",
+   "cool"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 09 Dreamy Lilac Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_14",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "14 Toast Tanny Garden",
+  "hex": "#A8663F",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 딥",
+   "가을 뮤트"
+  ],
+  "typeReason": "name: toasted warm tan-brown (proposal)",
+  "tags": [
+   "warm brown",
+   "tan"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 14 Toast Tanny Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "romand_palette_16",
+  "brand": "rom&nd",
+  "product": "Better Than Palette",
+  "shade": "16 Soy Milk Beige Garden",
+  "hex": "#D9BFA5",
+  "hexSource": "description",
+  "price": 30.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 라이트",
+   "가을 뮤트"
+  ],
+  "typeReason": "name: soft milky beige (proposal)",
+  "tags": [
+   "beige",
+   "everyday"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA210004849",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE][SOY MILK] 16 Soy Milk Beige Garden US$30.00\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_05",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "05 Sunset Muhly",
+  "hex": "#C9796A",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "name: warm sunset coral-brown (proposal)",
+  "tags": [
+   "warm",
+   "coral brown"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 05 Sunset Muhly US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_07",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "07 Milk Latte",
+  "hex": "#D8BCA3",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "page: \"daily cream beige palette features a sheer, luminous pearl topping over milk latte shades\"",
+  "tags": [
+   "beige",
+   "everyday"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 07 Milk Latte US$29.90\" · \"daily cream beige palette\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_12",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "12 Warm Blending",
+  "hex": "#A87458",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "name: warm blending browns (proposal)",
+  "tags": [
+   "warm",
+   "brown"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 12 Warm Blending US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_14",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "14 Peach Squeeze",
+  "hex": "#EE9F7E",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 브라이트",
+   "봄 라이트"
+  ],
+  "typeReason": "name: juicy peach (proposal)",
+  "tags": [
+   "peach",
+   "fresh"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 14 Peach Squeeze US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_16",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "16 Violet Knit",
+  "hex": "#9E8199",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "겨울 딥"
+  ],
+  "typeReason": "name: soft violet (proposal)",
+  "tags": [
+   "violet",
+   "cool"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 16 Violet Knit US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_18",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "18 Berry Smoothie",
+  "hex": "#9C4A63",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "겨울 딥",
+   "겨울 브라이트"
+  ],
+  "typeReason": "name: berry (proposal)",
+  "tags": [
+   "berry",
+   "cool"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 18 Berry Smoothie US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_24",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "24 Muted Nuts",
+  "hex": "#9E7B65",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 뮤트",
+   "여름 뮤트"
+  ],
+  "typeReason": "name: muted nut browns (proposal)",
+  "tags": [
+   "muted",
+   "brown"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 24 Muted Nuts US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_27",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "27 Rose Milk Tea",
+  "hex": "#B98579",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "가을 뮤트"
+  ],
+  "typeReason": "page: \"soft rose brown palette\"",
+  "tags": [
+   "rose brown",
+   "muted"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 27 Rose Milk Tea US$29.90\" · \"soft rose brown palette\"",
+  "verified": true
+ },
+ {
+  "id": "dasique_shadow_38",
+  "brand": "dasique",
+  "product": "Shadow Palette",
+  "shade": "38 Coral Cottage",
+  "hex": "#E8857A",
+  "hexSource": "description",
+  "price": 29.9,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 브라이트",
+   "봄 라이트"
+  ],
+  "typeReason": "name: coral (proposal)",
+  "tags": [
+   "coral",
+   "warm"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"[SINGLE] 38 Coral Cottage US$29.90\"",
+  "verified": true
+ },
+ {
+  "id": "3ce_multi_overtake",
+  "brand": "3CE",
+  "product": "Multi Eye Color Palette",
+  "shade": "Overtake",
+  "hex": "#8A5233",
+  "hexSource": "description",
+  "price": 38.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 딥"
+  ],
+  "typeReason": "brand page: \"#Overtake Recommended for Autumn Deep — Maple brown palette with deep, rich shading\"",
+  "tags": [
+   "deep brown",
+   "warm"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA220213637",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"Overtake US$38.00\" · \"Recommended for Autumn Deep\"",
+  "verified": true
+ },
+ {
+  "id": "3ce_multi_somedef",
+  "brand": "3CE",
+  "product": "Multi Eye Color Palette",
+  "shade": "Some Def",
+  "hex": "#C9959A",
+  "hexSource": "description",
+  "price": 38.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트"
+  ],
+  "typeReason": "brand page: \"#SOME DEF Recommended for Summer Mute — Calm yet dreamy Mute Pink Palette\"",
+  "tags": [
+   "muted pink",
+   "cool"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA220213637",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"Some Def US$38.00\" · \"Recommended for Summer Mute\"",
+  "verified": true
+ },
+ {
+  "id": "3ce_multi_knottedpink",
+  "brand": "3CE",
+  "product": "Multi Eye Color Palette",
+  "shade": "Knotted Pink",
+  "hex": "#C79A94",
+  "hexSource": "description",
+  "price": 38.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "여름 라이트"
+  ],
+  "typeReason": "brand page: \"#Knotted Pink Recommended for Summer Mute — Pink meets muted brown for a cool yet softly warm pink palette\"",
+  "tags": [
+   "pink",
+   "muted"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA220213637",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"Knotted Pink US$38.00\" · \"Recommended for Summer Mute\"",
+  "verified": true
+ },
+ {
+  "id": "3ce_multi_autofocus",
+  "brand": "3CE",
+  "product": "Multi Eye Color Palette",
+  "shade": "Auto Focus (Renewal)",
+  "hex": "#A88694",
+  "hexSource": "description",
+  "price": 38.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "겨울 딥"
+  ],
+  "typeReason": "brand page: \"#Auto Focus Recommended for Summer Mute — Cool Mauve Palette\"",
+  "tags": [
+   "mauve",
+   "cool"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA220213637",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"Auto Focus (Renewal) US$38.00\" · \"Recommended for Summer Mute\"",
+  "verified": true
+ },
+ {
+  "id": "peripera_alltake_001",
+  "brand": "peripera",
+  "product": "All Take Mood Palette",
+  "shade": "001 Whisper of Spring Coral",
+  "hex": "#F0A08A",
+  "hexSource": "description",
+  "price": 24.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 라이트",
+   "봄 브라이트"
+  ],
+  "typeReason": "name: spring coral (proposal); page tags Spring Light among recommendations",
+  "tags": [
+   "coral",
+   "spring"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA240423144",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"001 Whisper of Spring Coral US$24.00\"",
+  "verified": true
+ },
+ {
+  "id": "peripera_alltake_007",
+  "brand": "peripera",
+  "product": "All Take Mood Palette",
+  "shade": "007 Let's Go See Peaches at My Home",
+  "hex": "#EFAE8D",
+  "hexSource": "description",
+  "price": 24.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 라이트",
+   "가을 뮤트"
+  ],
+  "typeReason": "name: peach (proposal)",
+  "tags": [
+   "peach",
+   "everyday"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA240423144",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"007 Let's Go See Peaches at My Home US$24.00\"",
+  "verified": true
+ },
+ {
+  "id": "peripera_alltake_012",
+  "brand": "peripera",
+  "product": "All Take Mood Palette",
+  "shade": "012 Aegyo Online: Shine Signal Activated",
+  "hex": "#F2BFC4",
+  "hexSource": "description",
+  "price": 24.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 라이트",
+   "여름 라이트"
+  ],
+  "typeReason": "brand page: \"#Spring Light #Summer Light recommended … No.12 Aegyo Online … Sheer, luminous pink\"",
+  "tags": [
+   "pink",
+   "sheer"
+  ],
+  "retailer": "Olive Young Global",
+  "purchaseLink": "https://global.oliveyoung.com/product/detail?prdtNo=GA240423144",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "option \"012 Aegyo Online: Shine Signal Activated US$24.00\" · \"#Spring Light #Summer Light recommended\"",
+  "verified": true
+ },
+ {
+  "id": "nyx_ultimate_warmneutrals",
+  "brand": "NYX Professional Makeup",
+  "product": "Ultimate Color Shadow Palette",
+  "shade": "Warm Neutrals",
+  "hex": "#A0603D",
+  "hexSource": "description",
+  "price": 20.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "page: \"fierce nudes\", warm neutral palette",
+  "tags": [
+   "warm",
+   "16 shades"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/ultimate-color-shadow-palette-warm-neutrals-pimprod2039711?sku=2609541",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$20.00 · \"Ultimate Shadow Palette Warm Neutrals … 16 pigmented vegan shades\"",
+  "verified": true
+ },
+ {
+  "id": "nyx_ultimate_bright",
+  "brand": "NYX Professional Makeup",
+  "product": "Ultimate Color Shadow Palette",
+  "shade": "I Know That's Bright",
+  "hex": "#E0457B",
+  "hexSource": "description",
+  "price": 20.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 브라이트",
+   "겨울 브라이트"
+  ],
+  "typeReason": "page: \"vibrant brights\" — high-chroma palette for Bright types",
+  "tags": [
+   "bright",
+   "colorful"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/ultimate-color-shadow-palette-i-know-thats-bright-pimprod2039713?sku=2609543",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$20.00 · \"POP OFF WITH VIBRANT BRIGHTS\"",
+  "verified": true
+ },
+ {
+  "id": "juvias_nubian",
+  "brand": "Juvia's Place",
+  "product": "The Nubian Palette",
+  "shade": "The Nubian Palette",
+  "hex": "#8B5A3C",
+  "hexSource": "description",
+  "price": 25.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 딥",
+   "가을 뮤트"
+  ],
+  "typeReason": "page shades: matte tan, nude brown, golds, bronze gold, dark auburn, ebony brown — warm, rich neutrals",
+  "tags": [
+   "warm",
+   "deep skin friendly",
+   "gold"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/nubian-palette-xlsImpprod18771149",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$25.00 · \"12 classic nudes and neutrals\" · Row 3: \"Metallic Dark Auburn, Matte Brown, Metallic Dark Brown, Matte Ebony Brown\"",
+  "verified": true
+ },
+ {
+  "id": "juvias_saharan",
+  "brand": "Juvia's Place",
+  "product": "The Saharan Palette",
+  "shade": "The Saharan Palette",
+  "hex": "#C0502E",
+  "hexSource": "description",
+  "price": 25.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 딥",
+   "봄 브라이트"
+  ],
+  "typeReason": "page shades: matte orange red, 14k gold, copper, mahogany, salmon — warm high-impact",
+  "tags": [
+   "warm",
+   "orange",
+   "deep skin friendly"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/saharan-palette-xlsImpprod18771131?sku=2536083",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$25.00 · \"Sokoto (matte orange red), Wodaabe (matte 14k gold) … Senegal (shimmer copper)\"",
+  "verified": true
+ },
+ {
+  "id": "urbandecay_naked3",
+  "brand": "Urban Decay",
+  "product": "Naked3 Soft Pink Eyeshadow Palette",
+  "shade": "Naked3 Soft Pink",
+  "hex": "#B07A7A",
+  "hexSource": "description",
+  "price": 59.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "여름 라이트"
+  ],
+  "typeReason": "page: \"12 rose-hued neutral eyeshadow shades … from soft pinks to deep mauves and burgundies\"",
+  "tags": [
+   "rose",
+   "neutral"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/naked3-soft-pink-eyeshadow-palette-pimprod2057662?sku=2266731",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "regularly $59.00 (sale $29.50 on 2026-12-17) · \"12 Rose-Hued Neutral Eyeshadow Shades\"",
+  "verified": true
+ },
+ {
+  "id": "urbandecay_nakedshaped_cool",
+  "brand": "Urban Decay",
+  "product": "Naked Shaped Multi-Tasking Eyeshadow Palette",
+  "shade": "Cool",
+  "hex": "#8C7E7A",
+  "hexSource": "description",
+  "price": 56.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "겨울 딥",
+   "여름 뮤트"
+  ],
+  "typeReason": "page: \"14 Cool-Toned Multi-Use Shades from rich taupes to pearlescent silvers\"",
+  "tags": [
+   "cool",
+   "taupe",
+   "multi-use"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/naked-shaped-multi-tasking-eyeshadow-palette-cool-pimprod2053515?sku=2642050",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "regularly $56.00 (sale $28.00 on 2026-12-17) · \"cool-toned expert shaping palette\"",
+  "verified": true
+ },
+ {
+  "id": "urbandecay_nakedshaped_warm",
+  "brand": "Urban Decay",
+  "product": "Naked Shaped Multi-Tasking Eyeshadow Palette",
+  "shade": "Warm",
+  "hex": "#9A5B3A",
+  "hexSource": "description",
+  "price": 56.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 딥",
+   "가을 뮤트"
+  ],
+  "typeReason": "page: \"14 Warm-Toned Multi-Use Shades from rich browns to metallic coppers\"",
+  "tags": [
+   "warm",
+   "copper",
+   "multi-use"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/naked-shaped-multi-tasking-eyeshadow-palette-warm-pimprod2053513?sku=2642049",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "regularly $56.00 (sale $28.00 on 2026-12-17) · \"warm-toned expert shaping palette\"",
+  "verified": true
+ },
+ {
+  "id": "colourpop_afterhours",
+  "brand": "ColourPop",
+  "product": "After Hours Eyeshadow Palette",
+  "shade": "After Hours",
+  "hex": "#7A3346",
+  "hexSource": "description",
+  "price": 24.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "겨울 딥",
+   "여름 뮤트"
+  ],
+  "typeReason": "page: \"15 shades of cool nudes, smokey mauves, and rich burgundies\" incl. matte true black",
+  "tags": [
+   "cool",
+   "burgundy",
+   "smoky"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/after-hours-eyeshadow-palette-pimprod2048802?sku=2630080",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "regularly $24.00 (sale $16.80 on 2026-12-17) · \"cool nudes, smokey mauves, and rich burgundies\"",
+  "verified": true
+ },
+ {
+  "id": "elf_perfect10_everydaysmoky",
+  "brand": "e.l.f. Cosmetics",
+  "product": "Perfect 10 Eyeshadow Palette",
+  "shade": "Everyday Smoky",
+  "hex": "#4A3C3E",
+  "hexSource": "description",
+  "price": 11.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "겨울 딥"
+  ],
+  "typeReason": "page: \"shimmers & dark-toned mattes … for an easy smoky eye look\"",
+  "tags": [
+   "budget",
+   "smoky",
+   "dark"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/perfect-10-eyeshadow-palette-pimprod2040025?sku=2611774",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$11.00 · Color: Everyday Smoky \"shimmers & dark-toned mattes\"",
+  "verified": true
+ },
+ {
+  "id": "elf_perfect10_nuderosegold",
+  "brand": "e.l.f. Cosmetics",
+  "product": "Perfect 10 Eyeshadow Palette",
+  "shade": "Nude Rose Gold",
+  "hex": "#B88A80",
+  "hexSource": "description",
+  "price": 11.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "여름 라이트"
+  ],
+  "typeReason": "page: \"shimmery rose golds & cool-toned matte neutrals … pinks, browns & plums\"",
+  "tags": [
+   "budget",
+   "rose gold",
+   "cool"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/perfect-10-eyeshadow-palette-pimprod2040025?sku=2611773",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$11.00 · Color: Nude Rose Gold \"shimmery rose golds & cool-toned matte neutrals\"",
+  "verified": true
+ },
+ {
+  "id": "elf_perfect10_sobrightnow",
+  "brand": "e.l.f. Cosmetics",
+  "product": "Perfect 10 Eyeshadow Palette",
+  "shade": "So Bright Now",
+  "hex": "#E2533F",
+  "hexSource": "description",
+  "price": 11.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 브라이트",
+   "겨울 브라이트"
+  ],
+  "typeReason": "page: \"bright colors & warm-tone mattes\"",
+  "tags": [
+   "budget",
+   "bright",
+   "colorful"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/perfect-10-eyeshadow-palette-pimprod2040025?sku=2611159",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$11.00 · Color: So Bright Now \"bright colors & warm-tone mattes\"",
+  "verified": true
+ },
+ {
+  "id": "ulta_minimoods_smokeysmolder",
+  "brand": "ULTA Beauty Collection",
+  "product": "Mini Moods Eye Shadow Palette",
+  "shade": "Smokey Smolder",
+  "hex": "#7D706C",
+  "hexSource": "description",
+  "price": 14.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "겨울 딥",
+   "여름 뮤트"
+  ],
+  "typeReason": "page: \"Smokey and moody cool toned neutrals with pops of blush and shimmer\" (taupe, brown, black sparkle)",
+  "tags": [
+   "budget",
+   "cool",
+   "smoky"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/mini-moods-eye-shadow-palette-pimprod2046767?sku=2623111",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$14.00 · Color: Smokey Smolder · \"Smoke-taupe shimmer … Haze-black sparkle\"",
+  "verified": true
+ },
+ {
+  "id": "ulta_minimoods_softromance",
+  "brand": "ULTA Beauty Collection",
+  "product": "Mini Moods Eye Shadow Palette",
+  "shade": "Soft Romance",
+  "hex": "#C99AA6",
+  "hexSource": "description",
+  "price": 14.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 라이트",
+   "여름 뮤트"
+  ],
+  "typeReason": "page: \"Romantic mauves, soft pastel pinks & pops of shimmer\"",
+  "tags": [
+   "budget",
+   "mauve",
+   "pastel"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/mini-moods-eye-shadow-palette-pimprod2046767?sku=2609037",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$14.00 · Color: Soft Romance \"Romantic mauves, soft pastel pinks\"",
+  "verified": true
+ },
+ {
+  "id": "colourpop_peachjelly",
+  "brand": "ColourPop",
+  "product": "Peach Jelly Eyeshadow Palette",
+  "shade": "Peach Jelly",
+  "hex": "#F0A07A",
+  "hexSource": "description",
+  "price": 14.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "봄 브라이트",
+   "봄 라이트"
+  ],
+  "typeReason": "page: \"9 monochromatic warm peaches and sparkling neutrals\"",
+  "tags": [
+   "peach",
+   "warm"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/peach-jelly-eyeshadow-palette-pimprod2059189?sku=2656799",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "regularly $14.00 (sale $9.80 on 2026-12-17) · \"Just Peachy: True warm peach (Matte)\"",
+  "verified": true
+ },
+ {
+  "id": "lagirl_nudes_warm",
+  "brand": "L.A. Girl",
+  "product": "Nudes Eyeshadow Palette",
+  "shade": "Warm Nudes",
+  "hex": "#A06A4B",
+  "hexSource": "description",
+  "price": 10.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "가을 뮤트",
+   "가을 딥"
+  ],
+  "typeReason": "page: \"matte soft-browns, peachy transition shades, deep browns, and shimmery champagne, chocolate, and coppers\"",
+  "tags": [
+   "budget",
+   "warm",
+   "brown"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/nudes-eyeshadow-palette-pimprod2043732?sku=2619164",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$10.00 · Color: Warm · \"A warm eyeshadow palette featuring matte soft-browns, peachy transition shades\"",
+  "verified": true
+ },
+ {
+  "id": "lagirl_nudes_cool",
+  "brand": "L.A. Girl",
+  "product": "Nudes Eyeshadow Palette",
+  "shade": "Cool Nudes",
+  "hex": "#8E7B72",
+  "hexSource": "description",
+  "price": 10.0,
+  "category": "eyeshadow",
+  "colorTypes": [
+   "여름 뮤트",
+   "겨울 딥"
+  ],
+  "typeReason": "page: \"cool-toned eyeshadow palette … neutral browns, taupes, and sparkly finishes\"",
+  "tags": [
+   "budget",
+   "cool",
+   "taupe"
+  ],
+  "retailer": "Ulta",
+  "purchaseLink": "https://www.ulta.com/p/nudes-eyeshadow-palette-pimprod2043732?sku=2619165",
+  "finish": null,
+  "skinTypes": [],
+  "skinClaimQuote": null,
+  "checkedAt": "2026-12-17",
+  "pageEvidence": "$10.00 · Color: Cool · \"A versatile, cool-toned eyeshadow palette\"",
+  "verified": true
+ }
+]

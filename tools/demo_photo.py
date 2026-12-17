@@ -55,12 +55,27 @@ PROMPTS = {
         "navy, lavender, rose and plum, laid on a natural cream linen tablecloth, soft warm window daylight, gentle "
         "shadows, shallow depth of field. No text, no hands, no logos."
     ),
+    # PDF 리포트용 천(2026-12-17): 흰 천을 찍고 사람마다 팔레트 색으로 다시 칠한다(lib/pdf/fabric).
+    "fabric_drape": (
+        "Photorealistic close-up photograph of a plain bright white matte cotton sateen cloth draped in soft "
+        "flowing diagonal folds, the cloth fills the entire frame edge to edge, no background visible, soft "
+        "directional window daylight from the upper left with gentle shadows in the folds. No text, no hands, "
+        "no pattern, no logos."
+    ),
+    "fabric_chip": (
+        "Photorealistic overhead product photo of one single square plain white cotton fabric swatch with "
+        "pinked zigzag edges, lying flat with a very slight natural ripple, centered with wide empty margins, on a "
+        "plain seamless medium taupe grey paper backdrop that is clearly darker than the cloth, soft even "
+        "daylight, subtle woven texture visible. No text, no hands, no other objects."
+    ),
 }
+
+RATIO = {"swatch": "16:9", "fabric_chip": "1:1"}
 
 if __name__ == "__main__":
     key = sys.argv[1] if len(sys.argv) > 1 else "hero"
     tag = sys.argv[2] if len(sys.argv) > 2 else "a"
-    ratio = "16:9" if key == "swatch" else "9:16"
+    ratio = RATIO.get(key, "9:16")
     outs = [str(OUT / f"{key}_{tag}{i}.png") for i in (1, 2)]
     n = G.generate_stills(PROMPTS[key], ratio, "Quality 2.0", "×2", outs)
     for o in outs[:n]:

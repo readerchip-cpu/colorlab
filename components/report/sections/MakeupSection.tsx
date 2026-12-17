@@ -2,7 +2,7 @@
 
 import { SectionHeader } from '@/components/report/components/SectionHeader';
 import type { ReportData } from '@/types/report';
-import type { CosmeticProduct } from '@/lib/data/cosmetics';
+import { productFitLine, type CosmeticProduct } from '@/lib/data/cosmetics';
 
 interface SectionProps {
   data: ReportData;
@@ -116,6 +116,7 @@ function MakeupCategory({
                 {item.brand} {item.product}
               </p>
               <p className="text-sm text-fog">{item.shade}</p>
+              {productFitLine(item) && <p className="text-xs font-medium text-ink">{productFitLine(item)}</p>}
               {item.shadeRange && (
                 <p className="text-xs text-fog">Shade range: {item.shadeRange}. Pick the depth that matches your skin.</p>
               )}
