@@ -7,10 +7,10 @@
 ──────────────────────────────────────────────────────────── */
 :root {
   /* 2026-12-17 개편: 화면은 흑백, 색은 천에서만 나온다 */
-  --brand: #000000;
-  --brand-light: #F5F5F5;
-  --background: #ffffff;
-  --foreground: #000000;
+  --brand: #2A1F1A;
+  --brand-light: #ECE3D8;
+  --background: #F5EFE7;
+  --foreground: #2A1F1A;
 }
 
 /* ────────────────────────────────────────────────────────────
@@ -30,7 +30,7 @@ body {
   color: var(--foreground);
   background: var(--background);
   /* 영문은 Familjen Grotesk, 한글은 Noto Sans KR (layout.tsx 에서 CSS 변수로 주입) */
-  font-family: var(--font-grotesk), var(--font-noto), 'Apple SD Gothic Neo', Pretendard,
+  font-family: var(--font-sans), var(--font-noto), 'Apple SD Gothic Neo', Pretendard,
     -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

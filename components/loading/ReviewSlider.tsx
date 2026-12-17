@@ -33,7 +33,7 @@ export default function ReviewSlider() {
           opacity: visible ? 1 : 0,
           transition: `opacity ${FADE_MS}ms ease-in-out`,
         }}
-        className="border-y border-line py-5 dark:border-neutral-800"
+        className="border-y border-line py-5"
       >
         {/* 별점 */}
         <div className="mb-3 flex gap-0.5">
@@ -52,12 +52,12 @@ export default function ReviewSlider() {
         </div>
 
         {/* 리뷰 텍스트 */}
-        <p className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+        <p className="text-sm leading-relaxed text-gray-700">
           &ldquo;{review.text}&rdquo;
         </p>
 
         {/* 작성자 */}
-        <p className="mt-3 text-xs font-semibold text-gray-400 dark:text-gray-500">
+        <p className="mt-3 text-xs font-semibold text-gray-400">
           {review.name} · {REVIEW_LABEL}
         </p>
       </div>
@@ -69,8 +69,8 @@ export default function ReviewSlider() {
             key={i}
             className={`h-1 rounded-full transition-all duration-300 ${
               i === currentIdx
-                ? 'w-4 bg-black dark:bg-white'
-                : 'w-1.5 bg-gray-200 dark:bg-gray-700'
+                ? 'w-4 bg-ink'
+                : 'w-1.5 bg-gray-200'
             }`}
           />
         ))}

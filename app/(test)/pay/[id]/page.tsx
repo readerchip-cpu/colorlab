@@ -56,23 +56,23 @@ export default async function PayPage({ params, searchParams }: Props) {
   const failError = searchParams.error;
 
   return (
-    <main className="min-h-screen bg-white pb-16 text-black dark:bg-black dark:text-white">
+    <main className="min-h-screen bg-cream pb-16 text-ink">
       <MetaPixelEvent event="InitiateCheckout" />
       <div className="mx-auto max-w-lg px-5">
 
         <div className="flex items-center justify-between py-4">
-          <Link href="/" className="text-xl font-semibold tracking-tight">ColorLab</Link>
-          <Link href={`/result/${params.id}`} className="text-[15px] text-fog underline-offset-4 hover:underline dark:text-neutral-400">
+          <Link href="/" className="font-serif text-[1.6rem] leading-none">ColorLab</Link>
+          <Link href={`/result/${params.id}`} className="text-[15px] text-fog underline-offset-4 hover:underline">
             Back to my result
           </Link>
         </div>
 
-        <h1 className="mt-4 text-[2.25rem] font-bold leading-[1.05] tracking-[-0.02em]">Get your full report</h1>
-        <p className="mt-2 text-[17px] text-fog dark:text-neutral-400">Tailored to your {displayName} result.</p>
+        <h1 className="mt-4 text-[2.25rem] font-serif font-normal leading-[1.05]">Get your full report</h1>
+        <p className="mt-2 text-[17px] text-fog">Tailored to your {displayName} result.</p>
 
         {/* 결제 실패 알림 (failUrl에서 리다이렉트 시) */}
         {failError && (
-          <div className="mt-6 rounded-lg border border-red-300 px-4 py-3.5 text-[15px] text-red-700 dark:text-red-400">
+          <div className="mt-6 rounded-lg border border-red-300 px-4 py-3.5 text-[15px] text-red-700">
             {failError === 'USER_CANCEL'
               ? 'Payment was canceled. Please try again.'
               : failError === 'amount_mismatch'
@@ -86,8 +86,8 @@ export default async function PayPage({ params, searchParams }: Props) {
         )}
 
         {/* 주문 요약 */}
-        <section className="mt-8 border-y border-line dark:border-neutral-800">
-          <ul className="divide-y divide-line text-[15px] dark:divide-neutral-800">
+        <section className="mt-8 border-y border-line">
+          <ul className="divide-y divide-line text-[15px]">
             {[
               'Your type re-checked from your photo',
               'Your photo on your best and worst colors',
@@ -103,8 +103,8 @@ export default async function PayPage({ params, searchParams }: Props) {
         <div className="flex items-baseline justify-between py-5">
           <span className="text-[17px] font-semibold">Total</span>
           <span>
-            <span className="text-2xl font-bold">${PRICE_USD}</span>
-            <span className="ml-2 text-[15px] text-fog dark:text-neutral-400">USD, one time</span>
+            <span className="font-serif text-[2rem]">${PRICE_USD}</span>
+            <span className="ml-2 text-[15px] text-fog">USD, one time</span>
           </span>
         </div>
 
@@ -117,16 +117,16 @@ export default async function PayPage({ params, searchParams }: Props) {
 
         {/* PayPal */}
         <section className="mt-2">
-          <p className="mb-4 text-[15px] text-fog dark:text-neutral-400">
+          <p className="mb-4 text-[15px] text-fog">
             Pay with PayPal, or with a debit or credit card. No PayPal account needed.
           </p>
           <PaypalButton sessionId={params.id} />
-          <p className="mt-3 text-sm text-fog dark:text-neutral-400">Payments are processed securely by PayPal.</p>
+          <p className="mt-3 text-sm text-fog">Payments are processed securely by PayPal.</p>
         </section>
 
         {/* 다음 단계 — 결제 뒤 순서 */}
-        <section className="mt-10 border-t border-line pt-8 dark:border-neutral-800">
-          <h2 className="text-[1.375rem] font-bold">After you pay</h2>
+        <section className="mt-10 border-t border-line pt-8">
+          <h2 className="text-[1.375rem] font-serif font-normal">After you pay</h2>
           <ol className="mt-4 space-y-3 text-[15px]">
             {[
               'Take a selfie on the next screen. Light makeup is fine.',
@@ -139,12 +139,12 @@ export default async function PayPage({ params, searchParams }: Props) {
               </li>
             ))}
           </ol>
-          <p className="mt-4 text-sm text-fog dark:text-neutral-400">
+          <p className="mt-4 text-sm text-fog">
             Nobody on our team opens your photo, and we never save it.
           </p>
         </section>
 
-        <dl className="mt-10 space-y-3 border-t border-line pt-8 text-sm dark:border-neutral-800">
+        <dl className="mt-10 space-y-3 border-t border-line pt-8 text-sm">
           {[
             ['Access', 'View online and download the PDF right away. Downloads stay available for 3 months'],
             ['Email', 'We email the PDF to the address on your PayPal payment'],
@@ -153,7 +153,7 @@ export default async function PayPage({ params, searchParams }: Props) {
           ].map(([k, v]) => (
             <div key={k} className="grid grid-cols-[5rem_1fr] gap-x-3">
               <dt className="font-semibold">{k}</dt>
-              <dd className="text-fog dark:text-neutral-400">{v}</dd>
+              <dd className="text-fog">{v}</dd>
             </div>
           ))}
         </dl>

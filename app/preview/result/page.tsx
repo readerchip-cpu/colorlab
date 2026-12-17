@@ -17,18 +17,18 @@ export default function PreviewResultPage() {
   const aiDescription = TYPE_DESCRIPTION[colorType];
 
   return (
-    <main className="min-h-screen bg-white pb-28 dark:bg-gray-900">
+    <main className="min-h-screen bg-cream pb-28">
       {/* ── 1. 헤더 ── */}
       <header
-        className={`bg-gradient-to-b ${gradient} to-white px-5 pb-12 pt-14 text-center dark:bg-gray-900 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900`}
+        className={`bg-gradient-to-b ${gradient} to-white px-5 pb-12 pt-14 text-center`}
       >
-        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400">
           컬러랩이 분석한 당신의 퍼스널컬러
         </p>
-        <h1 className="mb-3 text-5xl font-black tracking-tight text-gray-900 dark:text-gray-100">
+        <h1 className="mb-3 text-5xl font-black tracking-tight text-gray-900 font-serif">
           {colorType}
         </h1>
-        <p className="mb-5 text-sm font-medium text-gray-500 dark:text-gray-400">{displayName}</p>
+        <p className="mb-5 text-sm font-medium text-gray-500">{displayName}</p>
         <span
           className={`inline-block rounded-full px-5 py-1.5 text-sm font-bold ${
             tone === '웜톤'
@@ -45,11 +45,11 @@ export default function PreviewResultPage() {
 
       {/* ── 3. AI 서사형 설명 ── */}
       <section className="mx-auto max-w-xl px-5 py-10">
-        <div className="mb-10 border-t border-gray-100 dark:border-gray-700" />
-        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-gray-500">
+        <div className="mb-10 border-t border-gray-100" />
+        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400">
           AI 분석
         </p>
-        <p className="font-serif text-[17px] leading-[2] tracking-wide text-gray-700 dark:text-gray-300">
+        <p className="font-serif text-[17px] leading-[2] tracking-wide text-gray-700">
           {aiDescription}
         </p>
       </section>
@@ -139,7 +139,7 @@ export default function PreviewResultPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/10 backdrop-blur-sm"
+                className="relative overflow-hidden rounded-2xl border border-white/20 bg-cream/10 backdrop-blur-sm"
               >
                 <div className="select-none px-4 py-4">
                   <p className="mb-1.5 text-xs font-bold text-white">{item.title}</p>
@@ -171,7 +171,7 @@ export default function PreviewResultPage() {
 
       {/* ── 7. 가격 카드 ── */}
       <section className="mx-auto max-w-xl px-5 py-2 pb-6">
-        <div className="overflow-hidden rounded-3xl border border-violet-100 bg-gradient-to-b from-violet-50 to-white dark:border-violet-800 dark:bg-gray-800 dark:from-gray-800 dark:to-gray-800">
+        <div className="overflow-hidden rounded-3xl border border-violet-100 bg-gradient-to-b from-violet-50 to-white">
           <div className="bg-[#7C3AED] px-4 py-2.5 text-center">
             <p className="text-xs font-semibold text-white">오늘 진단받은 내 결과, 24시간만 유지돼요</p>
           </div>
@@ -188,7 +188,7 @@ export default function PreviewResultPage() {
                 '시즌별 스타일링',
                 '맞춤 조언',
               ].map((item) => (
-                <li key={item} className="flex items-center gap-2.5 text-sm text-gray-700 dark:text-gray-300">
+                <li key={item} className="flex items-center gap-2.5 text-sm text-gray-700">
                   <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-violet-100 text-[11px] font-bold text-violet-600">
                     ✓
                   </span>
@@ -208,7 +208,7 @@ export default function PreviewResultPage() {
       </section>
 
       {/* ── 하단 고정 CTA 버튼 ── */}
-      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-gray-100 bg-white/95 px-5 pb-8 pt-3 backdrop-blur-sm dark:border-gray-700 dark:bg-gray-900/95">
+      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-gray-100 bg-cream/95 px-5 pb-8 pt-3 backdrop-blur-sm">
         <Link
           href={`/upload/${SAMPLE_ID}`}
           className="mx-auto block max-w-xl rounded-2xl bg-[#7C3AED] py-4 text-center text-lg md:text-base font-bold text-white shadow-lg shadow-violet-200 transition-opacity hover:opacity-90"

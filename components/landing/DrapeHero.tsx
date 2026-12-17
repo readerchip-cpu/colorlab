@@ -1,6 +1,6 @@
 'use client';
 
-// 랜딩 첫 화면: 같은 얼굴 아래 천만 바뀐다. 사진은 tools/drape_recolor.py 가 만든 것(얼굴 픽셀은 전부 같다).
+// 랜딩 첫 화면(2026-12-17 화보 톤): 같은 얼굴 아래 천만 바뀐다. 모델은 Grok 생성(미국 한국관심층 최대 집단에 맞춰 백인 여성). 사진은 tools/drape_recolor.py 가 만든 것(얼굴 픽셀은 전부 같다).
 // 움직임은 이것 하나 — 자동 전환은 사용자가 색을 누르거나 '움직임 줄이기'면 멈춘다.
 import { useEffect, useState } from 'react';
 
@@ -46,7 +46,7 @@ export default function DrapeHero() {
 
   return (
     <div>
-      <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#8f8f8f]">
+      <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#8a8079]">
         {/* 모든 사진을 미리 받아 두고, 직전 사진 위에 새 사진을 아래에서 위로 펼친다 */}
         {DRAPES.map((x, i) => (
           // eslint-disable-next-line @next/next/no-img-element
@@ -64,26 +64,26 @@ export default function DrapeHero() {
             }`}
           />
         ))}
-        <p className="absolute bottom-3 left-4 z-30 text-xs text-white/85">Demo image</p>
+        <p className="absolute bottom-3 left-4 z-30 text-xs text-white/85">Demo image, AI-generated model</p>
       </div>
 
       <div className="mt-4 flex items-baseline justify-between px-5">
-        <p className="text-sm text-black dark:text-white" aria-live="polite">
-          <span className="font-semibold">{d.name}</span>
-          <span className="text-[#6B6B6B] dark:text-neutral-400">, a {d.season} color</span>
+        <p className="text-sm text-ink" aria-live="polite">
+          <span className="font-serif text-lg italic">{d.name}</span>
+          <span className="text-fog">, a {d.season} color</span>
         </p>
         {auto && (
           <button
             type="button"
             onClick={() => setAuto(false)}
-            className="icon-btn text-xs text-[#6B6B6B] underline underline-offset-4 dark:text-neutral-400"
+            className="icon-btn text-xs text-fog underline underline-offset-4"
           >
             Pause
           </button>
         )}
       </div>
 
-      <div className="mt-3 flex gap-1.5 px-5" role="radiogroup" aria-label="Try a drape color">
+      <div className="mt-3 flex justify-between px-5" role="radiogroup" aria-label="Try a drape color">
         {DRAPES.map((x, i) => (
           <button
             key={x.file}
@@ -92,8 +92,8 @@ export default function DrapeHero() {
             aria-checked={i === active}
             aria-label={x.name}
             onClick={() => pick(i)}
-            className={`fabric h-14 flex-1 rounded-[3px] transition-transform duration-200 ${
-              i === active ? '-translate-y-1.5 ring-2 ring-black ring-offset-2 dark:ring-white dark:ring-offset-black' : ''
+            className={`fabric h-11 w-11 rounded-full transition-transform duration-200 ${
+              i === active ? 'scale-110 ring-1 ring-ink ring-offset-[3px] ring-offset-cream' : ''
             }`}
             style={{ backgroundColor: x.hex }}
           />

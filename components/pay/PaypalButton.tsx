@@ -116,7 +116,7 @@ export default function PaypalButton({ sessionId }: Props) {
 
   if (status === 'processing') {
     return (
-      <div className="flex items-center justify-center gap-3 py-6 text-sm text-gray-500 dark:text-gray-400">
+      <div className="flex items-center justify-center gap-3 py-6 text-sm text-gray-500">
         <span className="h-4 w-4 animate-spin rounded-full border-2 border-gray-200 border-t-black" />
         Confirming your payment...
       </div>
@@ -126,13 +126,13 @@ export default function PaypalButton({ sessionId }: Props) {
   return (
     <div>
       {status === 'loading' && (
-        <div className="py-4 text-center text-sm text-gray-400 dark:text-gray-500">
+        <div className="py-4 text-center text-sm text-gray-400">
           Loading PayPal...
         </div>
       )}
       <div ref={containerRef} />
       {error && (
-        <div className="mt-3 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-500 dark:bg-red-900/20 dark:text-red-400">
+        <div className="mt-3 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-500">
           {error}
         </div>
       )}

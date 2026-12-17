@@ -15,18 +15,17 @@ export default function GlobalError({ error, reset }: Props) {
   }, [error]);
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-white px-5 text-center">
-      <div className="mb-6 text-5xl">😵</div>
-      <h1 className="mb-2 text-xl font-black text-gray-900">
+    <main className="flex min-h-screen flex-col items-center justify-center bg-cream px-5 text-center text-ink">
+      <h1 className="mb-2 font-serif text-[2.2rem] leading-tight">
         Something went wrong
       </h1>
-      <p className="mb-8 text-sm leading-relaxed text-gray-500">
+      <p className="mb-8 text-[15px] leading-relaxed text-fog">
         Please try again in a moment.
         <br />
         If it keeps happening, email us at{' '}
         <a
           href="mailto:kumokiri@naver.com"
-          className="text-[#7C3AED] hover:underline"
+          className="text-ink underline underline-offset-4"
         >
           kumokiri@naver.com
         </a>
@@ -43,13 +42,13 @@ export default function GlobalError({ error, reset }: Props) {
       <div className="flex gap-3">
         <button
           onClick={reset}
-          className="rounded-xl bg-[#7C3AED] px-6 py-3 text-sm font-bold text-white transition-opacity hover:opacity-90"
+          className="rounded-full bg-ink px-6 py-3 text-sm font-medium text-cream transition-colors hover:bg-ink/90"
         >
           Try again
         </button>
         <Link
           href="/"
-          className="rounded-xl border-2 border-gray-100 px-6 py-3 text-sm font-medium text-gray-600 transition-colors hover:border-gray-200"
+          className="rounded-full border border-edge px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-fog"
         >
           Home
         </Link>

@@ -17,9 +17,9 @@ export default function ColorPalette({ palette, blurHex = false }: Props) {
       <div className="flex">
         {palette.map((swatch) => (
           <div key={swatch.hex} className="flex-1 px-3 pt-2">
-            <p className="text-sm font-semibold text-black dark:text-white">{swatch.name}</p>
+            <p className="text-sm font-semibold text-ink">{swatch.name}</p>
             <p
-              className="font-mono text-xs text-fog dark:text-neutral-400"
+              className="font-mono text-xs text-fog"
               style={blurHex ? { filter: 'blur(3px)', userSelect: 'none' } : undefined}
             >
               {swatch.hex}

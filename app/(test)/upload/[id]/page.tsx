@@ -42,28 +42,28 @@ export default async function UploadPage({ params, searchParams }: Props) {
   }
 
   return (
-    <main className="min-h-screen bg-white pb-16 text-black dark:bg-black dark:text-white">
+    <main className="min-h-screen bg-cream pb-16 text-ink">
       {!retake && <MetaPixelEvent event="Purchase" />}
       <div className="mx-auto max-w-lg px-5">
 
         <div className="flex items-center justify-between py-4">
-          <Link href="/" className="text-xl font-semibold tracking-tight">ColorLab</Link>
-          <Link href={`/result/${params.id}`} className="text-[15px] text-fog underline-offset-4 hover:underline dark:text-neutral-400">
+          <Link href="/" className="font-serif text-[1.6rem] leading-none">ColorLab</Link>
+          <Link href={`/result/${params.id}`} className="text-[15px] text-fog underline-offset-4 hover:underline">
             Back
           </Link>
         </div>
 
-        <h1 className="mt-4 text-[2.25rem] font-bold leading-[1.05] tracking-[-0.02em]">
+        <h1 className="mt-4 text-[2.25rem] font-serif font-normal leading-[1.05]">
           {retake ? 'Retake your selfie' : 'Add your selfie'}
         </h1>
-        <p className="mt-2 text-[17px] leading-relaxed text-fog dark:text-neutral-400">
+        <p className="mt-2 text-[17px] leading-relaxed text-fog">
           The AI reads your skin tone and undertone from it. Natural makeup is fine; a bold lip or eye color can skew
           the result.
         </p>
 
         {/* 좋은 사진 예시 — 시연 사진 */}
         <section className="mt-8 grid grid-cols-[7.5rem_1fr] gap-4">
-          <div className="relative aspect-[3/4] overflow-hidden bg-[#8f8f8f]">
+          <div className="relative aspect-[3/4] overflow-hidden bg-[#8a8079]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/demo/drape-white.webp"
@@ -74,13 +74,13 @@ export default async function UploadPage({ params, searchParams }: Props) {
           </div>
           <div className="text-[15px]">
             <p className="font-semibold">What works</p>
-            <ul className="mt-1 space-y-0.5 text-fog dark:text-neutral-400">
+            <ul className="mt-1 space-y-0.5 text-fog">
               <li>Facing the camera</li>
               <li>Daylight from a window</li>
               <li>Hair off your face</li>
             </ul>
             <p className="mt-3 font-semibold">What doesn’t</p>
-            <ul className="mt-1 space-y-0.5 text-fog dark:text-neutral-400">
+            <ul className="mt-1 space-y-0.5 text-fog">
               <li>Yellow room light or backlight</li>
               <li>Side views</li>
               <li>Sunglasses or a mask</li>
@@ -88,7 +88,7 @@ export default async function UploadPage({ params, searchParams }: Props) {
           </div>
         </section>
 
-        <p className="mt-6 border-t border-line pt-4 text-sm text-fog dark:border-neutral-800 dark:text-neutral-400">
+        <p className="mt-6 border-t border-line pt-4 text-sm text-fog">
           Nobody on our team opens your photo, and we never save it.{' '}
           <Link href="/privacy#photos" className="underline underline-offset-4">Photo policy</Link>
         </p>
