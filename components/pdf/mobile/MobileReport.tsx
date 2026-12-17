@@ -5,7 +5,7 @@ import { Document, Page, View, Text, Image, Link, StyleSheet } from '@react-pdf/
 import type { Style } from '@react-pdf/types';
 import type { ReactNode } from 'react';
 import type { ReportData } from '@/types/report';
-import { productFitLine, type CosmeticProduct } from '@/lib/data/cosmetics';
+import { productSkinBadge, productFinish, type CosmeticProduct } from '@/lib/data/cosmetics';
 import { TYPE_EN } from '@/lib/colorData';
 import type { PersonalColorType } from '@/types';
 import { hairHex } from '@/lib/pdf/typeExtra';
@@ -306,6 +306,27 @@ function Combos({ data, fabric }: Ctx) {
 }
 
 // ── 메이크업 ─────────────────────────────────────────────
+/** 피부 타입 배지 + 마무리감. 한쪽 피부용은 진한 알약, 모든 피부·민감은 테두리 알약 */
+function SkinBadge({ p }: { p: CosmeticProduct }) {
+  const badge = productSkinBadge(p);
+  const finish = productFinish(p);
+  if (!badge && !finish) return null;
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 5 }}>
+      {badge ? (
+        <View style={{
+          borderRadius: 9, paddingHorizontal: 7, paddingVertical: 2.5,
+          backgroundColor: badge.strong ? INK : 'transparent',
+          borderWidth: badge.strong ? 0 : 0.7, borderColor: '#CDBFAF', borderStyle: 'solid',
+        }}>
+          <Text style={{ fontSize: 9, fontWeight: 600, color: badge.strong ? CREAM : INK }}>{badge.label}</Text>
+        </View>
+      ) : null}
+      {finish ? <Text style={{ fontSize: 9.5, color: FOG }}>{finish}</Text> : null}
+    </View>
+  );
+}
+
 function Product({ p, fabric }: { p: CosmeticProduct; fabric: FabricImages }) {
   return (
     <View wrap={false} style={{ flexDirection: 'row', paddingVertical: 12, borderTopWidth: 0.6, borderTopColor: LINE, borderTopStyle: 'solid' }}>
@@ -314,7 +335,7 @@ function Product({ p, fabric }: { p: CosmeticProduct; fabric: FabricImages }) {
         <Text style={S.small}>{p.brand}</Text>
         <Text style={{ fontSize: 13, fontWeight: 600, lineHeight: 1.3 }}>{p.product}</Text>
         <Text style={{ fontSize: 11, color: '#3B302A', marginTop: 1 }}>{p.shade}</Text>
-        {productFitLine(p) ? <Text style={{ fontSize: 10, fontWeight: 600, marginTop: 3 }}>{productFitLine(p)}</Text> : null}
+        <SkinBadge p={p} />
         {p.shadeRange ? <Text style={[S.small, { marginTop: 3 }]}>Shade range: {p.shadeRange}. Pick your own depth.</Text> : null}
         {p.purchaseLink ? (
           <Link src={p.purchaseLink} style={{ fontSize: 10, color: INK, marginTop: 4 }}>Shop at {p.retailer ?? 'store'}</Link>
@@ -501,7 +522,7 @@ export default function MobileReport({ data, sessionId, date, fabric }: { data: 
       <ProductPage kicker="Lips" title="Lip colors for you" groups={[['Lips', m.lipstick]]} fabric={fabric} note={buyNote} />
       <ProductPage kicker="Cheeks and eyes" title="Blush and eyeshadow" groups={[['Blush', m.blusher], ['Eyeshadow', m.eyeshadow]]} fabric={fabric} />
       <ProductPage kicker="Base" title="Foundation and cushion" groups={[['Base', m.foundation]]} fabric={fabric}
-        note="The shade shown is an undertone example. Match the depth to your own skin, ideally in daylight." />
+        note="The dark labels show which skin a product is made for, as the brand describes it. The shade shown is an undertone example: match the depth to your own skin, ideally in daylight." />
       <HairFashion {...c} />
       <Seasons {...c} />
       <Closing {...c} />

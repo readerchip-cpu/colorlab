@@ -190,8 +190,8 @@ export const cosmeticDatabase: CosmeticProduct[] = [
   { id: 'loreal_truematch_neutral', brand: 'L’Oréal Paris', product: 'True Match Super-Blendable Foundation', shade: 'N (neutral) shades, e.g. N6 Neutral Medium', hex: '#C39470', price: 13.99, category: 'foundation', colorTypes: ['여름 뮤트', '가을 뮤트', '봄 라이트', '여름 라이트'], tags: ['budget', 'wide shade range', 'neutral undertone'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/true-match-super-blendable-foundation-pimprod2034733?sku=2602400', shadeRange: 'C0.5 Cool Light to C12 Cool Deep (47 shades on Ulta, C/N/W undertones)', finish: 'natural', hexSource: 'description', verified: true },
   { id: 'loreal_truematch_warm', brand: 'L’Oréal Paris', product: 'True Match Super-Blendable Foundation', shade: 'W (warm) shades, e.g. W9.5 Warm Deep', hex: '#7A4E33', price: 13.99, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트', '가을 딥'], tags: ['budget', 'wide shade range', 'warm undertone', 'deep shades'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/true-match-super-blendable-foundation-pimprod2034733?sku=2602400', shadeRange: 'C0.5 Cool Light to C12 Cool Deep (47 shades on Ulta, C/N/W undertones)', finish: 'natural', hexSource: 'description', verified: true },
   { id: 'mac_studiofix_fluid_neutral', brand: 'MAC', product: 'Studio Fix Fluid SPF15 24HR Matte Foundation + Oil Control', shade: 'e.g. NW58 (neutral, deep)', hex: '#4E3123', price: 39.00, category: 'foundation', colorTypes: ['여름 뮤트', '가을 뮤트', '봄 라이트', '여름 라이트'], tags: ['wide shade range', 'deep shades', 'neutral undertone', 'long-wear'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-pimprod2044825?sku=2622201', shadeRange: 'NC5 to NW65 (67 shades on Ulta)', finish: 'semi-matte', skinTypes: ['sensitive'], hexSource: 'description', verified: true },
-  { id: 'maybelline_fitme_dewy', brand: 'Maybelline', product: 'Fit Me Dewy + Smooth Foundation', shade: 'pick your depth, e.g. Classic Beige', hex: '#D9AE89', price: 11.99, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트', '가을 딥', '여름 라이트', '여름 뮤트', '겨울 브라이트', '겨울 딥'], tags: ['budget', 'dry skin', 'SPF 18', 'undertone not coded', 'limited shades'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/fit-me-dewy-smooth-foundation-xlsImpprod2980151?sku=2225228', shadeRange: 'Light Beige to Java (only 5 shades listed on Ulta now)', finish: 'dewy', skinTypes: ['normal', 'dry', 'sensitive'], hexSource: 'description', verified: true },
-  { id: 'maybelline_fitme_matte', brand: 'Maybelline', product: 'Fit Me Matte + Poreless Liquid Foundation', shade: 'pick your depth, e.g. Natural Beige 220', hex: '#DDB592', price: 11.99, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트', '가을 딥', '여름 라이트', '여름 뮤트', '겨울 브라이트', '겨울 딥'], tags: ['budget', 'oily skin', 'undertone not coded'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/fit-me-matte-poreless-liquid-foundation-xlsImpprod11861007?sku=2282913', shadeRange: 'Fair Porcelain 102 to Espresso 380 (40 shades on Ulta)', finish: 'matte', skinTypes: ['normal', 'oily'], hexSource: 'description', verified: true },
+  { id: 'maybelline_fitme_dewy', brand: 'Maybelline', product: 'Fit Me Dewy + Smooth Foundation', shade: 'Pick your depth, e.g. Classic Beige', hex: '#D9AE89', price: 11.99, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트', '가을 딥', '여름 라이트', '여름 뮤트', '겨울 브라이트', '겨울 딥'], tags: ['budget', 'dry skin', 'SPF 18', 'undertone not coded', 'limited shades'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/fit-me-dewy-smooth-foundation-xlsImpprod2980151?sku=2225228', shadeRange: 'Light Beige to Java (only 5 shades listed on Ulta now)', finish: 'dewy', skinTypes: ['normal', 'dry', 'sensitive'], hexSource: 'description', verified: true },
+  { id: 'maybelline_fitme_matte', brand: 'Maybelline', product: 'Fit Me Matte + Poreless Liquid Foundation', shade: 'Pick your depth, e.g. Natural Beige 220', hex: '#DDB592', price: 11.99, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트', '가을 딥', '여름 라이트', '여름 뮤트', '겨울 브라이트', '겨울 딥'], tags: ['budget', 'oily skin', 'undertone not coded'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/fit-me-matte-poreless-liquid-foundation-xlsImpprod11861007?sku=2282913', shadeRange: 'Fair Porcelain 102 to Espresso 380 (40 shades on Ulta)', finish: 'matte', skinTypes: ['normal', 'oily'], hexSource: 'description', verified: true },
   { id: 'nars_lightreflecting_neutral', brand: 'NARS', product: 'Light Reflecting Advanced Skincare Foundation', shade: 'e.g. Mont Blanc (L2, neutral)', hex: '#EFD3BC', price: 55.00, category: 'foundation', colorTypes: ['여름 뮤트', '가을 뮤트', '봄 라이트', '여름 라이트'], tags: ['skincare hybrid', 'neutral undertone'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/light-reflecting-advanced-skincare-foundation-pimprod2030141?sku=2591117', shadeRange: 'Siberia to Ambato (46 shades on Ulta)', skinTypes: ['sensitive'], hexSource: 'description', verified: true },
   { id: 'tirtir_red_warm', brand: 'TIRTIR', product: 'Mask Fit Red Cushion', shade: 'W (warm) shades, e.g. 24W Soft Beige', hex: '#E2BB96', price: 25.00, category: 'foundation', colorTypes: ['봄 라이트', '봄 브라이트', '가을 뮤트', '가을 딥'], tags: ['K-beauty', 'cushion', 'wide shade range', 'warm undertone'], retailer: 'Ulta', purchaseLink: 'https://www.ulta.com/p/mask-fit-red-cushion-pimprod2053403?sku=2642691', shadeRange: '10C Shell to 55N Espresso (40 shades on Ulta)', finish: 'semi-matte', skinTypes: ['oily', 'combination'], hexSource: 'description', verified: true },
 ];
@@ -248,13 +248,18 @@ export function validateProductCoverage(): void {
   console.log('✅ 제품 DB 검증 완료');
 }
 
-/** 판매처가 밝힌 마무리감·피부 타입 한 줄(예: "Matte · For oily skin"). 밝힌 게 없으면 빈 문자열 */
-export function productFitLine(p: Pick<CosmeticProduct, 'finish' | 'skinTypes'>): string {
+/** 피부 타입 배지 — 판매처·브랜드가 밝힌 것만(2026-12-17). 한쪽 피부에 맞춘 제품은 strong(진하게) */
+export function productSkinBadge(p: Pick<CosmeticProduct, 'skinTypes' | 'category'>): { label: string; strong: boolean } | null {
   const skin = p.skinTypes ?? [];
-  const forSkin = skin.length >= 4 ? 'For all skin types'
-    : skin.includes('oily') && !skin.includes('dry') ? 'For oily skin'
-      : skin.includes('dry') && !skin.includes('oily') ? 'For dry skin'
-        : skin.includes('sensitive') ? 'Suits sensitive skin' : '';
-  const finish = p.finish ? p.finish.charAt(0).toUpperCase() + p.finish.slice(1) : '';
-  return [finish, forSkin].filter(Boolean).join(' · ');
+  const what = p.category === 'lipstick' ? 'lips' : 'skin';
+  if (skin.length >= 4) return { label: 'All skin types', strong: false };
+  if (skin.includes('oily') && !skin.includes('dry')) return { label: `Oily ${what}`, strong: true };
+  if (skin.includes('dry') && !skin.includes('oily')) return { label: `Dry ${what}`, strong: true };
+  if (skin.includes('sensitive')) return { label: 'Sensitive skin', strong: false };
+  return null;
+}
+
+/** 판매처가 밝힌 마무리감(Matte·Dewy 등). 없으면 빈 문자열 */
+export function productFinish(p: Pick<CosmeticProduct, 'finish'>): string {
+  return p.finish ? p.finish.charAt(0).toUpperCase() + p.finish.slice(1) : '';
 }

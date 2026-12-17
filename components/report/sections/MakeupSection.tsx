@@ -2,7 +2,7 @@
 
 import { SectionHeader } from '@/components/report/components/SectionHeader';
 import type { ReportData } from '@/types/report';
-import { productFitLine, type CosmeticProduct } from '@/lib/data/cosmetics';
+import { productSkinBadge, productFinish, type CosmeticProduct } from '@/lib/data/cosmetics';
 
 interface SectionProps {
   data: ReportData;
@@ -116,7 +116,16 @@ function MakeupCategory({
                 {item.brand} {item.product}
               </p>
               <p className="text-sm text-fog">{item.shade}</p>
-              {productFitLine(item) && <p className="text-xs font-medium text-ink">{productFitLine(item)}</p>}
+              {(productSkinBadge(item) || productFinish(item)) && (
+                <p className="mt-1 flex items-center gap-2 text-xs">
+                  {productSkinBadge(item) && (
+                    <span className={`rounded-full px-2 py-0.5 font-medium ${productSkinBadge(item)!.strong ? 'bg-ink text-cream' : 'border border-edge text-ink'}`}>
+                      {productSkinBadge(item)!.label}
+                    </span>
+                  )}
+                  {productFinish(item) && <span className="text-fog">{productFinish(item)}</span>}
+                </p>
+              )}
               {item.shadeRange && (
                 <p className="text-xs text-fog">Shade range: {item.shadeRange}. Pick the depth that matches your skin.</p>
               )}
