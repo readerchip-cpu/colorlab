@@ -9,6 +9,7 @@ import { MakeupSection } from './sections/MakeupSection';
 import { HairFashionSection } from './sections/HairFashionSection';
 import { CelebritySection } from './sections/CelebritySection';
 import { ShareButtons } from './ShareButtons';
+import ReviewForm from './ReviewForm';
 import type { ReportData } from '@/types/report';
 
 interface WebReportProps {
@@ -58,7 +59,11 @@ export function WebReport({ data, pdfPageHref, customerName, sessionId }: WebRep
 
           <CelebritySection data={data} customerName={customerName} />
 
-          <div className="mt-12 pb-12">
+          <div className="mt-12">
+            <ReviewForm sessionId={sessionId} />
+          </div>
+
+          <div className="mt-4 pb-12">
             <ShareButtons
               pdfHref={pdfPageHref}
               customerName={customerName}

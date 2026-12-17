@@ -1,8 +1,9 @@
 import { NextResponse } from 'next/server';
 import { generateReportData, type ReportImage } from '@/lib/anthropic/client';
-import { getTestSession, saveReportContent, recordPhotoConsent } from '@/lib/utils/session';
+import { getTestSession, saveReportContent, recordPhotoConsent, parsePaidReport } from '@/lib/utils/session';
 import { getEmailBySessionId } from '@/lib/utils/payment';
 import { sendReport } from '@/lib/email/sendReport';
+import { scheduleReviewRequest } from '@/lib/email/sendReviewRequest';
 import { TYPE_EN } from '@/lib/colorData';
 import { validateProductCoverage } from '@/lib/data/cosmetics';
 import { buildPhotoCheck } from '@/lib/photo/consistency';
@@ -87,13 +88,11 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Photos too large.' }, { status: 413 });
     }
 
-    // 분석 횟수 제한: 첫 분석 1회 + (확신도 낮음일 때) 무료 재촬영 1회
+    // 분석 횟수 제한: 첫 분석 1회 + 본인이 원할 때 무료 재분석 1회
     const prior = session.analysis_count ?? 0;
-    if (session.report_content) {
-      let retakeAvailable = false;
-      try {
-        retakeAvailable = Boolean((JSON.parse(session.report_content) as ReportData).photoCheck?.retakeAvailable);
-      } catch { /* 깨진 리포트는 재분석 불가로 본다 */ }
+    const existing = parsePaidReport<ReportData>(session.report_content);
+    if (existing) {
+      const retakeAvailable = Boolean(existing.photoCheck?.retakeAvailable);
       if (!(isRetake && retakeAvailable && prior <= 1)) {
         return NextResponse.json({ error: 'Report already created' }, { status: 409 });
       }
@@ -156,6 +155,15 @@ export async function POST(request: Request) {
             reportUrl:  `${base}/report/${sessionId}`,
             pdfUrl:     `${base}/api/pdf/${sessionId}`,
           });
+          // 3일 뒤 후기 요청 1통 예약 — 실패해도 리포트에는 영향 없음
+          const reviewEmailId = await scheduleReviewRequest(email, {
+            sessionId,
+            typeName: TYPE_EN[colorType] ?? colorType,
+            customerName,
+          });
+          if (reviewEmailId) {
+            await adminClient.from('test_sessions').update({ review_email_id: reviewEmailId }).eq('id', sessionId);
+          }
         } else {
           console.warn('[Analyze] payments에서 이메일 조회 실패, 발송 스킵');
         }

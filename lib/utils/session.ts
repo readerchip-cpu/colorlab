@@ -86,3 +86,18 @@ export async function saveReportContent(
  *
  * ──────────────────────────────────────────────────────────────
  */
+
+/**
+ * report_content 에는 무료 퀴즈 요약 글(평문)과 유료 리포트(JSON)가 같은 칸에 들어간다.
+ * 유료 리포트인지는 JSON 이고 meta·palette 가 있는지로만 판단한다 — 칸이 비어 있지 않다고 리포트가 있는 게 아니다.
+ * (2026-12-17: 이 구분 없이 「비어 있지 않음」으로 판단해 결제 고객이 업로드↔리포트를 무한 왕복했다)
+ */
+export function parsePaidReport<T extends { meta?: unknown; palette?: unknown }>(content: string | null | undefined): T | null {
+  if (!content) return null;
+  try {
+    const data = JSON.parse(content) as T;
+    return data && typeof data === 'object' && data.meta && data.palette ? data : null;
+  } catch {
+    return null;
+  }
+}

@@ -186,7 +186,7 @@ export default function UploadZone({ sessionId, retake = false, defaultName = ''
     <div>
       {retake && (
         <p className="mb-4 border-l-2 border-ink pl-4 text-[15px] leading-relaxed">
-          Free retake: your first photos didn&apos;t agree with each other, so let&apos;s try again in better light.
+          Free re-analysis: add new photos and we&apos;ll run your report once more. It replaces the first one.
           Daylight from a window, facing it straight on, works best.
         </p>
       )}

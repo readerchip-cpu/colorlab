@@ -38,8 +38,8 @@ export default function RefundPolicyPage() {
             <li>• More than 7 days have passed since payment and you haven&apos;t uploaded a photo</li>
           </ul>
           <p className="mt-3">
-            If you think lighting or your camera threw off the result, use the free retake offered in your report
-            when our photo check rates it as low confidence.
+            If you think lighting or your camera threw off the result, use the free re-analysis in your report: you can
+            run it once more with new photos.
           </p>
         </section>
 

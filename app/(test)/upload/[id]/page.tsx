@@ -1,7 +1,7 @@
 import { notFound, redirect } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { getTestSession } from '@/lib/utils/session';
+import { getTestSession, parsePaidReport } from '@/lib/utils/session';
 import UploadZone from '@/components/upload/UploadZone';
 import MetaPixelEvent from '@/components/MetaPixelEvent';
 import type { ReportData } from '@/types/report';
@@ -30,13 +30,11 @@ export default async function UploadPage({ params, searchParams }: Props) {
   if (!session.is_paid) redirect(`/pay/${params.id}`);
 
   // 리포트가 이미 있으면 업로드 화면을 다시 보여 주지 않는다(재분석 비용 방지).
-  // 예외: 확신도 낮음 → 무료 재촬영 1회(?retake=1)
+  // 예외: 첫 분석 뒤 무료 재분석 1회(?retake=1)
   let retake = false;
-  if (session.report_content) {
-    let retakeAvailable = false;
-    try {
-      retakeAvailable = Boolean((JSON.parse(session.report_content) as ReportData).photoCheck?.retakeAvailable);
-    } catch { /* 깨진 리포트 */ }
+  const existing = parsePaidReport<ReportData>(session.report_content);
+  if (existing) {
+    const retakeAvailable = Boolean(existing.photoCheck?.retakeAvailable);
     if (searchParams.retake === '1' && retakeAvailable && (session.analysis_count ?? 0) <= 1) retake = true;
     else redirect(`/report/${params.id}`);
   }

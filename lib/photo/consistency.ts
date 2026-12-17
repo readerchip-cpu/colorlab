@@ -76,7 +76,7 @@ export function buildPhotoCheck(params: {
     agreement,
     matchesQuiz,
     confidence,
-    // 무료 재촬영은 첫 분석이 「낮음」일 때 한 번만
-    retakeAvailable: confidence === 'low' && priorAnalyses === 0,
+    // 무료 재분석은 첫 분석 뒤 한 번 — 확신도와 관계없이 본인이 원하면(2026-12-17 사용자 결정)
+    retakeAvailable: priorAnalyses === 0,
   };
 }

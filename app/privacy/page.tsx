@@ -95,6 +95,7 @@ export default function PrivacyPage() {
               ['Quiz answers', 'Determining your personal color type; generating the AI report'],
               ['Face photos (1–3)', 'Analyzed and then discarded. Not stored on our servers (see Article 5)'],
               ['Payment details', 'Processed by PayPal. We receive the PayPal order and transaction IDs, the amount and the payer\'s name and email. We never see or store card or bank numbers'],
+              ['Your review (optional)', 'A 1–5 rating, an optional comment, and the name you choose to show. Used to check how well the analysis works; the comment appears on our website only if you tick the box allowing it'],
               ['How you found us', 'The referring site and campaign tags in the link you clicked (for example utm_source), to learn which channels work'],
               ['Device and usage data', 'Pages viewed and basic device information, collected by our hosting provider and by the Meta Pixel (see Article 8)'],
             ]}
@@ -107,6 +108,7 @@ export default function PrivacyPage() {
           <P>③ To process cancellation and refund requests</P>
           <P>④ To measure which ads and posts bring visitors (Article 8)</P>
           <P>⑤ To keep transaction records that Korean law requires of a Korea-registered seller</P>
+          <P>⑥ To send one email about three days after your report, asking whether the result felt right. We send it only once, and not at all if you have already rated your report</P>
         </Section>
 
         <Section number="3" title="Retention Period">
@@ -115,6 +117,7 @@ export default function PrivacyPage() {
               ['Email address · quiz answers · AI report', '1 year from your last visit (or until you ask us to delete it)'],
               ['Payment records (order ID, payment key, amount, email)', '5 years from the payment date, as Korean e-commerce law requires of us'],
               ['Face photo', 'Deleted as soon as the analysis is complete — not retained'],
+              ['Review', 'Until you ask us to remove it. We take a published comment off the website when you ask'],
             ]}
           />
           <P>
@@ -131,7 +134,7 @@ export default function PrivacyPage() {
               ['Anthropic (Claude API)', 'AI analysis of your quiz answers and photos'],
               ['Supabase', 'Database for your quiz answers and report (servers in the United States)'],
               ['Vercel', 'Website hosting'],
-              ['Resend', 'Sending your report email'],
+              ['Resend', 'Sending your report email and the one follow-up email'],
               ['Meta Platforms', 'Ad measurement through the Meta Pixel (Article 8)'],
             ]}
           />

@@ -100,7 +100,7 @@ export default function TermsPage() {
         <Section number="3" title="Payment and Access">
           <P>① The paid report costs {PRICE_LABEL}, charged once through PayPal. There is no subscription and no recurring charge. Your card or bank may add its own foreign-transaction fee.</P>
           <P>② After payment, you can view and download the report linked to your session for at least 3 months from the payment date.</P>
-          <P>③ Each payment covers one analysis for one person and may not be transferred to someone else. If our photo check rates your result as low confidence, you may run one free retake.</P>
+          <P>③ Each payment covers one analysis for one person and may not be transferred to someone else. After your report is created, you may run one free re-analysis with new photos.</P>
           <P>④ If you lose your report link, email us from the address on your PayPal payment and we will resend it.</P>
         </Section>
 

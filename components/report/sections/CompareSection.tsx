@@ -173,13 +173,23 @@ function PhotoCheckCard({ check, sessionId, typeName }: { check: PhotoCheck; ses
           </li>
         ))}
       </ul>
-      {check.confidence === 'low' && check.retakeAvailable && (
-        <Link
-          href={`/upload/${sessionId}?retake=1`}
-          className="mt-3 inline-block rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-cream hover:opacity-90"
-        >
-          Retake in better light (free)
-        </Link>
+      {check.retakeAvailable && (
+        check.confidence === 'low' ? (
+          <Link
+            href={`/upload/${sessionId}?retake=1`}
+            className="mt-3 inline-block rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-cream hover:opacity-90"
+          >
+            Retake in better light (free)
+          </Link>
+        ) : (
+          <p className="mt-3 text-xs text-fog">
+            Not sure it&apos;s right?{' '}
+            <Link href={`/upload/${sessionId}?retake=1`} className="font-semibold text-ink underline underline-offset-2">
+              Run it once more with new photos
+            </Link>{' '}
+            — free, one time.
+          </p>
+        )
       )}
     </div>
   );

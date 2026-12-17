@@ -1,80 +1,124 @@
 'use client';
 
-import { useState } from 'react';
-import { cn } from '@/lib/utils/cn';
+import { useEffect, useState } from 'react';
 
-export default function ReviewForm() {
+interface ReviewFormProps {
+  sessionId: string;
+}
+
+// 리포트 하단 후기. 별점만으로도 저장되고, 글과 게시 동의는 선택.
+// 메일 링크(?rate=N#review)로 들어오면 별점을 미리 골라 둔다.
+export default function ReviewForm({ sessionId }: ReviewFormProps) {
   const [rating, setRating] = useState(0);
-  const [hovered, setHovered] = useState(0);
   const [comment, setComment] = useState('');
-  const [submitted, setSubmitted] = useState(false);
-  const [isLoading, setIsLoading] = useState(false);
+  const [displayName, setDisplayName] = useState('');
+  const [consent, setConsent] = useState(false);
+  const [source, setSource] = useState<'report' | 'email'>('report');
+  const [state, setState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
 
-  const handleSubmit = async () => {
-    if (rating === 0) return;
-    setIsLoading(true);
-    // TODO: POST /api/review when reviews table is added
-    await new Promise((r) => setTimeout(r, 700));
-    setSubmitted(true);
-    setIsLoading(false);
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const r = Number(q.get('rate'));
+    if (r >= 1 && r <= 5) setRating(r);
+    if (q.get('from') === 'email') setSource('email');
+  }, []);
+
+  const submit = async () => {
+    if (!rating) return;
+    setState('sending');
+    try {
+      const res = await fetch('/api/review', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ sessionId, rating, comment, displayName, publishConsent: consent, source }),
+      });
+      setState(res.ok ? 'done' : 'error');
+    } catch {
+      setState('error');
+    }
   };
 
-  if (submitted) {
+  if (state === 'done') {
     return (
-      <div className="py-6 text-center">
-        <p className="mb-2 text-3xl">💜</p>
-        <p className="font-bold text-ink">Thanks for your feedback!</p>
-        <p className="mt-1 text-sm text-fog">It helps us make ColorLab better.</p>
-      </div>
+      <section id="review" className="border-t border-line py-10 text-center">
+        <p className="font-serif text-[1.45rem] text-ink">Thank you.</p>
+        <p className="mt-2 text-sm text-fog">Your answer helps us check how well the analysis works.</p>
+      </section>
     );
   }
 
   return (
-    <div className="space-y-4">
-      <h3 className="font-bold text-ink">How was your ColorLab analysis?</h3>
+    <section id="review" className="border-t border-line py-10">
+      <h2 className="font-serif text-[1.6rem] leading-tight text-ink">Did your result feel right?</h2>
+      <p className="mt-2 text-sm text-fog">Rate it from 1 (not at all) to 5 (spot on). It takes a few seconds.</p>
 
-      {/* 별점 */}
-      <div className="flex gap-1.5">
-        {[1, 2, 3, 4, 5].map((star) => {
-          const filled = star <= (hovered || rating);
-          return (
-            <button
-              key={star}
-              onMouseEnter={() => setHovered(star)}
-              onMouseLeave={() => setHovered(0)}
-              onClick={() => setRating(star)}
-              className="text-3xl transition-transform hover:scale-110 active:scale-95"
-              aria-label={`${star} star${star > 1 ? 's' : ''}`}
-            >
-              {filled ? '⭐' : '☆'}
-            </button>
-          );
-        })}
+      <div className="mt-5 flex gap-2" role="radiogroup" aria-label="Rating">
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button
+            key={n}
+            type="button"
+            role="radio"
+            aria-checked={rating === n}
+            onClick={() => setRating(n)}
+            className={`h-12 w-12 rounded-full border text-base font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink ${
+              n <= rating ? 'border-ink bg-ink text-cream' : 'border-line bg-transparent text-ink hover:border-ink'
+            }`}
+          >
+            {n}
+          </button>
+        ))}
       </div>
 
-      {/* 한줄 후기 (별점 선택 후 표시) */}
       {rating > 0 && (
-        <div className="space-y-3 animate-in fade-in slide-in-from-bottom-2 duration-200">
-          <input
-            type="text"
-            value={comment}
-            onChange={(e) => setComment(e.target.value)}
-            placeholder="Leave a short review (optional)"
-            maxLength={100}
-            className="w-full rounded-md border border-line px-4 py-3 text-sm outline-none transition-colors focus:border-ink"
-          />
-          <p className="text-right text-xs text-fog">{comment.length} / 100</p>
+        <div className="mt-6 space-y-4">
+          <label className="block">
+            <span className="text-sm text-ink">Anything to add? (optional)</span>
+            <textarea
+              value={comment}
+              onChange={(e) => setComment(e.target.value)}
+              maxLength={500}
+              rows={3}
+              placeholder="What matched, what didn't, or how the colors worked once you tried them."
+              className="mt-2 w-full rounded-md border border-line bg-transparent px-4 py-3 text-base outline-none focus:border-ink"
+            />
+          </label>
+
+          {comment.trim() && (
+            <>
+              <label className="flex items-start gap-3 text-sm text-ink">
+                <input
+                  type="checkbox"
+                  checked={consent}
+                  onChange={(e) => setConsent(e.target.checked)}
+                  className="mt-1 h-4 w-4 accent-ink"
+                />
+                <span>ColorLab may show this comment on its website, with the name below (or anonymously).</span>
+              </label>
+              {consent && (
+                <label className="block">
+                  <span className="text-sm text-ink">Name to show (optional, e.g. &ldquo;Emma K.&rdquo;)</span>
+                  <input
+                    value={displayName}
+                    onChange={(e) => setDisplayName(e.target.value)}
+                    maxLength={40}
+                    className="mt-2 w-full rounded-md border border-line bg-transparent px-4 py-3 text-base outline-none focus:border-ink"
+                  />
+                </label>
+              )}
+            </>
+          )}
+
           <button
-            onClick={handleSubmit}
-            disabled={isLoading}
-            className={cn(
-              'w-full rounded-md bg-gray-900 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-80 disabled:opacity-50',
-            )}
+            type="button"
+            onClick={submit}
+            disabled={state === 'sending'}
+            className="w-full rounded-md bg-ink py-3.5 text-sm font-semibold text-cream disabled:opacity-50"
           >
-            {isLoading ? 'Sending...' : 'Submit review'}
+            {state === 'sending' ? 'Sending…' : 'Send'}
           </button>
+          {state === 'error' && <p className="text-sm text-red-700">Couldn&apos;t save it. Please try again.</p>}
         </div>
       )}
-    </div>
+    </section>
   );
 }

@@ -3,12 +3,16 @@
 // 규칙 — 그라데이션·이모지·대문자 라벨·버튼 화살표를 쓰지 않는다. 서울 매장·전문가 대면 진단처럼 읽히는 말은 쓰지 않는다.
 import Link from 'next/link';
 import { REVIEWS, REVIEW_AVERAGE, REVIEW_COUNT, REVIEW_LABEL } from '@/lib/data/reviews';
+import { getPublishedReviews } from '@/lib/data/publishedReviews';
 import BusinessInfo from '@/components/BusinessInfo';
 import DrapeHero from '@/components/landing/DrapeHero';
 import { TYPE_PALETTE, TYPE_EN } from '@/lib/colorData';
 import type { PersonalColorType } from '@/types';
 
 const PRICE_USD = process.env.NEXT_PUBLIC_PRICE_USD ?? '6.99';
+
+// 승인된 고객 후기를 반영하려고 한 시간마다 다시 만든다
+export const revalidate = 3600;
 
 const STEPS = [
   { title: 'Answer 10 questions', desc: 'About your skin, hair, eyes and the colors people compliment you in. Free, about two minutes.' },
@@ -44,7 +48,7 @@ const FAQ = [
   },
   {
     q: 'What if the light in my room is bad?',
-    a: 'Your phone checks each photo for dim, uneven or tinted light before upload. You can add up to 3 photos, and if the result still comes back low confidence, you get one free retake.',
+    a: 'Your phone checks each photo for dim, uneven or tinted light before upload. You can add up to 3 photos. Not sure about your result? Run it once more with new photos, free.',
   },
 ];
 
@@ -76,7 +80,8 @@ function SectionTitle({ title, sub }: { title: string; sub?: string }) {
   );
 }
 
-export default function LandingPage() {
+export default async function LandingPage() {
+  const customerReviews = await getPublishedReviews();
   return (
     <main className="min-h-screen bg-cream text-ink">
       <div className="mx-auto max-w-[480px]">
@@ -184,6 +189,24 @@ export default function LandingPage() {
             </Link>
           </p>
         </section>
+
+        {/* 6a. 후기 — 영어권 고객(게시 동의 + 운영자 확인된 것만, 없으면 이 섹션 자체가 없다) */}
+        {customerReviews.length > 0 && (
+          <section className="border-t border-line px-5 py-14">
+            <SectionTitle title="From ColorLab customers" sub="Shared with their permission." />
+            <div className="mt-9 space-y-9">
+              {customerReviews.map((review) => (
+                <figure key={review.id}>
+                  <blockquote className="font-serif text-[1.15rem] leading-[1.45]">&ldquo;{review.text}&rdquo;</blockquote>
+                  <figcaption className="mt-3 text-sm text-fog">
+                    {review.name}{review.season ? `, ${review.season}` : ''}, {review.date}
+                    {review.incentivized ? ' · Received a free report' : ''}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* 6. 후기 — 한국 당근 후기(출처 표시) */}
         <section className="border-t border-line bg-sand px-5 py-14">
