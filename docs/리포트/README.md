@@ -14,3 +14,4 @@
 | 2026-12-17 | [가상 이용자 테스트(페르소나 20명)](2026-12-17_이용자시뮬레이션.html) — 원자료 `2026-12-17_이용자시뮬레이션/` | https://claude.ai/artifact/5UibeYtjoJEarivUMeKqdd |
 | 2026-12-18 | [4주 홍보 계획과 go/no-go 기준](2026-12-18_홍보계획_go-nogo.html) | https://claude.ai/artifact/6YnR4NtpRgGS2JMJ2vo89s |
 | 2026-12-18 | [크리에이터 후보 1차(TikTok)](2026-12-18_크리에이터_후보_1차.html) | https://claude.ai/artifact/12UJRATd26YXnNytGSTwmS |
+| 2026-12-21 | [0~1주차 실행 자료(모집 글·연락 문구·추적 링크·대본 7편)](2026-12-21_0-1주차_실행자료.html) | https://claude.ai/artifact/MwPwQ9BTXMsEuTgoVNz4LH |
