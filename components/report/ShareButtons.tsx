@@ -21,19 +21,8 @@ export function ShareButtons({ pdfHref, customerName, typeNameKr, accentColor, s
     setIsMobile(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent));
   }, []);
 
-  useEffect(() => {
-    const Kakao = (window as any).Kakao;
-    if (!Kakao) return;
-    if (!Kakao.isInitialized()) {
-      Kakao.init(process.env.NEXT_PUBLIC_KAKAO_KEY);
-    }
-    if (Kakao.Channel) {
-      Kakao.Channel.createAddChannelButton({
-        container: '#kakao-channel-button',
-        channelPublicId: '_yDrxbX',
-      });
-    }
-  }, []);
+  // 카카오 채널 추가 버튼은 영어판에 자리(#kakao-channel-button)가 없다. SDK 가 먼저 로드된 상태로
+  // createAddChannelButton 을 부르면 KakaoError 가 나서 리포트 화면 전체가 오류 화면이 된다(2026-12-22).
 
   const handleKakao = () => {
     const Kakao = (window as any).Kakao;
