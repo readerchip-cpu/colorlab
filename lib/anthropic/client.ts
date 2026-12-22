@@ -662,8 +662,11 @@ Those four arrays must be []. Real products are filled in from our database afte
     throw new Error(`Report JSON missing fields: ${missingFields.join(', ')}`);
   }
 
+  // 타입 키는 AI 가 옮겨 적지 않는다 — "Summer Light"·"Gaeul Deep" 처럼 바꿔 쓴 사례(2026-12-22)
+  data.meta.typeNameKr = colorType;
+
   // 안전장치: AI 생성 제품 무시, DB의 verified 제품만 사용
-  data.makeup.lipstick   = realProducts.lipstick.filter(p => p.verified === true);
+  data.makeup.lipstick  = realProducts.lipstick.filter(p => p.verified === true);
   data.makeup.foundation = realProducts.foundation.filter(p => p.verified === true);
   data.makeup.eyeshadow  = realProducts.eyeshadow.filter(p => p.verified === true);
   data.makeup.blusher    = realProducts.blusher.filter(p => p.verified === true);
