@@ -1,0 +1,81 @@
+{
+ "id": "T11",
+ "persona": {
+  "label": "Hailey, 21, 대학생 겸 파트타이머 (유타주 프로보), ATEEZ 팬",
+  "gender": "여성",
+  "age": 21,
+  "location": "미국 유타주 프로보 (Provo, UT)",
+  "budget": "월 약 $90 용돈 수준. 화장품은 월마트 드럭스토어 위주, 한 번에 $5~10 이내로 사는 편",
+  "kpop_kbeauty": "ATEEZ 팬(ATINY). TWICE·IVE 같은 주요 그룹은 알고 있음. K-뷰티는 틱톡에서 보는 정도이고 직접 사 본 건 거의 없음(Olive Young은 배송비·가격 때문에 부담)",
+  "prior_services": "퍼스널컬러 유료 진단 경험 없음. 틱톡 무료 '컬러 시즌' 퀴즈, 유튜브 draping 영상, Quiz 앱 정도만 해 봄"
+ },
+ "stage1": {
+  "decision": "not_now",
+  "buy_probability_pct": 25,
+  "read_footer": "yes",
+  "read_footer_why": "얼굴 사진을 업로드해야 하고 개인정보에 민감한 편이라 '이 사이트 누가 운영하지?'를 먼저 확인함. 푸터에서 한국 개인사업자(1인), 사업자등록번호, 주소, 이메일, 전화번호가 있는 걸 보고 최소한 유령 사이트는 아니라고 판단. 다만 결제 전에 Photo policy·Refunds 링크도 열어 볼 것 같음. 그래도 한국 개인사업자라 미국에서 문제가 생기면 대응이 어려울 것 같다는 불안은 남음.",
+  "drop_point": "paywall",
+  "reasons_to_buy": [
+   "K-pop 팬이라 '한국식 퍼스널컬러'라는 말 자체가 끌림. 틱톡에서 본 영상이라 호기심이 큼",
+   "무료 퀴즈가 2분이고 이메일·결제 없이 시즌을 먼저 보여 줘서 부담이 없음",
+   "$6.99 한 번, 구독 없음. 오프라인 Korean 진단은 수십 달러라고 들어서 상대적으로 싸게 느껴짐",
+   "립·블러셔를 어떤 톤으로 사야 하는지 알면 월마트에서 실패 구매를 줄일 수 있을 것 같음(화장품 하나 잘못 사면 $6~8 손해)",
+   "사진을 저장하지 않고 Anthropic이 30일 내 삭제·학습 안 함이라고 명시해서 다른 앱보다는 안심됨"
+  ],
+  "hesitations": [
+   "월 $90 중 $6.99는 약 8%. 립스틱 하나 값이라 '무료 결과로 충분하지 않나' 싶음",
+   "내 얼굴 셀카를 한국의 1인 사업자 사이트를 거쳐 AI 회사(Anthropic)에 보내는 게 찜찜함. '저장 안 함'은 사이트가 하는 말일 뿐 확인할 방법이 없음",
+   "AI 추정이라고 사이트가 스스로 말함. 틱톡에서 같은 질문을 해도 시즌이 다르게 나오는 경험이 있어서 믿어도 되나 싶음",
+   "한국 후기가 2개뿐(Karrot, 미국에서는 모르는 앱). 미국 사용자 후기가 없음",
+   "추천 제품이 Olive Young 등 한국 쇼핑몰 위주면 월마트에서 못 사서 쓸모가 줄어들 수 있음",
+   "PayPal이라 카드 정보를 직접 넣진 않아서 괜찮지만, 환불은 사진 업로드 후엔 기술 오류만 가능하다는 점이 걸림"
+  ],
+  "alternatives": [
+   {"name": "무료 퀴즈 결과 + 틱톡/유튜브 draping 영상", "why_used_or_preferred": "돈 안 들고 친구랑 같이 해 볼 수 있음. 무료 결과로 시즌을 알았으니 일단 이걸로 충분히 쓸 수 있을 듯"},
+   {"name": "다른 무료 색 분석 앱/퀴즈", "why_used_or_preferred": "무료인데 사진도 안 올리는 것이 많음. 정확도는 떨어져도 개인정보 부담이 없음"},
+   {"name": "월마트·Target 매장 테스터와 룸메이트 피드백", "why_used_or_preferred": "립·블러셔는 직접 대 보고 사는 편이 확실하고 무료"}
+  ],
+  "what_would_change_mind": [
+   "$6.99가 아니라 $3~4 정도거나 첫 구매 할인",
+   "샘플 PDF를 결제 전에 전체로 볼 수 있고, 미국 사용자 후기가 있음",
+   "'한번 쓰고 사진 즉시 삭제' 같은 더 분명한 사진 처리 설명",
+   "월마트·Target에서 살 수 있는 제품 추천이 확실히 포함된다는 안내",
+   "ATEEZ 멤버나 K-pop 인물과 내 시즌이 같은 점이 미리 보인다면 충동구매 가능성이 올라감"
+  ],
+  "quote_en": "The quiz is free and I'm curious, but I'm not handing my selfie to a random one-person company overseas for $7 when I'm trying to make $90 last a month. Maybe if it goes on sale.",
+  "quote_ko": "퀴즈는 무료고 궁금하긴 한데, 한 달 $90으로 버티는데 해외 1인 업체에 내 셀카를 $7에 넘기고 싶진 않아요. 할인하면 모를까."
+ },
+ "stage2": {
+  "satisfaction_0_10": 6,
+  "liked": [
+   "시즌 이름이 단순히 Summer가 아니라 Light Summer로 세분화되어 있어 '한국식'이라는 느낌이 있음",
+   "컬러 팔레트가 hex 코드와 함께 시각적으로 깔끔하고 휴대폰에서 보기 편함(14페이지, 스크롤하기 좋음)",
+   "'피해야 할 색'과 '그래도 신발/가방은 괜찮다'는 설명이 실용적",
+   "메이크업 설명(핑크·로즈 립, 코랄은 피하기)이 구체적이라 월마트에서 비슷한 색을 고를 때 쓸 수 있음",
+   "제품 링크에 커미션이 없다고 명시한 점이 믿음직함",
+   "사진/PDF 둘 다 받고 3개월 다운로드가 되는 점",
+   "K-pop 인물(Liz, Dahyun)이 나오는 페이지는 재미있고 공유하고 싶어짐"
+  ],
+  "disappointed": [
+   "립·블러셔·섀도 추천이 거의 전부 Olive Young Global이고 가격이 $12~38이라 내 예산 밖. 아이섀도 팔레트 $30~38은 너무 비쌈",
+   "월마트에서 살 수 있는 건 파운데이션(Maybelline)뿐이고 그것도 Ulta 링크. 드럭스토어 가격대 립/블러셔 추천이 없음",
+   "내 시즌의 핵심이 '쿨 핑크'라면 e.l.f.나 NYX, Maybelline 같은 제품 대안도 같이 줬으면 함",
+   "How sure we are가 Medium이라 '확실하지 않다'는 말이 돈 낸 입장에선 약간 아쉬움",
+   "'Hi Ava'처럼 이름이 들어가 있는데 내 이름이 아니라서 샘플이 템플릿 같다는 인상(내 건 내 이름이겠지만)",
+   "시즌 설명이 비슷한 문장 반복이라 AI가 쓴 티가 남"
+  ],
+  "celebs_recognized": ["Cate Blanchett", "Kirsten Dunst", "Dahyun (TWICE)", "Liz (IVE)"],
+  "celebs_unknown": [],
+  "celeb_reaction": "넷 다 아는 사람이라 반가웠음. K-pop 팬이라 TWICE 다현과 IVE 리즈가 나오는 게 제일 재미있고, '내 시즌이 다현이랑 같다'는 건 친구한테 말하기 좋은 포인트. 다만 ATEEZ 멤버는 없어서 아쉬움(남자 시즌 비교는 어차피 어려울 듯). '기사에서 그렇게 분류된 것뿐, 의견'이라는 안내가 있어 과장 같지는 않아서 신뢰가 올라감.",
+  "recommend": "maybe",
+  "nps_0_10": 6,
+  "share_how": "공개 게시는 안 함(사진/개인정보가 신경 쓰임). 룸메이트와 K-pop 팬 친구들에게 문자나 그룹챗으로 '무료 퀴즈 해 봐' 링크를 보내고, 결과 화면 스크린샷 정도를 스토리에 올릴 수는 있음. 유료 PDF 전체는 공유하지 않을 듯.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "Olive Young Global 링크는 가격이 $14~38에 배송비·관세까지 생각하면 거의 안 누름. Maybelline처럼 Ulta 링크는 한번 볼 수 있지만 월마트가 더 싸서 그냥 월마트에서 찾을 것. 립 틴트 하나($14.99 romand)가 호기심으로 사 볼 만한 유일한 수준이고 그것도 세일 때.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "PDF에서 색 톤(로즈, 쿨 핑크, 베리)을 뽑아 월마트/Target/Amazon에서 e.l.f., NYX, Maybelline, ColourPop 같은 드럭스토어 제품 중 비슷한 색을 직접 검색하고 후기를 볼 것. 틱톡에서 'light summer drugstore makeup'도 검색할 듯. 가격은 Walmart 앱으로 비교.",
+  "would_use_free_rerun": "yes",
+  "quote_en": "It's pretty and it feels legit, and I loved seeing Dahyun and Liz in there. But most of the makeup is Olive Young at $15 to $38 and I shop at Walmart, so I'd use the colors and find cheaper versions myself.",
+  "quote_ko": "예쁘고 믿을 만해 보이고 다현이랑 리즈가 나와서 좋았어요. 그런데 화장품이 거의 Olive Young에서 $15~38이고 저는 월마트에서 사니까, 색만 참고해서 더 싼 걸 직접 찾을 것 같아요."
+ }
+}

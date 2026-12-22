@@ -1,0 +1,79 @@
+{
+ "id": "C01",
+ "persona": {
+  "label": "Rachel, K-뷰티 스킨케어 애호가 어카운트 매니저",
+  "gender": "female",
+  "age": 31,
+  "location": "미국 뉴욕 브루클린",
+  "budget": "연봉 약 $85k, $6.99는 부담 없는 충동구매 가격대. 화장품은 한 번에 $15~40 쓰는 편",
+  "kpop_kbeauty": "K-뷰티는 깊이 앎(올리브영 글로벌, 소코글램에서 주문). K-팝은 거의 안 들음",
+  "prior_services": "유료 퍼스널컬러 진단 경험 없음. 틱톡/인스타 영상과 무료 퀴즈 정도만 접함"
+ },
+ "stage1": {
+  "decision": "buy",
+  "buy_probability_pct": 62,
+  "read_footer": "no",
+  "read_footer_why": "랜딩 본문에 사진 정책, 환불 정책 링크, '이 서비스는 AI 추정이라 현장 진단과 다를 수 있다'는 문구까지 이미 있어서 푸터까지 내려갈 이유가 없음. 결제는 PayPal이라 사업자 정보를 확인하지 않아도 불안하지 않음. 다만 사진을 AI 업체로 보내는 게 걸려서 '사진 정책' 링크는 한 번 눌러볼 수도 있음.",
+  "drop_point": "none",
+  "reasons_to_buy": [
+    "$6.99면 커피 한 잔 값이라 틀려도 잃을 게 거의 없음. 대면 진단은 뉴욕에서 대략 $100 단위로 알고 있어서 비교하면 훨씬 쌈",
+    "무료 퀴즈로 시즌을 먼저 보여주고 선택 구매라 압박이 없음",
+    "8시즌 체계(Light Summer, Deep Autumn 등)가 틱톡에서 본 '한국식'과 맞아서 믿음이 감",
+    "리포트에 올리브영 글로벌 링크가 붙은 메이크업 추천이 있음. 이미 거기서 사는 사람이라 바로 쓸모 있음",
+    "PDF로 받아 이메일로도 오고, 3개월 다운로드 가능하며 구독이 아님",
+    "내 사진 위에 베스트/워스트 컬러를 올려준다는 점이 신기함"
+  ],
+  "hesitations": [
+    "셀카를 Anthropic이라는 AI 업체로 보낸다는 점은 신경 쓰임. 다만 저장 안 하고 30일 내 삭제라고 해서 감수할 수준",
+    "리뷰가 한국 당근마켓 2건뿐이라 미국 사용자 후기가 없음",
+    "'AI 추정이라 현장 진단과 다를 수 있다'는 문구 때문에 정확도에 한계가 있을 듯",
+    "집 조명이 노란 편이라 셀카 품질이 결과를 좌우할 것 같음",
+    "한국 개인사업자라 문제 생기면 환불이 번거로울 수 있음. 7달러라서 크게 안 따짐"
+  ],
+  "alternatives": [
+    {"name": "무료 퍼스널컬러 퀴즈/틱톡 필터", "why_used_or_preferred": "이미 몇 번 해봤는데 결과가 매번 달라서 믿기 어려움. 그래서 이번엔 유료 한번 써볼 만함"},
+    {"name": "뉴욕 대면 컬러 드레이핑 상담", "why_used_or_preferred": "정확하겠지만 대략 $100~300 선이라고 알고 있어서 선뜻 못 함. 이번 건 시험삼아 하는 용도"},
+    {"name": "레딧 r/coloranalysis에 셀카 올려 물어보기", "why_used_or_preferred": "무료이고 사람 의견이라 교차 확인용으로 좋지만 사진 공개가 부담"}
+  ],
+  "what_would_change_mind": [
+    "미국이나 영어권 사용자 후기가 몇 개 있었다면 확신이 더 컸을 것",
+    "리포트 샘플 페이지가 랜딩에 미리 보였다면 바로 결제했을 것",
+    "결제 직전 화면에서 예상 밖의 추가 비용이나 구독 문구가 나왔다면 중단"
+  ],
+  "quote_en": "Seven bucks to find out if I've been wearing the wrong pinks this whole time? Fine, I'm in. I just hope the Olive Young picks aren't random.",
+  "quote_ko": "7달러로 내가 지금까지 틀린 핑크를 써왔는지 알 수 있다고? 좋아, 해볼게. 올리브영 추천이 대충이 아니길 바랄 뿐이야."
+ },
+ "stage2": {
+  "satisfaction_0_10": 7,
+  "liked": [
+    "깔끔한 14페이지 모바일 PDF라 폰에서 바로 읽힘",
+    "팔레트 8색에 헥스코드가 있어서 쇼핑 때 쓰기 쉬움",
+    "Hold off on(피할 색) 섹션이 직관적이고 '신발, 가방, 바지엔 괜찮다'는 설명이 현실적",
+    "립, 블러셔, 아이섀도에 rom&nd, 3CE, Etude, Clio 등 내가 이미 아는 브랜드와 올리브영 글로벌 링크, 가격이 있음",
+    "'수수료를 받지 않는다'고 명시해 추천에 신뢰가 감",
+    "신뢰도를 '보통(Medium)'이라고 솔직하게 알려줌",
+    "사계절 코디 예시와 마지막 스타일 가이드 요약이 실용적"
+  ],
+  "disappointed": [
+    "첫 페이지의 'peachy-neutral인데 퀴즈는 쿨'이라는 서술이 애매해서, 진짜 쿨인지 확신이 서지 않음",
+    "팔레트가 8색뿐이라 기대보다 적음. 틱톡에서 본 큰 스와치 천 비교 같은 시각 자료가 PDF엔 없음",
+    "파운데이션은 Maybelline, Tirtir를 Ulta 링크로 안내해서 K-뷰티 느낌이 약하고 일반적임. 쿠션도 올리브영 링크였다면 좋았을 것",
+    "내 얼굴 위에 색을 올린 비교 이미지가 PDF엔 안 보여서(웹에만 있는 듯) 약속과 달라 보임",
+    "'Cool Hue, High Value' 같은 용어 설명이 부족해 처음 보는 사람은 헷갈릴 수 있음",
+    "추천 헤어컬러가 3개뿐이고 평범함"
+  ],
+  "celebs_recognized": ["Cate Blanchett", "Kirsten Dunst"],
+  "celebs_unknown": ["Liz (IVE)", "Dahyun (TWICE)"],
+  "celeb_reaction": "케이트 블란쳇과 커스틴 던스트는 바로 알아봐서 '아, 이 느낌이구나' 하고 이미지가 잡힘. 라이트 서머가 밝고 차분한 분위기라는 감도 옴. TWICE라는 그룹 이름은 들어본 적 있지만 다현과 IVE의 리즈는 몰라서 별 의미 없었음. 참고 출처를 Mamamia, Koreaboo처럼 밝히고 '의견일 뿐'이라 한 점은 오히려 신뢰가 감.",
+  "recommend": "maybe",
+  "nps_0_10": 7,
+  "share_how": "룸메이트와 친한 친구 두 명이 있는 단톡방에 PDF 스크린샷(팔레트 페이지)과 링크를 보냄. 인스타 스토리에 올릴 정도는 아님. 직장 동료에겐 먼저 말 안 꺼냄.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "rom&nd 주스 라스팅 틴트(약 $15)는 올리브영 글로벌이든 소코글램이든 어차피 살 거라 추천 색(Fig Fig)이 있으면 링크로 갈 수도 있음. 다만 소코글램이나 아마존과 가격을 먼저 비교하고, 배송비와 무료배송 기준액을 확인할 듯. 블러셔 한두 개를 장바구니에 넣을 가능성은 있음.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "'Light Summer'로 틱톡과 레딧에서 같은 시즌 사람들의 사진을 찾아 내 얼굴과 비교하고, 추천 립 색을 스와치 영상으로 확인한 뒤 살 것. 시즌 자체도 한 번 더 검증하고 싶어서 샘플 사진 한두 장으로 다른 무료 도구에도 돌려볼 수도 있음.",
+  "would_use_free_rerun": "no",
+  "quote_en": "It's a tidy, useful PDF and the Olive Young links are the best part, but I'd still double-check my season on Reddit before I trust it with my whole lipstick budget.",
+  "quote_ko": "깔끔하고 쓸모 있는 PDF고 올리브영 링크가 제일 좋았어. 그래도 립 예산을 맡기기 전에 레딧에서 내 시즌을 한 번 더 확인해볼 거야."
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "T05",
+ "persona": {
+  "label": "미국 오하이오 간호학과 학생, K-드라마 팬",
+  "gender": "female",
+  "age": 23,
+  "location": "Columbus, OH, US",
+  "budget": "월 용돈 약 $100. $6.99는 커피 한두 잔 값이라 부담은 작지만 매달 쓸 수 있는 돈은 아님",
+  "kpop_kbeauty": "넷플릭스 K-드라마를 K-pop보다 더 많이 봄. 블랙핑크는 가볍게 듣는 정도. K-뷰티는 릴스에서 본 게 전부이고 직접 산 적은 거의 없음. 화장품은 약국·마트 제품(Maybelline, e.l.f. 등) 위주",
+  "prior_services": "퍼스널컬러 진단은 받아본 적 없음. 인스타 릴스에서 '한국식 퍼스널컬러' 영상을 보고 처음 알게 됨"
+ },
+ "stage1": {
+  "decision": "buy",
+  "buy_probability_pct": 50,
+  "read_footer": "no",
+  "read_footer_why": "릴스에서 폰으로 들어온 사람이라 랜딩 끝까지 내려가도 작은 회색 글씨는 안 읽음. 결제는 PayPal이라 낯선 사이트라는 불안이 크지 않고, 한국 사업자 정보가 있어도 굳이 확인 안 함. 다만 '사진을 Anthropic이 처리한다'는 본문 문구는 눈에 띄어 '사진 안 저장'이라는 말에 안심하는 정도.",
+  "drop_point": "none",
+  "reasons_to_buy": [
+    "무료 퀴즈가 2분이고 이메일도 안 물어봐서 부담 없이 시작함",
+    "무료 결과로 '아마 Light Summer'라고 먼저 보여 줘서, 그럼 셀카까지 넣으면 얼마나 더 정확한지 궁금해짐",
+    "$6.99 한 번이고 구독이 아님. 스타벅스 한 잔보다 약간 비싼 정도라 충동구매 가능한 가격",
+    "내 사진 위에 좋은 색·나쁜 색을 나란히 보여 준다는 점이 릴스에서 본 드레이핑 영상 같아서 재미있어 보임",
+    "약국에서 살 수 있는 화장품 추천이 있다고 해서 실제 쇼핑에 쓸 수 있을 것 같음"
+  ],
+  "hesitations": [
+    "AI가 한 거라 실제 분석가와 다를 수 있다는 문구. 7달러가 아깝지 않을지 살짝 걱정",
+    "셀카를 AI 회사로 보낸다는 게 약간 찜찜함(그래도 저장 안 한다고 하니 넘어감)",
+    "월 $100 용돈에서 7달러면 장보기 한 번 분량이라 '꼭 필요한 건 아님'",
+    "후기가 한국 당근 2건뿐이라 미국 사람 후기는 없음",
+    "퀴즈 결과(무료)만으로도 충분히 쓸 만하면 굳이 안 살 수도 있음"
+  ],
+  "alternatives": [
+    {"name": "TikTok/Instagram 무료 퍼스널컬러 영상·필터", "why_used_or_preferred": "무료이고 친구들도 이걸로 함. 정확도는 모르지만 재미로 충분"},
+    {"name": "무료 퍼스널컬러 앱/웹 퀴즈(Color Analysis 앱 등)", "why_used_or_preferred": "I think 무료 버전이 많음. 결과가 비슷하면 굳이 안 삼"},
+    {"name": "Sephora/Ulta 매장 직원에게 파운데이션 매칭", "why_used_or_preferred": "화장품은 어차피 약국·Ulta에서 사니까 직원에게 물어보는 게 현실적"},
+    {"name": "대면 퍼스널컬러 진단", "why_used_or_preferred": "roughly 수십~100달러 이상일 걸로 알고 있어 학생에겐 비쌈. 7달러 AI가 가볍게 해볼 만한 이유"}
+  ],
+  "what_would_change_mind": [
+    "미국 사용자 후기나 전후 사진이 있었다면 더 빨리 결제했을 것",
+    "무료 결과가 너무 일반적인 문구(누구에게나 맞는 말)면 안 샀을 것",
+    "추천 제품이 전부 비싼 한국 브랜드뿐이라는 게 미리 보였다면 망설였을 것",
+    "친구가 먼저 해보고 정확하다고 말해 줬다면 바로 샀을 것"
+  ],
+  "quote_en": "It's seven bucks and no subscription, so why not? Worst case I get a cute PDF and a reason to buy a new blush.",
+  "quote_ko": "7달러에 구독도 없으니까 해볼래. 최악이어도 예쁜 PDF 하나랑 새 블러셔 살 핑계는 생기잖아."
+ },
+ "stage2": {
+  "satisfaction_0_10": 7,
+  "liked": [
+    "14페이지가 폰 화면 크기라 인스타 스토리처럼 넘겨 보기 편함",
+    "색 팔레트가 hex 코드와 이름으로 8개 보여서 옷·액세서리 살 때 바로 쓸 수 있음",
+    "'피해야 할 색'(Jet Black, Camel 등)이 분명해서 뭘 안 사야 하는지 알려 줌",
+    "Maybelline Fit Me 같은 내가 아는 약국 브랜드가 파운데이션 추천에 있음",
+    "립·블러셔 추천에 가격과 쇼핑 링크, '수수료 안 받는다'는 문구가 있어서 믿을 만함",
+    "'확신도 Medium, 햇빛에서 확인해 보라'는 정직한 말이 오히려 신뢰감을 줌",
+    "연예인 매칭이 '기사에서 나온 의견'이라고 솔직하게 적혀 있음"
+  ],
+  "disappointed": [
+    "립·블러셔·아이섀도 추천이 거의 전부 Olive Young Global 제품이라 $13~$38씩이고 배송비 걱정됨. 학생 용돈으로는 비쌈",
+    "Ulta·Target에서 살 수 있는 저렴한 대체품(드럭스토어 립/블러셔)이 파운데이션 말고는 없음",
+    "내용이 일부 일반적인 조언처럼 느껴짐('우아하고 친근한 분위기')",
+    "페이지당 정보가 적어서 14페이지라고 해도 금방 끝남. 7달러 값이 크게 느껴지진 않음",
+    "계절 코디가 있지만 간호복·병원 근무복에는 쓸 데가 없음"
+  ],
+  "celebs_recognized": ["Cate Blanchett", "Kirsten Dunst", "Dahyun (TWICE)"],
+  "celebs_unknown": ["Liz (IVE)"],
+  "celeb_reaction": "Cate Blanchett와 Kirsten Dunst는 바로 알아봐서 '아, 이런 느낌의 색이구나' 하고 이해가 잘 됨. Dahyun은 TWICE라는 건 알아서 이름은 아는 정도(얼굴은 잘 모름). Liz(IVE)는 모름. K-pop 쪽보다 할리우드 배우가 더 와닿음. 다만 내 얼굴과 닮은 사람이라기보다 '같은 계절 팔레트'라는 건 알겠음.",
+  "recommend": "maybe",
+  "nps_0_10": 6,
+  "share_how": "룸메이트와 간호학과 친구 단톡방에 결과 스크린샷을 보내고, 인스타 스토리에 팔레트 페이지만 올릴 듯. 가격 때문에 적극 추천까지는 아니고 '재밌었어, 7달러야' 정도로 말함.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "Maybelline 파운데이션은 Ulta 링크가 있으니 확인해 볼 것. Olive Young Global 제품은 배송비와 시간 때문에 한두 개만 사 볼 듯(rom&nd 립틴트 $15 정도). 나머지는 안 삼.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "추천된 색 이름(Rose Pink, Soft Mint 등)과 'cool pink blush'를 가지고 Ulta·Target·Walmart 약국 제품 중 비슷한 걸 검색할 것. TikTok에서 'Light Summer makeup drugstore'도 찾아볼 듯.",
+  "would_use_free_rerun": "no",
+  "quote_en": "Honestly it was pretty and easy to scroll through, and I liked the colors to avoid. I just wish the makeup picks had some Target or Ulta options, because Olive Young prices add up fast on my budget.",
+  "quote_ko": "예쁘고 넘겨 보기 쉬웠고, 피해야 할 색 알려 주는 게 좋았어. 근데 메이크업 추천에 Target이나 Ulta 제품도 있었으면 좋겠어. 내 예산으론 올리브영 가격이 금방 쌓여."
+ }
+}

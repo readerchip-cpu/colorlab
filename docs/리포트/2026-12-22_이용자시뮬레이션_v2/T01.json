@@ -1,0 +1,83 @@
+{
+  "id": "T01",
+  "persona": {
+    "label": "다니엘라, 17세 고등학교 3학년(junior), 멕시칸-아메리칸",
+    "gender": "여성",
+    "age": 17,
+    "location": "미국 텍사스 샌안토니오",
+    "budget": "주말 알바로 월 약 $60. 결제는 엄마의 PayPal(허락 받고) 사용",
+    "kpop_kbeauty": "스트레이 키즈·르세라핌 팬, 틱톡 하루 3시간 이상. Target·Walmart에서 화장품 구매, K-뷰티 립틴트를 써보고 싶어함",
+    "prior_services": "틱톡 무료 퍼스널컬러 필터 사용 경험"
+  },
+  "stage1": {
+    "decision": "not_now",
+    "buy_probability_pct": 30,
+    "read_footer": "no",
+    "read_footer_why": "17살이 틱톡 링크로 들어와 폰으로 보는 사이트의 맨 아래 작은 회색 글씨는 안 내려간다. 사업자 등록번호나 한국 주소는 관심 밖이다. 다만 엄마 PayPal을 쓰려면 엄마가 '이거 뭐야, 어디 회사야' 하고 물을 수 있어서, 그때 엄마가 보거나 내가 '사진 정책' 링크는 눌러볼 수는 있다. 푸터 자체는 안 읽는다.",
+    "drop_point": "paywall",
+    "reasons_to_buy": [
+      "틱톡 무료 필터는 계절만 알려주고 끝이라 '진짜 한국식 8계절 분석'이 더 정확해 보인다",
+      "$6.99면 월 $60 중 12% 정도라 부담스럽지만 립 하나 사는 값보다 싸다",
+      "내 얼굴 사진 위에 어울리는 색/안 어울리는 색을 나란히 보여준다는 점이 재밌어 보인다",
+      "화장품 추천(립·블러시)이 있어서 K-뷰티 립틴트를 뭘 살지 고를 때 도움이 될 것 같다",
+      "구독이 아니라 한 번만 내는 값이라 안심이 된다"
+    ],
+    "hesitations": [
+      "내 돈이 아니라 엄마 PayPal이라서 엄마에게 설명하고 허락을 받는 과정이 귀찮고 살짝 민망하다",
+      "사진을 AI 회사(Anthropic)로 보낸다는 게 내 입장에선 괜찮지만, 엄마가 미성년자 사진이라고 걱정할 수 있다",
+      "무료 결과로 이미 시즌과 대표 색 5개가 나와서 '이 정도면 됐다'는 마음이 든다",
+      "후기가 한국어 번역 2개뿐이고 미국 사람 후기가 없다. 내 피부톤(미디엄 탠)에서도 잘 되는지 모르겠다",
+      "랜딩 사진이 'AI 모델'이라고 쓰여 있어서 실제 결과가 어떻게 나오는지 감이 안 온다",
+      "$6.99면 틱톡샵 립틴트 하나 값이다. 그 돈으로 직접 립을 사는 게 더 나을 수도 있다"
+    ],
+    "alternatives": [
+      {"name": "틱톡 무료 컬러 분석 필터", "why_used_or_preferred": "이미 써봤고 공짜다. 그런데 결과가 필터마다 달라서 못 믿겠다는 점이 이 사이트를 눌러본 이유다"},
+      {"name": "유튜브/틱톡의 퍼스널컬러 영상(드레이핑 영상)", "why_used_or_preferred": "무료. 친구들이 '나 웜톤이래' 하는 영상을 보고 따라 해볼 수 있다"},
+      {"name": "Pinterest 컬러 팔레트 보드", "why_used_or_preferred": "무료이고 시즌별 팔레트를 쉽게 구해서 참고용으로 충분하다"},
+      {"name": "Target/Walmart 매장에서 직접 립 테스트", "why_used_or_preferred": "분석 없이 눈으로 보고 사는 게 습관이라 가장 현실적이다"}
+    ],
+    "what_would_change_mind": [
+      "미국 10대나 라틴계 사용자의 전후 사진·후기",
+      "엄마에게 보여줄 한 줄 설명(안전·환불·사진 삭제)이 결제 전 화면에 눈에 띄게 있을 것",
+      "가격이 $3~4 정도거나 첫 결제 할인",
+      "무료 결과에서 내 얼굴이 아니더라도 샘플 리포트 몇 장을 미리 볼 수 있을 것",
+      "친구와 함께 쓰는 2인 할인이나 친구에게 공유하는 링크"
+    ],
+    "quote_en": "Okay the free result already told me my season, so do I really need to ask my mom for her PayPal for six ninety-nine? Maybe if my friend gets it first and it looks legit.",
+    "quote_ko": "무료 결과에서 이미 시즌이 나왔는데, 6.99달러 때문에 엄마한테 PayPal 달라고 해야 하나? 친구가 먼저 해보고 진짜 같으면 그때 할래."
+  },
+  "stage2": {
+    "satisfaction_0_10": 7,
+    "liked": [
+      "14쪽이 폰 화면 크기라 스크롤하며 보기 편하고, 사진 찍어 친구에게 보내기 좋다",
+      "팔레트에 색 이름과 색상 코드가 있어서 옷을 고를 때 스크린샷으로 갖고 다니기 좋다",
+      "'피해야 할 색'이 있어서 틱톡 필터보다 훨씬 구체적이다",
+      "립틴트 4개(rom&nd, 3CE, BBIA, Portré)가 내가 원했던 K-뷰티 제품이고, 가격과 색 이름까지 적혀 있다",
+      "계절별 코디 4개가 있어서 학교 갈 때 입는 옷 아이디어로 쓸 수 있다",
+      "'우리는 링크로 수수료를 받지 않는다'는 문구가 정직하게 느껴진다",
+      "Zendaya가 나와서 '내가 Zendaya랑 같은 시즌이야?' 하며 친구에게 자랑하기 좋다"
+    ],
+    "disappointed": [
+      "4쪽에 '쿨한 장밋빛 언더톤'이라고 했다가, 2·3쪽엔 '웜 62%'라고 하고, 14쪽엔 '쿨한 피부톤에는 실버'라고 한다. 내 언더톤이 웜인지 쿨인지 헷갈린다",
+      "12쪽에 '실버를 사랑하는 취향'이라고 쓰여 있는데 나는 그런 말을 한 적이 없다. 다른 사람 리포트를 복사한 것처럼 느껴진다",
+      "리포트 맨 위가 'Sofia'인데 내 이름이 아니다(샘플이라 이해는 하지만, 내 이름 틀리면 바로 신뢰가 떨어진다)",
+      "립틴트가 $14.99~$32이고 Olive Young Global에서만 판다. 미국 배송비·관세가 얼마인지 모르고, 월 $60으로는 비싸다",
+      "내가 평소 가는 Target·Walmart 제품이 하나도 없다. 파운데이션만 Ulta·Maybelline이고 립·블러시·아이섀도는 전부 한국 제품이다",
+      "파운데이션 예시 쉐이드가 '47N Ebony', '160' 같아서 내 피부(미디엄 탠)와 맞는지 모르겠다. 어느 걸 사야 하는지는 내가 직접 판단해야 한다",
+      "멋있는 건 '데이터 분석'처럼 보이는데, 사진이 AI에서 나온 데모 얼굴이어서 내 얼굴로는 어떻게 나올지 아직 불안하다"
+    ],
+    "celebs_recognized": ["Zendaya", "Jennie (BLACKPINK)", "Angela Bassett (블랙 팬서 배우로 얼굴은 알 것 같음)"],
+    "celebs_unknown": ["Han Ye-seul"],
+    "celeb_reaction": "Zendaya와 Jennie가 나와서 제일 반갑다. 특히 Jennie는 K-pop 팬이라 '나도 제니랑 같은 시즌이야?' 하고 친구에게 바로 보낼 만하다. 스키즈나 르세라핌 멤버가 있었으면 더 좋았겠지만, 블랙핑크도 팬 입장에서 괜찮다. Zendaya는 라틴계·유색인 피부톤 참고로 믿음이 간다. Angela Bassett는 영화로는 알지만 내 또래는 잘 안 쓰는 이름이다. Han Ye-seul은 모른다. 다만 '출처는 기사들이고 의견일 뿐'이라는 문구 덕분에 억지스럽지는 않다.",
+    "recommend": "yes",
+    "nps_0_10": 7,
+    "share_how": "리포트 PDF 화면 몇 장(팔레트, 립 추천, 셀럽 쪽)을 캡처해서 친구 단톡방이랑 인스타 스토리에 올릴 것이다. 틱톡에는 '나 한국식 컬러분석 받아봤어' 영상을 만들고 팔레트를 보여줄 것이다. 링크는 '6.99달러밖에 안 해'라고 같이 보낸다.",
+    "buy_via_link": "maybe",
+    "buy_via_link_detail": "립틴트 하나(rom&nd 약 $15)는 사볼 수 있다. 하지만 Olive Young Global은 처음이라 배송비·배송 기간·관세가 얼마인지 보고 결정한다. 같은 제품이 Ulta나 Amazon에 있으면 거기서 사는 게 더 편하다. 월 $60이라 $30대 제품(Portré, 아이섀도 팔레트)은 안 산다.",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "틱톡에서 'rom&nd 립 swatch'나 'Deep Autumn lip tint'를 검색해서 다른 사람이 발라본 영상을 먼저 볼 것이다. 가격 비교는 Amazon, Ulta, Target 사이트에서 하고, 내 피부톤에 어떻게 보이는지는 틱톡 후기 영상으로 확인한다. 그 뒤에 Olive Young에서 살지 결정한다.",
+    "would_use_free_rerun": "yes",
+    "quote_en": "The report is kind of pretty and the lip tints are exactly what I wanted, but it says cool in one place and warm in another and calls me Sofia, so I'd screenshot the good pages for my friends and then go check TikTok before I buy anything.",
+    "quote_ko": "리포트는 예쁘고 립틴트도 딱 내가 원하던 건데, 한쪽에선 쿨이라 하고 다른 쪽에선 웜이라 하고 이름도 소피아라서, 좋은 페이지만 캡처해서 친구한테 보내고 뭘 사기 전에 틱톡부터 찾아볼 것 같아."
+  }
+}

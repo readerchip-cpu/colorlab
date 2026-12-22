@@ -1,0 +1,79 @@
+{
+ "id": "C05",
+ "persona": {
+  "label": "Chloe, 영국 맨체스터 대학생, 백인·밝은 피부, TWICE·ILLIT 팬",
+  "gender": "female",
+  "age": 20,
+  "location": "영국 맨체스터",
+  "budget": "월 약 £300 (생활비 포함, 화장품은 한 번에 £10~25 정도만 씀)",
+  "kpop_kbeauty": "TWICE, ILLIT 팬. 틱톡·인스타 릴스로 K-뷰티를 접하고, 롬앤·3CE 같은 브랜드 이름은 알지만 실제로는 Boots와 Superdrug에서 주로 삼",
+  "prior_services": "유료 퍼스널컬러 진단은 받아본 적 없음. 틱톡 무료 필터와 영상으로 'summer인가 spring인가' 정도만 따라 해봤음"
+ },
+ "stage1": {
+  "decision": "buy",
+  "buy_probability_pct": 55,
+  "read_footer": "no",
+  "read_footer_why": "스크롤은 퀴즈 버튼과 가격까지만 보고 푸터는 안 내려감. 대신 '사진이 어디로 가냐'는 신경 쓰여서 중간에 있는 'Read the photo policy' 링크나 FAQ는 볼 수 있음. 한국 사업자 정보·사업자등록번호는 확인할 이유가 없음.",
+  "drop_point": "none",
+  "reasons_to_buy": [
+    "무료 퀴즈로 시즌부터 먼저 보여줘서 부담이 없고, 결과가 궁금해짐",
+    "$6.99면 영국 돈으로 약 £5.50 정도라 커피 한 잔 값 수준, 틱톡에서 본 한국식 8계절 진단이라는 점이 끌림",
+    "구독이 아니라 1회 결제, PayPal로 결제 가능(영국에서 익숙함)",
+    "퀴즈 결과 박스에서 '셀카로 실제 피부톤을 읽는다'는 설명이 퀴즈만으로는 부족하다는 점을 인정해서 오히려 믿음이 감",
+    "사진을 저장 안 한다, 직원이 안 본다고 명확히 써 있음",
+    "내 얼굴 옆에 색을 대보여준다는 것이 재밌어 보이고 친구들에게 보여주기 좋음"
+  ],
+  "hesitations": [
+    "가격이 USD라 카드 환율·수수료가 붙을 수 있음(큰 문제는 아님)",
+    "후기가 2개뿐이고 한국 당근(Karrot) 앱 후기라 영국에서는 어떤 앱인지 모르고 신뢰 근거로 약함",
+    "'AI 추정이라 실제 진단과 다를 수 있다'고 스스로 말함. 5.5파운드가 아깝지 않을 정도지만 정확도는 반신반의",
+    "셀카가 Anthropic이라는 AI 회사로 간다는 점(30일 내 삭제라고는 함)",
+    "쇼핑 링크가 한국 쇼핑몰이거나 미국 가게(Ulta)일 것 같고, 영국에서 실제로 살 수 있을지 불확실",
+    "랜딩 첫 화면이 AI로 만든 모델 사진이라 약간 광고 같음"
+  ],
+  "alternatives": [
+    {"name": "틱톡·유튜브 무료 퍼스널컬러 영상/필터", "why_used_or_preferred": "공짜이고 이미 몇 번 따라 해봄. 다만 정확하지 않다고 느껴서 이번에는 얼굴을 기준으로 보는 걸 시험해보고 싶음"},
+    {"name": "영국의 대면 컬러 컨설팅", "why_used_or_preferred": "대략 몇십 파운드에서 100파운드 이상이라고 알고 있어서 학생 예산에는 무리. 이게 가장 정확하다는 건 알지만 안 함"},
+    {"name": "Boots / Superdrug에서 직접 테스트하고 구입", "why_used_or_preferred": "평소 화장품은 여기서 사고, 샘플·테스터로 직접 확인할 수 있어서 편함"}
+  ],
+  "what_would_change_mind": [
+    "영국에서 살 수 있는 제품(Boots/Superdrug 등) 링크나 가격이 £로 나오면 더 확신이 듬",
+    "결과 샘플 화면이 랜딩에 더 많이 있으면(PDF 일부 미리보기) 확신이 커짐",
+    "영국·미국 사람 후기나 틱톡 인플루언서가 실제로 해본 영상",
+    "결제 전에 무료 결과에서 이미 시즌이 틀려 보이거나 너무 일반적인 문장이면 안 사게 됨"
+  ],
+  "quote_en": "It's like five quid, I'm basically going to do it just to see if I'm a Light Summer like everyone says — if the free result looks right.",
+  "quote_ko": "5파운드 정도니까, 다들 말하는 라이트 서머가 맞는지 보려고라도 해볼 것 같아요. 무료 결과가 맞는 것 같으면요."
+ },
+ "stage2": {
+  "satisfaction_0_10": 7,
+  "liked": [
+    "팔레트 페이지의 8가지 색과 코드, 그리고 피해야 할 색(주황·머스타드·검정·카멜)이 분명해서 바로 이해됨",
+    "화장·헤어·옷·계절별 코디가 한 파일에 다 있어서 친구들한테 보내기 좋음",
+    "롬앤, 3CE, 클리오 등 평소 알던 K-뷰티 제품이 나와서 틱톡 느낌이 남",
+    "'Dahyun (TWICE)'가 같은 타입으로 나온 것이 제일 반가움, 팬으로서 공유하고 싶어짐",
+    "수수료를 받지 않는다고 명시, 그리고 '전문가 평가가 아니다'라고 솔직하게 말함",
+    "14페이지가 폰 화면에 맞게 짧고 읽기 쉬움"
+  ],
+  "disappointed": [
+    "쇼핑 링크 대부분이 Olive Young Global이고 가격이 USD라, 영국으로 배송비·관세가 붙을지 알 수 없음",
+    "파운데이션은 Ulta 링크인데 Ulta는 영국에 배송을 안 해서 쓸 수 없음. Maybelline Fit Me는 영국 Boots/Superdrug에도 있을 텐데 거기 링크가 없음",
+    "'피해야 할 색'에 검정이 들어있는데 평소 검은 옷을 많이 입어서 현실적이지 않음",
+    "문장이 조금 일반적이고 다른 사람 보고서와 구분이 안 될 것 같음(샘플은 다른 사람이라 내 얼굴 이야기는 아님)",
+    "샘플에는 사진 속 개인 정보(이름 Ava, 사진 설명)가 있어서 내 것은 내 사진 기준일 거라고 믿어야 함"
+  ],
+  "celebs_recognized": ["Dahyun (TWICE)", "Liz (IVE)", "Cate Blanchett", "Kirsten Dunst"],
+  "celebs_unknown": [],
+  "celeb_reaction": "넷 다 알아봄. 다현은 TWICE 팬이라 제일 신나고, 리즈는 IVE라 알고 있음. 케이트 블란쳇과 커스틴 던스트는 영화로 알고 있어서 '아 그런 느낌이구나' 하고 이해가 쉬움. ILLIT 멤버가 없어서 아쉽지만 큰 불만은 아님. 기사 의견일 뿐이라고 써둔 문구는 솔직해서 좋음.",
+  "recommend": "yes",
+  "nps_0_10": 8,
+  "share_how": "인스타 스토리에 팔레트 페이지와 'Dahyun이 같은 타입' 페이지를 스크린샷으로 올리고, 룸메이트와 K-팝 친구들 단톡방에 PDF를 보냄. 틱톡 댓글에도 '나 Light Summer 나왔어' 정도로 남길 것 같음.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "Olive Young Global에서 립틴트 한두 개(롬앤 약 $15, 영국 돈으로 £12 안팎)는 살 수도 있지만, 배송비와 관세·시간이 얼마인지 보고 결정함. 영국에서 더 싸고 빠른 방법이 있으면 그쪽으로 감. 학생이라 예산상 한 번에 하나 정도.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "파운데이션은 Ulta 링크가 영국에서 안 되니 Boots와 Superdrug에서 Maybelline이나 Rimmel, Revolution 같은 비슷한 색을 직접 찾아봄. 틴트·블러셔도 영국 앱이나 Amazon UK, 틱톡샵 등에서 같은 제품이 있는지, 더 싼 비슷한 색(dupe)이 있는지 검색할 것 같음.",
+  "would_use_free_rerun": "yes",
+  "quote_en": "Love the palette and that Dahyun is a Light Summer too, but half the shopping links are useless for me in the UK — I'd just go and find the shades at Boots.",
+  "quote_ko": "팔레트도 좋고 다현이 같은 라이트 서머라는 것도 좋은데, 쇼핑 링크는 절반이 영국에서 못 쓰는 거라서 결국 Boots에서 비슷한 색을 찾아볼 것 같아요."
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "C02",
+  "persona": {
+    "label": "Brittany - 오하이오 전업맘, 유튜브 드레이핑으로 본인을 Autumn이라 믿는 사람",
+    "gender": "female",
+    "age": 35,
+    "location": "US (Dayton, OH)",
+    "budget": "가구 연소득 약 $65k, 세 아이 양육 중. 월 단위 소소한 개인 지출은 가능하지만 $15~40짜리 화장품은 신중히 고민. 쇼핑은 Walmart/Target 위주",
+    "kpop_kbeauty": "관심 없음. 페이스북 릴스에서 컬러 분석 영상을 보고 들어옴. 'Korean'이라는 단어는 그냥 유행 수식어 정도로 받아들임",
+    "prior_services": "유튜브 영상 보면서 집에서 천 대보는 DIY 드레이핑으로 Autumn이라고 스스로 판단. 유료 컬러 분석 이용 경험 없음"
+  },
+  "stage1": {
+    "decision": "buy",
+    "buy_probability_pct": 50,
+    "read_footer": "no",
+    "read_footer_why": "폰으로 릴스 링크 타고 들어와 위에서부터 훑는 사람이라 맨 아래 회색 작은 글씨까지 안 내려감. 대신 중간에 있는 'Read by AI, not by people / 사진 안 저장' 박스와 PayPal 결제 화면 정도는 보고 안심함. 한국 사업자 등록번호나 주소는 읽지 않음. 다만 환불 한 줄은 결제 화면에서 눈에 들어옴",
+    "drop_point": "none",
+    "reasons_to_buy": [
+      "$6.99이면 아이들 간식 한 번 사주는 값이라 부담이 거의 없음",
+      "이미 Autumn이라고 생각하는데, 12-season/8-season 중 정확히 어느 쪽인지(Soft/Deep)는 유튜브로 확신이 안 섰음",
+      "무료 퀴즈가 2분이고 이메일을 안 받아서 부담 없이 시작할 수 있음",
+      "PayPal로 결제하고 구독이 아니라 한 번만 내는 구조라서 안심됨",
+      "화장품 추천이 '일반 매장에서 살 수 있는 것'이라고 되어 있어서 Target에서 살 수 있는 걸 기대함",
+      "무료 결과에서 내가 짐작한 Autumn이 나오면 '내 생각이 맞았네' 하는 만족감 때문에 나머지도 궁금해짐"
+    ],
+    "hesitations": [
+      "후기가 한국 당근 앱에서 2개뿐이고 번역된 것이라 미국 사람 후기가 하나도 없어서 신뢰가 약함",
+      "내 사진을 AI 회사로 보낸다는 게 살짝 찜찜함(다만 저장 안 하고 학습 안 한다는 문구로 어느 정도 해소)",
+      "이미 Autumn이라고 아는데 7달러 내고 같은 말을 들을 수도 있음",
+      "한국식 8계절이 뭔지 낯설어서 정말 더 정확한 건지 잘 모르겠음",
+      "AI 추정이라 실제 컨설턴트와 다를 수 있다고 사이트 스스로 인정함"
+    ],
+    "alternatives": [
+      {
+        "name": "YouTube 드레이핑 영상 / 집에서 직접 해보기",
+        "why_used_or_preferred": "이미 해봤고 공짜. 이게 내 현재 답이라 굳이 새로 돈 낼 이유가 약해지는 쪽"
+      },
+      {
+        "name": "Pinterest / TikTok 컬러 시즌 팔레트 이미지",
+        "why_used_or_preferred": "Deep Autumn 팔레트 같은 건 검색하면 무료로 많이 나옴"
+      },
+      {
+        "name": "Sephora/Ulta 매장 메이크업 상담",
+        "why_used_or_preferred": "대면이라 믿음이 가지만 아이 셋 데리고 가기 어렵고 뭐라도 사야 할 것 같은 부담"
+      }
+    ],
+    "what_would_change_mind": [
+      "미국 사용자 후기나 비포/애프터 사진이 있으면 확신이 더 커짐",
+      "무료 결과가 내 예상(Autumn 계열)과 다르게 나오면 오히려 궁금해서 살 수도, 믿음이 깨져서 나갈 수도 있음",
+      "샘플 리포트를 결제 전에 미리 한 페이지라도 볼 수 있으면 좋겠음",
+      "추천 제품이 Walmart/Target/Ulta에서 살 수 있는 가격대라고 명확히 보이면 더 끌림"
+    ],
+    "quote_en": "It's seven bucks, I already think I'm an Autumn, so why not see if it says the same thing? If it's wrong I'm out less than a latte.",
+    "quote_ko": "7달러면 라떼 한 잔보다 싸잖아요. 어차피 저는 Autumn이라고 생각하니까 같은 말 하는지 한번 보는 거죠. 틀려도 큰 손해는 아니고요."
+  },
+  "stage2": {
+    "satisfaction_0_10": 6,
+    "liked": [
+      "Deep Autumn이라는 결과가 내가 짐작한 Autumn과 맞아서 확신이 생김",
+      "팔레트 색상이 hex 코드와 이름으로 8개 깔끔하게 나와서 캡처해 두고 쇼핑할 때 쓸 수 있음",
+      "세 가지 조합 예시(한 색 계열, 같은 명도, 포인트 색)가 쉬워서 실제 옷장에 적용하기 좋음",
+      "피해야 할 색(Icy Pink, Pastel Lavender 등)을 알려줘서 유용함",
+      "검정/흰색 대신 에스프레소·웜 차콜·크림으로 바꿔보라는 팁이 현실적임",
+      "14쪽 폰 크기 PDF라 침대에서 폰으로 보기 편하고 이메일로도 옴"
+    ],
+    "disappointed": [
+      "립/블러시/아이섀도 추천이 거의 다 rom&nd, 3CE, BBIA 같은 한국 브랜드이고 Olive Young Global에서 해외배송으로 사야 해서 Target 가서 바로 살 수가 없음",
+      "립 하나가 $15~32, 팔레트가 $30~38이라 내 예산엔 비쌈. 배송비와 시간까지 생각하면 안 삼",
+      "베이스만 Ulta/Maybelline/Fenty라 미국 사람이 이해하기 쉬웠고, 나머지는 낯선 브랜드뿐이라 아쉬움",
+      "리포트 안에서 말이 엇갈림. 4쪽에는 '차가운 장미빛 언더톤'이라 하고 3쪽에는 62% 웜이라고 하고, 14쪽은 '은색 주얼리가 차가운 피부톤을 살려준다'고 해서 Autumn인데 은색을 권하는 게 헷갈림",
+      "내 사진에 없는 내용처럼 느껴지는 부분이 있음(주근깨, 검은 머리, 은색 사랑 같은 설명이 내 얘기가 아닌 듯해서 AI가 정말 내 사진을 본 건지 의심됨)",
+      "계절 이름은 알겠는데 이미 유튜브에서 Autumn 팔레트를 알고 있어서 '새로 알게 된 것'이 많지는 않음",
+      "연예인 예시가 Zendaya, Angela Bassett인데 나와 피부색이 많이 달라서 나와 같은 컬러링이라는 말이 와닿지 않음"
+    ],
+    "celebs_recognized": ["Zendaya", "Angela Bassett"],
+    "celebs_unknown": ["Han Ye-seul", "Jennie (BLACKPINK) - 이름만 어렴풋이 들어봤고 얼굴은 모름"],
+    "celeb_reaction": "Zendaya와 Angela Bassett는 바로 알아봤지만 둘 다 나보다 피부가 훨씬 진한 흑인 여성이라 '나랑 같은 컬러링'이라는 게 와닿지 않음. 한예슬은 모르고, Jennie는 블랙핑크 멤버라는 것만 아는 정도. 유명인 4명 중 둘만 아는 데다 공감도 안 돼서 기대만큼 재밌지 않았고, 오히려 '진짜 나랑 닮은 사람'이 없다는 느낌이 들어 약간 신뢰가 떨어짐. 그래도 사람 이름이 나오는 건 재미있는 요소라 아예 없는 것보다는 나음",
+    "recommend": "maybe",
+    "nps_0_10": 6,
+    "share_how": "페이스북 맘 그룹이나 여동생에게 '7달러에 컬러 분석 해줬는데 재미있더라, 근데 화장품은 한국 거라 좀 그렇다' 정도로 문자나 단톡방에 말할 듯. 결과 공유 버튼으로 내 시즌 이미지를 페이스북 스토리에 올릴 수는 있음. 적극적으로 홍보하지는 않고 누가 물어보면 알려주는 수준",
+    "buy_via_link": "maybe",
+    "buy_via_link_detail": "Olive Young Global 링크의 한국 브랜드는 배송비와 가격 때문에 거의 안 눌러볼 것 같음. Ulta의 Maybelline Fit Me($11.99)는 눌러보거나 Walmart에서 그냥 살 가능성은 있음. 결국 링크로 사기보다 리포트에서 얻은 색 이름(brick rose, terracotta)으로 Target에서 비슷한 립을 찾을 듯",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "'Deep Autumn drugstore lipstick', 'Deep Autumn makeup Target'을 구글/Pinterest/TikTok에서 검색해 NYX, Maybelline, e.l.f., Revlon 같은 약국 브랜드 위주로 찾을 것. 옷은 팔레트 색상 캡처해서 Target이나 Old Navy에서 비슷한 색 찾기",
+    "would_use_free_rerun": "no",
+    "quote_en": "The colors were helpful and I'm glad it said Autumn, but most of the makeup is Korean stuff I'd have to order from overseas. I'll just take the color names to Target.",
+    "quote_ko": "색상 정보는 도움이 됐고 Autumn이라고 나와서 좋았어요. 그런데 화장품은 거의 한국 제품이라 해외주문을 해야 하네요. 그냥 색 이름만 들고 Target에 갈 것 같아요."
+  }
+}

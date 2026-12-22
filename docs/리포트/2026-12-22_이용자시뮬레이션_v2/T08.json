@@ -1,0 +1,80 @@
+{
+ "id": "T08",
+ "persona": {
+  "label": "Brooke, 틱톡 유행으로 한국식 퍼스널컬러를 막 알게 된 미국 대학 신입생",
+  "gender": "여성",
+  "age": 18,
+  "location": "미국 플로리다 탬파",
+  "budget": "월 약 $80 (뷰티·옷 포함 용돈)",
+  "kpop_kbeauty": "최근 세븐틴에 입덕. K-뷰티는 틱톡에서 본 정도이고 직접 산 적 없음. 평소엔 e.l.f.와 Maybelline을 씀",
+  "prior_services": "없음. 해외 사이트에서 물건을 산 적도 없음. 퍼스널컬러는 틱톡 필터와 영상으로만 접함"
+ },
+ "stage1": {
+  "decision": "buy",
+  "buy_probability_pct": 45,
+  "read_footer": "no",
+  "read_footer_why": "스마트폰으로 틱톡에서 넘어와 퀴즈부터 푸는 사람이라 맨 아래 작은 회색 글씨까지 내려가지 않는다. 푸터가 눈에 띄는 때는 결제 직전 이 사이트를 믿어도 되는지 불안해질 때뿐인데, 결제가 PayPal이라 그 불안을 PayPal 로고가 대신 덜어 준다. 한국 사업자 정보가 있다는 사실도 나중에야 알게 될 것 같다.",
+  "drop_point": "none",
+  "reasons_to_buy": [
+   "$6.99면 용돈 월 $80의 10%도 안 된다. 스타벅스 음료 한 잔 값이라 틱톡 유행에 한번 올라타 볼 만하다",
+   "퀴즈가 무료이고 이메일도 안 받는다. 부담 없이 시작할 수 있고 결과가 내 시즌 같다는 느낌이 들면 사고 싶어진다",
+   "무료 결과에 시즌 이름과 색 5개가 바로 나오지만, '내 얼굴 사진 옆에 색을 대 본다'는 부분은 유료라서 궁금증이 남는다",
+   "PayPal로 결제하면 해외 사이트에 카드 번호를 직접 넣지 않아도 된다",
+   "한국식 8시즌, 드레이프 방식이라는 말이 틱톡에서 본 내용과 맞아서 진짜 같다. 세븐틴 입덕 이후 한국 쪽 콘텐츠에 호감이 있다",
+   "e.l.f.나 Maybelline처럼 이미 쓰는 브랜드와 비슷한 제품을 추천해 준다고 하고, 14쪽짜리 PDF도 받는다"
+  ],
+  "hesitations": [
+   "한국 사이트라서 해외 결제가 처음이라 낯설다. 다만 PayPal이라 그 걱정은 꽤 줄어든다",
+   "셀카를 AI 회사(Anthropic)에 보낸다는 점이 마음에 걸린다. 다만 30일 안에 삭제된다는 문구를 읽으면 대충 넘어갈 것 같다",
+   "틱톡에는 무료 필터와 ChatGPT에 사진을 올려 보는 방법이 있어서, 굳이 돈을 낼 이유가 있나 싶다",
+   "AI 추정이라 실제 분석과 다를 수 있다고 적혀 있다. 7달러를 내고 틀린 결과를 받으면 아깝다",
+   "후기가 한국 당근 2건뿐이라 미국 사람 후기가 없다",
+   "추천 화장품이 한국 브랜드라면 가격과 배송이 걱정된다"
+  ],
+  "alternatives": [
+   {"name": "틱톡의 무료 퍼스널컬러 AR 필터와 영상", "why_used_or_preferred": "공짜이고 이미 매일 보는 앱이다. 정확도는 모르겠지만 일단 이걸 먼저 써 봤다"},
+   {"name": "ChatGPT에 셀카를 올려 물어보기", "why_used_or_preferred": "친구 중에 해 본 애가 있을 것 같다. 무료라서 비교 대상이 된다"},
+   {"name": "친구 도움으로 직접 해 보는 드레이핑(옷이나 천 대 보기)", "why_used_or_preferred": "기숙사에서 친구들과 놀이처럼 해 볼 수 있고 돈이 안 든다"}
+  ],
+  "what_would_change_mind": [
+   "미국 사용자 후기나 틱톡 크리에이터가 직접 써 본 영상이 있으면 구매 확률이 올라간다",
+   "'내 얼굴 위에 색을 대 본 화면'을 결제 전에 미리 보여 주면 확신이 선다",
+   "무료 결과가 너무 뻔하거나 틱톡 필터와 똑같은 말만 하면 사지 않는다",
+   "결제 화면에서 PayPal 말고 낯선 방식을 요구하면 그만둔다",
+   "결과가 한 줄로 끝나고 PDF 샘플 이미지가 없으면 돈 내기 망설여진다"
+  ],
+  "quote_en": "Okay it's literally $7 and the quiz was free, so... I'm kinda curious what it says about my freckles? I'd do it if PayPal's the only thing I have to use.",
+  "quote_ko": "솔직히 7달러밖에 안 하고 퀴즈도 공짜니까... 내 주근깨 보고 뭐라고 하는지 궁금해. PayPal로 되면 해 볼래."
+ },
+ "stage2": {
+  "satisfaction_0_10": 7,
+  "liked": [
+   "14쪽이 휴대폰 화면 크기라 세로로 넘겨 보기 편하고, 예쁘게 정리돼 있어서 인스타 스토리로 올리고 싶다",
+   "색 이름과 색 번호(#코드)가 같이 있어서 옷을 살 때 바로 쓸 수 있다",
+   "피해야 할 색(주황, 겨자색, 검정, 카멜)이 있어서 '왜 내가 노란 옷을 입으면 피곤해 보였는지'가 이해된다",
+   "Maybelline Fit Me와 Ulta 링크는 평소 쓰는 브랜드라 사기 쉽다. 'We don't earn a commission' 문구는 광고가 아니라는 신뢰를 준다",
+   "TWICE 다현, IVE 리즈가 나와서 K-pop 팬으로서 재미있다",
+   "계절별 코디가 있어서 옷 살 때 참고하기 좋다"
+  ],
+  "disappointed": [
+   "립, 블러셔, 섀도 추천이 거의 전부 Olive Young Global 한국 브랜드이고 $14~$38이라서 월 $80 중 한 번에 쓰기엔 비싸다. e.l.f.나 drugstore 같은 싼 대안도 보여 줬으면 한다",
+   "해외 배송비와 기간은 PDF에 안 나와서 사기 전에 직접 알아봐야 한다",
+   "'나 주근깨가 많고 피부가 하얀데 피치 톤인지 쿨인지 모르겠다'는 고민에, 사진에선 따뜻해 보이지만 퀴즈는 쿨이라는 설명이 오히려 헷갈린다",
+   "내 사진을 색 위에 얹어 보여 주는 건 웹 리포트에만 있고 PDF에는 없는 것 같다. PDF만 보면 그냥 색 이름 목록이다",
+   "내 질문에 대한 답이라는 항목이 PDF에서는 눈에 안 띈다"
+  ],
+  "celebs_recognized": ["Cate Blanchett", "Kirsten Dunst", "Liz (IVE)", "Dahyun (TWICE)"],
+  "celebs_unknown": [],
+  "celeb_reaction": "다현과 리즈는 K-pop 팬이라 바로 안다. 세븐틴이 최애라도 TWICE와 IVE는 알고 있고, 같은 시즌에 케이팝 아이돌이 나오니 '나도 이 아이돌 같은 색'이라며 친구에게 말할 거리가 된다. Cate Blanchett은 엘프 영화 속 인물로, Kirsten Dunst는 스파이더맨의 MJ로 알지만 이름보다 얼굴이 먼저 떠오르는 정도다. 그래도 4명 중 2명이 아이돌이라 '나랑 같다'는 느낌이 훨씬 크다. 세븐틴 멤버가 하나도 없는 건 아쉽다.",
+  "recommend": "yes",
+  "nps_0_10": 7,
+  "share_how": "인스타 스토리에 PDF 2~3쪽(시즌 이름과 팔레트)을 캡처해서 올리고, 룸메이트와 틱톡 DM 친구들에게 링크를 보낸다. 가격이 $7라서 '해 봐, 싸'라고 말하기 쉽다. 틱톡에 올릴 만큼 열정적이진 않다",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "Maybelline Fit Me 같은 Ulta 링크는 미국 매장이라 바로 살 수 있다(Maybelline은 이미 쓰는 브랜드). Olive Young Global은 해외 배송비가 얼마인지 몰라서 장바구니까지 가 보고 판단한다. rom&nd 립틴트 $14.99 하나쯤은 살 수도 있지만 여러 개는 부담이다. 틱톡에서 본 제품이면 더 쉽게 산다.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "'Light Summer lip tint drugstore'나 'e.l.f. dupe'를 틱톡과 Amazon에서 검색한다. 한국 브랜드 가격을 보고 같은 색의 e.l.f. 제품이 있는지 찾아본다. 이미 쓰는 e.l.f.나 Maybelline 중에서 팔레트에 맞는 걸 고르는 게 현실적이다.",
+  "would_use_free_rerun": "no",
+  "quote_en": "The PDF is super cute and I'm totally posting the palette page. I just wish the makeup picks had some e.l.f. or drugstore stuff, because $38 for an eyeshadow palette is a lot when I'm on $80 a month.",
+  "quote_ko": "PDF 진짜 예쁘고 팔레트 페이지는 무조건 스토리에 올릴 거야. 근데 메이크업 추천에 e.l.f.나 드럭스토어 제품도 있었으면 좋겠어. 한 달 용돈 $80인데 섀도 팔레트 $38은 너무 비싸."
+ }
+}

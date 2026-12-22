@@ -1,0 +1,81 @@
+{
+  "id": "T02",
+  "persona": {
+    "label": "Kayla - 대학 1학년 K팝/K뷰티 팬",
+    "gender": "여성",
+    "age": 19,
+    "location": "미국 뉴저지",
+    "budget": "월 용돈 약 $150 (화장품·옷·간식 전부 포함)",
+    "kpop_kbeauty": "aespa, NewJeans 팬. '서울 퍼스널컬러 진단' 브이로그를 자주 봄. rom&nd 틴트 1개 보유(Ulta/Sephora에서 주로 구매)",
+    "prior_services": "무료 TikTok 퍼스널컬러 필터 2회(결과가 서로 달랐음). 유료 진단 경험 없음"
+  },
+  "stage1": {
+    "decision": "buy",
+    "buy_probability_pct": 62,
+    "read_footer": "no",
+    "read_footer_why": "폰으로 TikTok 링크를 타고 들어온 19살이라 맨 아래 작은 회색 글씨까지 스크롤하지 않는다. 대신 중간에 있는 '내 사진이 어떻게 되는지' 섹션과 FAQ는 눈에 들어올 수 있다. 사업자 정보는 PayPal 결제 화면과 후기 2개, 가격($6.99)으로 대충 '괜찮겠지' 하고 넘어갈 것 같다.",
+    "drop_point": "none",
+    "reasons_to_buy": [
+      "TikTok 필터를 두 번 돌렸는데 결과가 달라서 뭐가 맞는지 확실히 알고 싶음",
+      "$6.99면 한 번 쓰는 돈이라 용돈 $150에서 부담이 안 됨(립틴트 하나보다 쌈), 구독도 아님",
+      "한국식 8계절 분류와 '드레이핑을 집에서'라는 설명이 서울 브이로그에서 본 것과 같아서 믿음이 감",
+      "무료 퀴즈로 먼저 계절을 보여주고 결과 아래에서 셀카로 더 정확히 해준다는 구조가 거부감이 적음",
+      "화장품 추천이 Ulta 같은 평소 가는 곳 위주라 바로 살 수 있을 것 같음",
+      "결과가 마음에 안 들면 사진 다시 올려 한 번 더 무료로 해볼 수 있다는 점"
+    ],
+    "hesitations": [
+      "후기가 한국어 번역 2개뿐이라 미국 사람 후기가 없음",
+      "내 사진을 Anthropic이라는 AI 회사로 보낸다는 게 살짝 신경 쓰임(삭제된다고는 하지만)",
+      "AI 추정이라 실제 서울 샵 진단과 다를 수 있다고 스스로 적어놨음",
+      "'$' 결제가 PayPal이라 괜찮긴 한데 모르는 회사라는 느낌, 환불은 사진 올리기 전에만 가능",
+      "히어로 이미지가 AI 모델이라고 적혀 있어서 진짜 결과물이 어떤지 미리 볼 수 없음"
+    ],
+    "alternatives": [
+      {"name": "TikTok 무료 퍼스널컬러 필터", "why_used_or_preferred": "이미 두 번 해봤고 결과가 달랐음. 공짜지만 믿기 어려워서 이번엔 확인용으로 유료를 고민하는 것"},
+      {"name": "서울 현지 퍼스널컬러 진단(브이로그에서 본 것)", "why_used_or_preferred": "가장 정확하겠지만 대략 수십만 원대에 한국까지 가야 하므로 지금은 불가능. 대학생 용돈으로는 꿈"},
+      {"name": "무료 퀴즈/유튜브 영상으로 직접 보기", "why_used_or_preferred": "ColorLab 무료 결과를 먼저 보고 유튜브 'light summer' 영상과 맞는지 대조해 볼 듯"},
+      {"name": "친구에게 물어보기/Reddit r/seasonalcolor", "why_used_or_preferred": "친구 의견과 Reddit 사진 판정으로 확인하는 경우가 많음. 무료"}
+    ],
+    "what_would_change_mind": [
+      "미국 사람(특히 비슷한 피부톤)의 후기나 전/후 사진이 보이면 더 확신이 듦",
+      "실제 리포트 샘플 몇 장을 결제 전에 볼 수 있으면 좋겠음",
+      "무료 결과가 TikTok 필터 결과와 완전히 다르게 나오면 오히려 더 궁금해서 살 수도, 못 믿고 안 살 수도 있음",
+      "가격이 $15 이상이면 안 살 것. $6.99라 충동적으로 가능"
+    ],
+    "quote_en": "It's seven dollars, my TikTok filter gave me two different answers, and I just want someone to tell me which one is actually right. Fine, I'll try it.",
+    "quote_ko": "7달러밖에 안 하고, TikTok 필터가 두 번 다 다른 답을 줬으니까 뭐가 진짜인지 누가 알려줬으면 좋겠어. 그냥 해볼래."
+  },
+  "stage2": {
+    "satisfaction_0_10": 7,
+    "liked": [
+      "14페이지 폰 화면용 PDF가 예쁘고 인스타 스토리에 올리기 좋게 한 페이지씩 깔끔함",
+      "팔레트가 헥스 코드까지 있고 'Hold off on' 색(주황, 겨자, 검정, 카멜)이 분명해서 쇼핑할 때 바로 쓸 수 있음",
+      "립/블러셔/아이섀도에 rom&nd, 3CE, CLIO, dasique 같은 K뷰티 브랜드가 많고 가격이 달러로 적혀 있어 바로 비교 가능",
+      "파운데이션은 Ulta 링크라 미국에서 바로 사기 쉬움. 쿠션 TIRTIR는 내가 아는 브랜드",
+      "'수수료를 받지 않는다'는 문구라 링크가 광고 같지 않아서 믿음이 감",
+      "'How sure we are: Medium'이라고 솔직하게 말해줘서 오히려 신뢰감이 생김",
+      "계절별 코디 4개가 구체적이라 재미있음"
+    ],
+    "disappointed": [
+      "샘플이 Ava라는 이름에 흰 피부라 내 얼굴과 비슷하긴 한데, 내용이 전반적으로 일반적인 'light summer' 설명과 크게 다르지 않아 새로운 정보가 많지 않음",
+      "'Medium' 확신도에 대비도 '중간'이라 '그래서 나는 확실히 Light Summer인가?'가 조금 애매하게 느껴짐",
+      "제품이 Olive Young Global 링크라 미국 배송비·소요 시간이 얼마인지 모름. Ulta/Sephora에서 살 수 있는 건 파운데이션뿐",
+      "Jet Black을 피하라는데 나는 검정 옷이 많아서 약간 충격(그래도 얼굴 가까이만 피하라는 설명은 이해함)",
+      "한국식 진단이라는 점에 비해 '톤다운', '여쿨라' 같은 한국 특유의 설명이 거의 없음",
+      "내가 가진 rom&nd 틴트가 리스트에 맞는지 바로 비교해 줄 수 있는 기능은 없음"
+    ],
+    "celebs_recognized": ["Liz (IVE)", "Dahyun (TWICE)", "Cate Blanchett", "Kirsten Dunst"],
+    "celebs_unknown": [],
+    "celeb_reaction": "IVE의 Liz와 TWICE의 Dahyun이 있어서 반가웠고 친구들한테 보여주기 딱 좋음. Cate Blanchett와 Kirsten Dunst도 이름은 아는 배우라 이해는 되는데, 내 취향은 aespa나 NewJeans 멤버라서 그쪽이 나왔으면 훨씬 더 신났을 것. 근거가 'Koreaboo 같은 기사에서 그렇게 분류함' 정도라 진지하게 믿기보다는 재미로 보는 수준.",
+    "recommend": "yes",
+    "nps_0_10": 7,
+    "share_how": "PDF 첫 페이지(시즌 이름)와 팔레트 페이지를 캡처해서 인스타 스토리와 TikTok에 '내 퍼스널컬러 나옴' 식으로 올리고, 룸메이트와 단톡방 친구들에게 링크를 보냄. 무료 퀴즈는 친구에게 바로 해보라고 보내기 쉬움.",
+    "buy_via_link": "maybe",
+    "buy_via_link_detail": "rom&nd 틴트는 Ulta나 Sephora에서 먼저 같은 색이 있는지 검색해서 있으면 거기서 살 것. Olive Young Global은 배송비와 시간이 걸리고 용돈이 월 $150이라 한 번에 $30~$40씩 사긴 부담됨. 다만 4가지 이상 한꺼번에 사면 무료배송이 될 수도 있어서 그때 모아서 살 가능성은 있음(정확한 조건은 모름). 파운데이션은 Ulta라 쉽게 살 수 있음.",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "TikTok이나 유튜브에서 'light summer makeup' 영상과 Reddit r/seasonalcolor, 친구 의견으로 한 번 더 확인할 것. 제품은 가격 비교로 Amazon, Sephora, Ulta도 확인. 결과를 완전히 믿기보다는 'TikTok 필터 두 개보다는 낫다' 정도의 신뢰.",
+    "would_use_free_rerun": "yes",
+    "quote_en": "It's pretty and the shop list is actually useful, but I'd still double-check the season on Reddit before I tell anyone it's definitely me. Also, where are the aespa girls?",
+    "quote_ko": "예쁘고 쇼핑 리스트도 진짜 쓸만한데, 내가 확실히 이 시즌이라고 말하기 전에 Reddit에서 한 번 더 확인할 것 같아. 그리고 aespa 멤버들은 어디 있어?"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "C03",
+  "persona": {
+    "label": "Laura, 변호사, 시카고, 프레스티지 화장품 구매층",
+    "gender": "female",
+    "age": 45,
+    "location": "Chicago, IL, US",
+    "budget": "연 소득 약 $28만. $6.99는 부담이 전혀 없음. 메이크업은 Nordstrom/Sephora에서 프레스티지 제품을 삼",
+    "kpop_kbeauty": "K-pop에는 관심 없음. K-뷰티는 틱톡 영상에서 접한 정도이고 직접 구매 경험은 거의 없음",
+    "prior_services": "미국 이미지 컨설턴트에게 대면 컬러 상담을 받음(수백 달러). 본인 시즌이 이미 정해져 있음"
+  },
+  "stage1": {
+    "decision": "not_now",
+    "buy_probability_pct": 35,
+    "read_footer": "yes",
+    "read_footer_why": "변호사라 직업적으로 약관·사업자 정보부터 확인하는 습관이 있음. 셀카를 AI 업체(Anthropic)로 보내는 서비스라 개인정보 처리 방침과 환불 조건을 꼭 봄. 한국 개인사업자(1인)가 운영한다는 점, 미국 소비자 보호 관점에서 연락처가 이메일뿐이라는 점도 눈여겨봄. 다만 결제 금액이 $6.99라서 약관을 끝까지 정독하지는 않고 훑어봄",
+    "drop_point": "free_result",
+    "reasons_to_buy": [
+      "가격이 $6.99라 틀려도 잃을 게 없음. 커피 한 잔 값으로 호기심 해소",
+      "8계절 세분화(Light Summer 등)가 내 컨설턴트의 12계절 또는 16계절 체계와 어떻게 다른지 비교해 보고 싶음",
+      "사진을 내 얼굴 옆에 대 주는 '내 사진 위에 베스트/워스트 컬러' 기능이 흥미로움",
+      "무료 퀴즈 결과가 기존 상담 결과와 다르게 나오면 이유가 궁금해서 살 가능성이 있음"
+    ],
+    "hesitations": [
+      "이미 수백 달러 들여 대면 드레이핑을 받았음. 퀴즈 10문항 + 셀카 1장으로 더 나은 답이 나올 거라고 기대하지 않음",
+      "랜딩에 'AI 추정이라 대면 상담과 다를 수 있다'고 스스로 밝히고 있어 오히려 사지 않을 이유가 됨",
+      "후기가 한국 당근마켓 2건뿐이라 미국 소비자에게는 신뢰 근거가 약함. 아이콘/모델 이미지도 AI 생성이라고 표기됨",
+      "얼굴 사진을 AI 업체에 보내는 것이 찜찜함. 30일 내 삭제라는 설명은 있지만 확인할 방법이 없음",
+      "메이크업 추천이 'regular stores'용이라는 점. 나는 Nordstrom/Sephora 프레스티지 라인을 쓰기 때문에 기대치가 다름",
+      "운영자가 한국의 1인 사업자라 문제 생기면 환불·분쟁 대응이 막막함(다만 금액이 작아 감수 가능)"
+    ],
+    "alternatives": [
+      {"name": "기존 미국 이미지 컨설턴트(대면 드레이핑)", "why_used_or_preferred": "이미 받았고 비용도 지불함. 가장 신뢰하는 기준이며, 필요하면 다시 상담받는 쪽을 택함"},
+      {"name": "Sephora / Nordstrom 뷰티 어드바이저", "why_used_or_preferred": "매장에서 직접 발라 보고 셰이드 매칭을 받을 수 있어 화장품 선택에는 이쪽이 더 실용적"},
+      {"name": "무료 틱톡/유튜브 퍼스널 컬러 영상, Pinterest", "why_used_or_preferred": "무료이고 비교해 보기 쉬움. 심심풀이로 보는 용도"}
+    ],
+    "what_would_change_mind": [
+      "무료 결과 시즌이 내 대면 상담 결과와 다르게 나와 '왜 다른지' 궁금해질 때",
+      "후기가 미국 사용자 것이고 실명·사진이 있을 때",
+      "미국 브랜드(Sephora, Nordstrom, Ulta 프레스티지)가 메이크업 추천에 포함된다는 설명",
+      "사진 처리에 관한 더 구체적인 보증(서버 보관 없음 등)과 미국 연락처 또는 PayPal 분쟁 보호에 대한 안내"
+    ],
+    "quote_en": "I already paid a few hundred dollars for a real person to drape fabric on me. Seven bucks is nothing, but I'm not sure what this tells me that she didn't.",
+    "quote_ko": "이미 사람이 직접 천을 대 주는 상담에 수백 달러를 냈어요. 7달러는 큰돈이 아니지만, 그분이 알려준 것 말고 여기서 뭘 더 알려줄지 모르겠어요."
+  },
+  "stage2": {
+    "satisfaction_0_10": 5,
+    "liked": [
+      "14쪽 PDF가 휴대폰에 맞는 구성이라 읽기 쉽고 깔끔함",
+      "8색 팔레트와 3가지 조합 예시(한 색상군, 같은 명도, 포인트)가 실용적임",
+      "피해야 할 색(밝은 주황, 머스터드, 블랙, 카멜)을 이유와 함께 설명함. 신발·가방·바지에는 괜찮다는 단서도 현실적임",
+      "'How sure we are: Medium'이라고 확신도를 솔직하게 적어 둠. 변호사 입장에서 과장하지 않는 점이 신뢰를 줌",
+      "'커미션 없음', '전문 평가가 아님'이라는 고지가 명확함",
+      "계절별 4가지 코디 예시와 '기억할 점' 마지막 장이 정리돼 있음"
+    ],
+    "disappointed": [
+      "메이크업 추천이 롬앤, 에뛰드, 3CE, BBIA 등 올리브영 글로벌 K-뷰티 제품 위주임. 나는 Nordstrom/Sephora에서 사는 사람이라 맞지 않음",
+      "파운데이션이 Maybelline Fit Me($11.99대)와 TIRTIR인데, 프레스티지 구매층에는 어울리지 않고 셰이드 설명도 '깊이는 직접 고르세요'로 끝남",
+      "블랙을 피하라는 조언은 변호사 정장 차림에 현실적이지 않음. 대체 방법(예: 얼굴에서 먼 곳에만 착용)은 한 줄뿐",
+      "내용이 다소 일반적이어서 대면 상담에서 받은 것(구체적인 드레이프 비교, 헤어/주얼리 상세)보다 깊이가 부족함",
+      "머리 색 부분에서 '자연 갈흑색'을 라이트 서머에 연결하는 것이 약간 어색해 보임. 시즌과 실제 외모가 맞는지 의문",
+      "'Ava'의 사진을 '따뜻한 스튜디오 조명 때문에 피치톤'이라고 해석한 부분이 추측처럼 느껴져 결과 신뢰도가 조금 떨어짐",
+      "참고 인물이 한국 아이돌 2명이라 나에게는 의미 없음"
+    ],
+    "celebs_recognized": ["Cate Blanchett", "Kirsten Dunst"],
+    "celebs_unknown": ["Liz (IVE)", "Dahyun (TWICE)"],
+    "celeb_reaction": "케이트 블란쳇과 커스틴 던스트는 바로 알아봄. 둘 다 밝고 쿨한 느낌이라 납득이 가고, 이 부분이 가장 이해하기 쉬웠음. 반면 IVE의 Liz와 TWICE의 다현은 누군지 몰라서 아무 감흥이 없음. 미국 사용자에게는 아쉬운 구성이지만 4명 중 2명을 알아본 것으로 충분히 이해는 됨. '출처 기사는 의견일 뿐'이라는 단서도 좋음",
+    "recommend": "maybe",
+    "nps_0_10": 5,
+    "share_how": "컬러에 관심 있는 친구 1~2명에게 '$7짜리 재미로 해볼 만한 AI 분석'이라고 문자로 알릴 정도. 인스타그램이나 SNS 공개 공유는 안 함. 직장 동료에게는 말하지 않음",
+    "buy_via_link": "maybe",
+    "buy_via_link_detail": "Ulta 링크는 미국에서 바로 살 수 있어 눌러 볼 수 있지만, 올리브영 글로벌은 해외배송이라 번거로움. 립 틴트 한두 개 호기심으로 사 볼 수는 있어도 평소 쓰는 프레스티지 제품을 대체하지는 않음. 구매는 Sephora나 Nordstrom에서 같은 색 계열을 찾는 쪽이 더 자연스러움",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "PDF의 색 설명(Rose Pink, Soft Berry, Taupe-Mauve 등)을 가지고 Sephora/Nordstrom에서 Charlotte Tilbury, NARS, Tom Ford 중 비슷한 셰이드를 직접 찾아봄. 시즌 결과가 기존 컨설턴트 결과와 다르면 컨설턴트에게 이메일로 문의하거나 구글에서 'Light Summer vs Soft Summer'를 검색해 비교함",
+    "would_use_free_rerun": "no",
+    "quote_en": "It's tidy and honest about being an AI estimate, and the Cate Blanchett match made me smile. But the product picks are Olive Young stuff, and I'd just take the colors to Sephora myself.",
+    "quote_ko": "깔끔하고 AI 추정이라는 점도 솔직하게 말해서 좋았고, 케이트 블란쳇이 나온 건 반가웠어요. 하지만 제품 추천은 올리브영 위주라서, 색 정보만 가지고 Sephora에 직접 갈 것 같아요."
+  }
+}

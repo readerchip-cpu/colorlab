@@ -1,0 +1,81 @@
+{
+  "id": "T04",
+  "persona": {
+    "label": "Bianca - 필리핀계 미국인 리테일 직원, 트와이스 팬, K뷰티 구매자",
+    "gender": "female",
+    "age": 22,
+    "location": "미국 캘리포니아 샌디에이고",
+    "budget": "연 약 $32k, 소매점 직원. 뷰티 지출은 월 $30~60 정도, $7 정도의 일회성 결제는 부담 없이 가능",
+    "kpop_kbeauty": "TWICE 팬. Olive Young Global과 Amazon에서 K뷰티를 사고, K뷰티 크리에이터를 팔로우함",
+    "prior_services": "퍼스널컬러 진단에 돈을 낸 적 없음. 틱톡/인스타 영상과 무료 AI 앱 정도만 접함"
+  },
+  "stage1": {
+    "decision": "buy",
+    "buy_probability_pct": 55,
+    "read_footer": "no",
+    "read_footer_why": "틱톡에서 넘어와 폰으로 위아래로 훑는 사람이라 맨 아래 회색 작은 글씨까지는 안 내려감. 결제 직전 PayPal 버튼이 있고 7달러 미만이라 사업자 정보까지 확인할 동기가 약함. 다만 '사진을 Anthropic으로 보낸다'는 문구는 본문 중간 'About your selfie' 박스에서 이미 봤기 때문에 푸터는 필요 없음.",
+    "drop_point": "none",
+    "reasons_to_buy": [
+      "$6.99 한 번, 구독 없음. 커피 한 잔 값이라 실패해도 부담이 작음",
+      "무료 퀴즈 2분에 이메일·결제 요구가 없어서 일단 해볼 이유가 충분함",
+      "Olive Young Global 링크가 붙은 메이크업 추천이 있다고 하니 내가 이미 쓰는 쇼핑 흐름과 맞음",
+      "8계절 방식이 4계절보다 자세해서 한국식 분석 같다는 느낌이 들고, 한국 현지 진단은 미국에서 받을 수 없음",
+      "내 얼굴 사진 위에 베스트/워스트 컬러를 올려 보여준다는 점이 재미있어 보임",
+      "추천 연예인 목록이 있다고 해서 K팝 팬으로서 궁금함"
+    ],
+    "hesitations": [
+      "리뷰가 2개뿐이고 한국 당근마켓 후기라 미국 사용자에게는 별 의미가 없음",
+      "AI가 추정하는 것이라 실제 드레이핑과 다를 수 있다고 사이트가 스스로 인정함",
+      "셀카를 AI 회사로 보낸다는 점이 살짝 찜찜함 (30일 내 삭제, 학습 안 함이라고 하니 크게 걱정하지는 않음)",
+      "히어로 이미지가 'AI 생성 모델'이라 실제 결과물 품질을 판단하기 어려움",
+      "내 피부톤(중간 갈색)에서 정확히 나올지 의문. 모델이 밝은 피부 위주일까 걱정됨",
+      "내 시즌이 샘플처럼 Deep Autumn일지, 퀴즈 결과와 셀카 결과가 다르면 혼란스러울 듯"
+    ],
+    "alternatives": [
+      {"name": "틱톡/유튜브 무료 컬러 분석 영상", "why_used_or_preferred": "크리에이터가 드레이핑해 주는 영상을 보면서 공짜로 비슷한 정보를 얻을 수 있음"},
+      {"name": "무료 AI 퍼스널컬러 앱/사이트", "why_used_or_preferred": "셀카만 올리면 바로 나오고 무료. 다만 정확도는 불확실하고 K뷰티 쇼핑 링크는 없음"},
+      {"name": "미국 내 대면 컬러 분석 (대략 $100~200 정도로 알고 있음)", "why_used_or_preferred": "가격 때문에 지금은 선택하지 않음. 이 사이트의 $6.99가 훨씬 가벼운 시험"}
+    ],
+    "what_would_change_mind": [
+      "미국/영어권 사용자가 쓴 후기나 다양한 피부톤의 실제 결과 예시",
+      "무료 결과 페이지가 퀴즈만으로도 꽤 구체적이면 더 믿음이 감 (색 5개와 짧은 글만이면 부족)",
+      "PDF 샘플 몇 장을 미리 볼 수 있다면 구매 확률이 크게 올라감",
+      "결과가 마음에 안 들 때 환불이 된다는 확실한 보장 (현재는 사진 올리기 전에만 전액 환불)"
+    ],
+    "quote_en": "It's seven bucks, I'd spend that on a boba run. If it's even half as good as the Korean analysis videos I watch, I'm in. I just wish I could see a real sample first.",
+    "quote_ko": "7달러면 보바 한 잔 값이잖아요. 내가 보는 한국 컬러 분석 영상의 절반만 돼도 괜찮을 것 같아요. 다만 진짜 샘플을 먼저 볼 수 있었으면 좋겠어요."
+  },
+  "stage2": {
+    "satisfaction_0_10": 7,
+    "liked": [
+      "14페이지 폰 화면용 PDF라서 스크롤하기 쉽고 예쁘게 정리돼 있음",
+      "팔레트가 hex 코드와 이름이 함께 나와 쇼핑할 때 바로 참고할 수 있음",
+      "립/블러셔/아이섀도에 rom&nd, 3CE, dasique, BBIA 같은 내가 아는 K뷰티 브랜드가 나오고 Olive Young Global 링크가 있어서 바로 장바구니에 담을 수 있음",
+      "'Hold off on' 섹션이 피해야 할 색을 보여줘서 실용적임",
+      "'커미션 안 받는다'는 문구가 있어서 광고성 추천이 아니라는 신뢰감이 생김",
+      "의류 조합 3가지와 계절별 코디 4개가 구체적이라 따라 하기 쉬움",
+      "'How sure we are: Medium' 같은 솔직한 신뢰도 표시가 오히려 믿음이 감"
+    ],
+    "disappointed": [
+      "4페이지에 'Neutral Base: 차갑고 장밋빛 언더톤'이라고 써 있는데 2~3페이지에서는 웜/골든 올리브라고 해서 서로 모순됨. 내 언더톤이 뭔지 헷갈림",
+      "14페이지에는 '은색 주얼리가 쿨한 피부톤을 살려준다'고 하는데 Deep Autumn(웜)과 맞지 않아 신뢰도가 떨어짐",
+      "파운데이션은 Ulta 링크이고 쉐이드가 예시일 뿐이라 결국 내가 직접 골라야 함. 내 피부 깊이에 맞는지 불확실함",
+      "립 제품이 $14~$32로 짧은 목록이라 Amazon이나 Olive Young 세일가와 비교해야 함",
+      "연예인 중 일부(예: Han Ye-seul)는 내가 모름. 근거가 '기사 몇 개'라 약하게 느껴짐",
+      "샘플 PDF에는 얼굴 위에 색을 올린 이미지 페이지가 없어서 광고에서 말한 '내 얼굴에 올린 색 비교'가 어떻게 보이는지 확인 못 함"
+    ],
+    "celebs_recognized": ["Zendaya", "Jennie (BLACKPINK)", "Angela Bassett"],
+    "celebs_unknown": ["Han Ye-seul"],
+    "celeb_reaction": "Zendaya와 Jennie는 바로 알아보고 '오, 나도 이쪽이면 좋겠다' 싶음. Angela Bassett도 영화로 아는 배우. Han Ye-seul은 이름이 낯설어서 검색해야 하지만 한국 배우라고 하니 K뷰티 채널에서 본 얼굴일 수도 있음. 트와이스 멤버가 없는 건 약간 아쉽지만 Jennie가 있어서 K팝 연결감은 충분. 다만 '잡지 몇 곳이 그렇게 분류했다'는 근거는 약해서 재미로만 받아들임.",
+    "recommend": "yes",
+    "nps_0_10": 7,
+    "share_how": "인스타 스토리에 팔레트 페이지 캡처를 올리고, 친구 단톡방과 TWICE 팬 디스코드에 '이거 7달러인데 괜찮았다'고 링크를 공유. 같이 K뷰티 쇼핑하는 사촌에게는 직접 추천. 내 얼굴 사진이 들어간 웹 리포트는 공유하기 좀 부담스러워서 PDF 팔레트 부분만 공유.",
+    "buy_via_link": "maybe",
+    "buy_via_link_detail": "립 틴트나 블러셔는 Olive Young Global 링크로 바로 가서 한두 개 사볼 것 같음. 이미 거기서 사는 사람이라 편함. 다만 배송비와 최소 주문 때문에 한 개만 사기엔 애매해서 몇 개 모아서 살 듯. 파운데이션은 Ulta 링크를 눌러도 내 쉐이드를 직접 확인해야 해서 바로 사지는 않음.",
+    "search_elsewhere": "yes",
+    "search_elsewhere_detail": "같은 제품을 Amazon이나 Sephora, Olive Young 세일 페이지에서 가격 비교해 볼 것 같음. 그리고 추천 색을 가지고 유튜브 리뷰에서 내 피부톤에 올려 본 스와치를 찾아봄. 언더톤이 모순된 부분은 틱톡 무료 영상으로 한 번 더 확인.",
+    "would_use_free_rerun": "yes",
+    "quote_en": "The product picks and palette are legit and I know most of the brands, but it said my undertone was cool and warm on different pages. That kind of made me trust it less. Still worth seven dollars.",
+    "quote_ko": "제품 추천과 팔레트는 괜찮고 아는 브랜드도 많은데, 언더톤이 페이지마다 쿨이라고 했다가 웜이라고 해서 믿음이 조금 떨어졌어요. 그래도 7달러 값은 해요."
+  }
+}

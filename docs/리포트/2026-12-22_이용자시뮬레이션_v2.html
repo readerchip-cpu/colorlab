@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컬러랩 이용자 시뮬레이션 v2 (깨끗한 자료)</title>
+<style>
+  :root { --ink:#2A1F1A; --fog:#6A5D55; --line:#E4D9CC; --edge:#CDBFAF; --cream:#F5EFE7; --sand:#ECE3D8; --accent:#8A4B3A; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font:16px/1.65 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 30px; line-height:1.25; margin: 0 0 8px; letter-spacing:-.01em; }
+  h2 { font-size: 21px; margin: 44px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 24px 0 8px; }
+  p, li { color: var(--ink); }
+  .sub { color: var(--fog); margin: 0 0 22px; }
+  .note { background: var(--sand); border-left: 3px solid var(--accent); padding: 12px 16px; border-radius: 4px; margin: 18px 0; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px,1fr)); gap: 12px; margin: 18px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  .card b { display:block; font-size: 26px; line-height:1.2; }
+  .card span { color: var(--fog); font-size: 13.5px; }
+  table { width:100%; border-collapse: collapse; margin: 12px 0 6px; background:#fff; font-size: 14.5px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--sand); font-weight: 600; }
+  td.n { text-align: right; white-space: nowrap; }
+  .up { color:#2F6B3A; font-weight:600; } .down { color:#9A3B2E; font-weight:600; }
+  blockquote { margin: 10px 0; padding: 8px 14px; border-left: 2px solid var(--edge); color: var(--fog); font-style: italic; }
+  .tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; background:var(--sand); color:var(--fog); margin-left:6px; }
+  .done { background:#E6EFE3; color:#2F6B3A; }
+  .todo { background:#F3E3DC; color:#9A3B2E; }
+  small { color: var(--fog); }
+</style>
+</head>
+<body>
+<main>
+<h1>컬러랩 이용자 시뮬레이션 v2 — 깨끗한 자료로 다시 돌린 결과</h1>
+<p class="sub">2026-12-22 · AI 페르소나 20명(타깃 14 + 비교군 6) · v1(12-17)과 비교</p>
+
+<div class="note"><b>먼저 읽어 주세요.</b> 이 결과는 AI가 연기한 가상 이용자입니다. 실제 고객 반응이 아니며 마케팅 문구·후기로 쓰면 안 됩니다. 이번에 v1과 지시문 한 줄과 자료만 바꿨는데 구매 응답이 0명에서 15명으로 뒤집혔습니다. <b>숫자는 지시문에 크게 흔들린다는 뜻</b>이니, 이 보고서에서 쓸 만한 것은 숫자보다 <b>여러 명이 공통으로 짚은 구체적인 문제</b>입니다.</div>
+
+<h2>1. 한 줄 요약</h2>
+<ul>
+  <li><b>사이트 문구만 보여 주자 타깃(K-pop 관심 미국 여성 14명) 중 11명이 "산다"</b>를 골랐습니다. 구매 확률은 평균 49%로, "산다"를 고르고도 반반이라는 뜻입니다.</li>
+  <li><b>가장 큰 불만은 리포트 문장끼리 부딪히는 것</b>이었습니다(약 10명). "웜 62%"라고 해 놓고 다른 쪽에서 "쿨한 장밋빛 언더톤"이라고 했습니다. 이 가운데 <b>PDF 고정 문구 버그 2개는 바로 고쳤습니다</b>(아래 4장).</li>
+  <li>두 번째는 <b>화장품 대부분이 Olive Young Global 링크라 배송비와 기간을 모른다</b>는 점입니다. 20명 모두 링크로 바로 사지 않고 제품명을 따로 찾아보겠다고 답했습니다.</li>
+  <li>푸터는 20명 중 7명만 읽었습니다. 유명인은 대체로 알아봤고, 모른다는 반응은 한국 배우(한예슬·김혜수)와 K-pop을 모르는 비교군에 몰렸습니다.</li>
+</ul>
+
+<h2>2. 숫자로 본 결과</h2>
+<div class="grid">
+  <div class="card"><b>15 / 20</b><span>"산다" (타깃 11/14, 비교군 4/6)</span></div>
+  <div class="card"><b>49%</b><span>평균 구매 확률</span></div>
+  <div class="card"><b>6.7 / 10</b><span>평균 만족도 (타깃 6.9)</span></div>
+  <div class="card"><b>−35</b><span>NPS (타깃 −21, 비교군 −67)</span></div>
+  <div class="card"><b>7 / 20</b><span>푸터를 읽었다</span></div>
+  <div class="card"><b>13 / 20</b><span>무료 재분석을 쓰겠다</span></div>
+</div>
+
+<h3>v1(12-17)과 비교</h3>
+<table>
+  <tr><th>항목</th><th>v1</th><th>v2</th><th>왜 달라졌나</th></tr>
+  <tr><td>구매</td><td class="n">0 / 20</td><td class="n up">15 / 20</td><td>v1 지시문의 "대부분은 안 산다" 문장을 뺐습니다. 사업 메모(정확도 미측정, 언론 노출 없음)도 자료에서 뺐습니다.</td></tr>
+  <tr><td>만족도</td><td class="n">5.5</td><td class="n up">6.7</td><td>현재 버전 샘플 PDF를 썼습니다. v1은 한국 드라마 배우가 나오는 옛 샘플이었습니다.</td></tr>
+  <tr><td>NPS</td><td class="n">−100</td><td class="n up">−35</td><td>9~10점은 0명 그대로입니다. 6점 이하만 줄었습니다.</td></tr>
+  <tr><td>친구 추천 "예"</td><td class="n">0</td><td class="n up">9</td><td>타깃 쪽에서 8명이 늘었습니다. 대부분 K-pop 유명인 페이지를 단톡방에 올리겠다는 이유였습니다.</td></tr>
+  <tr><td>링크로 바로 구매</td><td class="n">maybe 14 · no 6</td><td class="n">maybe 20</td><td>"예"는 여전히 0명입니다. 배송비와 관세를 모른다는 이유가 가장 많았습니다.</td></tr>
+  <tr><td>제품명 따로 검색</td><td class="n">yes 17</td><td class="n">yes 20</td><td>Sephora·Amazon·Target에서 같은 제품이나 비슷한 색을 찾겠다는 답이었습니다.</td></tr>
+  <tr><td>푸터를 읽음</td><td class="n">(측정 안 함)</td><td class="n">7 / 20</td><td>v1은 푸터 내용을 본문에 섞어 줘서 모두가 "봤습니다". 이번에는 페이지 맨 아래 작은 회색 글씨로 따로 줬습니다.</td></tr>
+</table>
+<p><small>구매 확률은 "산다"를 고른 사람도 45~62%에 머물렀습니다. 실제 결제 전환율로 읽으면 안 되고, "관심은 있는데 확신은 없다"는 신호로 보는 게 맞습니다.</small></p>
+
+<h2>3. 사기 전에 망설인 이유</h2>
+<table>
+  <tr><th>이유</th><th class="n">언급</th><th>대표 반응</th></tr>
+  <tr><td>후기가 한국 당근 2건뿐, 미국 사람 후기가 없음</td><td class="n">20명</td><td>"5.0 / 2 reviews는 표본이 너무 작다." 자기 피부톤(딥·라틴·남아시아) 후기를 찾는 사람이 많았습니다.</td></tr>
+  <tr><td>셀카가 AI 회사로 간다</td><td class="n">거의 전원</td><td>대부분 "30일 내 삭제·학습 안 함" 문구를 보고 넘어갔습니다. 막힌 사람은 개인정보에 민감한 C06과 T11 둘이었습니다.</td></tr>
+  <tr><td>AI가 내 피부톤(딥·갈색·혼혈)을 제대로 읽을까</td><td class="n">6명</td><td>T03 "필터랑 셰이드 앱마다 내 피부를 틀렸다." 히어로 모델이 밝은 피부라 더 그렇게 느꼈습니다.</td></tr>
+  <tr><td>무료 결과로 충분하지 않나</td><td class="n">6명</td><td>시즌과 대표 색 5개가 무료로 나오니 $6.99를 낼 이유가 약하다는 반응이었습니다(T01·T11·T13).</td></tr>
+  <tr><td>결제 수단(부모 PayPal, PayPal 없음)</td><td class="n">2명</td><td>17세 T01은 엄마 PayPal을 쓰고, 19세 T13은 직불카드만 있습니다.</td></tr>
+  <tr><td>남자에게도 맞나</td><td class="n">1명</td><td>C04(남성 BTS 팬): "예시가 전부 립스틱 바르는 여자다."</td></tr>
+</table>
+<p>안 사겠다고 한 5명이 멈춘 곳은 결제 화면 4명, 무료 결과 1명(C03, 이미 대면 진단을 받은 사람)이었습니다.</p>
+
+<h2>4. 리포트를 받고 실망한 점과 조치</h2>
+<table>
+  <tr><th>문제</th><th class="n">언급</th><th>원인</th><th>상태</th></tr>
+  <tr><td>한 리포트 안에서 웜·쿨이 엇갈림. Deep Autumn에 "쿨한 장밋빛 언더톤", "은 주얼리가 쿨한 피부를 살린다"가 나옴</td><td class="n">약 10</td><td><b>PDF 고정 문구 버그.</b> Neutral Base면 무조건 "쿨" 문장으로 갔습니다. 4쪽과 14쪽이 해당됩니다.</td><td><span class="tag done">고침 · 커밋 8a94eaf, 배포 전</span><br>Neutral이면 시즌 쪽(웜/쿨)으로 안내하고, 주얼리도 시즌을 따릅니다.</td></tr>
+  <tr><td>AI 서술의 결: "피부는 피치 뉴트럴로 보이지만 퀴즈는 쿨", "조명 탓일 수도"</td><td class="n">약 6</td><td>AI가 쓴 본문입니다. 사진과 퀴즈가 다를 때 솔직하게 적은 것인데, 이용자는 "확신이 없다"로 읽었습니다.</td><td><span class="tag todo">결정 필요</span> 결론 문장을 먼저 쓰고 근거는 뒤에 쓰도록 프롬프트 조정</td></tr>
+  <tr><td>메이크업 대부분이 Olive Young Global, 미국 배송비·기간을 모름</td><td class="n">17</td><td>제품 DB가 K-뷰티 위주입니다. 미국 매장 링크는 파운데이션뿐입니다.</td><td><span class="tag todo">결정 필요</span> 립·블러시마다 Ulta·Amazon·Target 구매처를 하나씩 추가하거나, 배송 안내 한 줄</td></tr>
+  <tr><td>드럭스토어 가격대 대안이 없음($14~38)</td><td class="n">약 8</td><td>학생·저예산 페르소나(T05·T08·T11·T13, C02 등)가 짚었습니다.</td><td><span class="tag todo">결정 필요</span></td></tr>
+  <tr><td>"피해야 할 색"에 검정. 현실성이 없음</td><td class="n">약 5</td><td>AI 본문입니다. "얼굴에서 먼 곳은 괜찮다" 안내가 한 줄뿐입니다.</td><td><span class="tag todo">작은 수정</span> 검정이 빠질 때 대체 방법을 한 문단으로</td></tr>
+  <tr><td>딥 윈터 4명 중 흑인 여성이 없음(Priyanka·Kim K·김혜수·지수)</td><td class="n">2</td><td>DB에는 Viola Davis가 있는데 이번 회전에서 빠졌습니다.</td><td><span class="tag todo">선택</span> 딥 계열은 피부톤이 다양한 4명이 섞이도록 회전 규칙 조정</td></tr>
+  <tr><td>남성 이용자에게 메이크업 5쪽이 쓸모없음</td><td class="n">1</td><td>비교군 C04 한 명입니다.</td><td>보류(타깃 밖)</td></tr>
+  <tr><td>영국: Ulta 배송 불가, USD</td><td class="n">1</td><td>비교군 C05입니다.</td><td>보류(타깃 밖)</td></tr>
+</table>
+
+<h3>시뮬레이션 중에 추가로 고친 것</h3>
+<ul>
+  <li><b>리포트의 타입 이름을 AI가 바꿔 쓰는 문제.</b> AI가 <code>meta.typeNameKr</code>에 "여름 라이트" 대신 "Summer Light", "가을 딥" 대신 "Gaeul Deep"을 적었습니다. 서버에서 진단 결과값으로 고정하도록 고쳤습니다(커밋 1b8e2f1, 배포 전). 실제 고객 리포트의 제품 목록에는 영향이 없었습니다.</li>
+  <li><b>1차 실행 일부를 버리고 다시 돌렸습니다.</b> 제가 쓴 로컬 PDF 렌더 스크립트가 위 타입 이름을 그대로 써서 샘플 PDF 2종의 화장품 페이지가 비어 있었습니다. 영향받은 17명을 고친 샘플로 다시 돌렸고, 이 보고서의 숫자는 모두 재실행 결과입니다. 운영 사이트의 PDF는 제품이 정상으로 나옵니다(DB 확인).</li>
+</ul>
+
+<h2>5. 이번에 따로 확인한 질문</h2>
+<h3>푸터를 읽는가</h3>
+<p>20명 중 7명이 읽었습니다. 읽은 사람은 결제 직전에 "누가 파는지"를 확인하는 유형이었습니다. 개인정보에 민감한 사람, 대면 진단 경험자, 직장인이 많았습니다. 타깃 14명 중에서는 4명이었습니다. 10대·대학생은 하단 고정 버튼만 보고 지나갔습니다. 다만 읽은 7명 중 "한국 개인사업자라서" 안 산 사람은 C06 한 명뿐이었습니다. 푸터 정보가 구매를 크게 막지는 않았습니다.</p>
+
+<h3>유명인을 알아보는가</h3>
+<p>언급된 유명인 81건 중 66건을 알아봤습니다. 모른다는 반응은 대부분 다음 둘 중 하나였습니다.</p>
+<ul>
+  <li><b>한국 배우</b>: 한예슬, 김혜수. K-드라마 팬도 이름만으로는 확신하지 못했습니다.</li>
+  <li><b>K-pop을 모르는 비교군의 아이돌</b>: C01·C03이 리즈·다현을 몰랐습니다.</li>
+</ul>
+<p>타깃은 아이돌을 반겼습니다. T06 "리즈랑 같은 시즌이라니 단톡방에 바로 올린다." 친구 추천 "예"가 늘어난 주된 이유가 이 페이지였습니다. 남성 아이돌은 C04(남성)와 T01(스트레이 키즈 팬)이 아쉬워했습니다.</p>
+
+<h3>무료 재분석</h3>
+<p>13명이 쓰겠다고 했습니다(타깃은 11/14). 쓰겠다는 이유는 대부분 "조명이 안 좋았을 수 있으니 자연광으로 한 번 더"였습니다. 안 쓰겠다는 7명은 결과에 만족했거나 사진을 또 보내기 싫다는 쪽이었습니다.</p>
+
+<h2>6. 다음 할 일 (추천 순)</h2>
+<ol>
+  <li><b>오늘 고친 2건 배포</b>: 언더톤·주얼리 문구, 타입 이름 고정. 말씀 주시면 배포하고 운영 PDF로 확인합니다.</li>
+  <li><b>립·블러시에 미국 매장 구매처 추가</b>: 같은 제품을 Ulta·Amazon·Target에서 파는지 확인해서 링크를 하나씩 붙입니다. 실제 판매 페이지가 있는 것만 넣습니다.</li>
+  <li><b>AI 본문 결론을 먼저 쓰게 하기</b>: "당신은 쿨 쪽입니다"를 먼저 쓰고, 사진과 퀴즈 차이는 뒤에 한 줄로 쓰게 합니다.</li>
+  <li><b>남성 아이돌 조사</b>: 4명 중 1자리. 출처 2곳 이상인 사람만 넣습니다(지난번 제안 그대로).</li>
+</ol>
+
+<h2>7. 방법</h2>
+<ul>
+  <li><b>자료</b>: 사이트 문구를 그대로 옮긴 7개 구역(랜딩, 푸터, 퀴즈, 무료 결과, 결제, 셀카, 리포트)과, 실제 운영 서버로 만든 샘플 PDF 3종(Light Summer, Deep Winter, Deep Autumn, 각 14쪽)을 줬습니다. 평가나 사업 메모는 넣지 않았습니다.</li>
+  <li><b>지시</b>: 그 사람이 실제로 볼 만한 것만 보게 했습니다. 틱톡·인스타 영상에서 들어온 상황이고, 구매 쪽으로 유도하는 문장은 넣지 않았습니다.</li>
+  <li><b>페르소나</b>: 타깃 14명은 17~27세 K-pop 관심 미국 여성으로, 피부톤·예산·지역을 다양하게 했습니다. 비교군 6명은 K-뷰티만 하는 30대, K-pop에 관심 없는 30대 엄마, 대면 진단 경험이 있는 40대, 남성 팬, 영국 팬, 개인정보에 민감한 흑인 여대생입니다. 각자 피부에 맞는 샘플 PDF를 받았습니다.</li>
+  <li><b>모델</b>: Claude Sonnet. 1명당 독립 실행이고, 우리 대화 내용은 모릅니다.</li>
+  <li><b>원자료</b>: <code>docs/리포트/2026-12-22_이용자시뮬레이션_v2/</code> (20명 JSON, 자료, 지시문)</li>
+</ul>
+</main>
+</body>
+</html>

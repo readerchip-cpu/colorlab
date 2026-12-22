@@ -1,0 +1,83 @@
+{
+ "id": "T07",
+ "persona": {
+  "label": "Riya, 인도계 미국인 주니어 재무 분석가, 중간~짙은 피부톤, 컬러 분석 미경험",
+  "gender": "female",
+  "age": 24,
+  "location": "미국 일리노이주 시카고",
+  "budget": "연봉 약 $75k. 뷰티·패션에 월 $100~150 정도 씀. $6.99는 부담 없는 금액(커피 한 잔 값)",
+  "kpop_kbeauty": "BLACKPINK, NewJeans 팬. Sephora 이용, rom&nd 같은 K-뷰티 틴트와 3CE는 알고 있고 Olive Young은 이름만 들어봄",
+  "prior_services": "컬러 분석 받은 적 없음. TikTok 무료 퀴즈나 Pinterest 계절 팔레트 영상은 본 적 있음. 갈색 피부에는 4계절 시스템이 잘 안 맞는다고 의심하는 편"
+ },
+ "stage1": {
+  "decision": "buy",
+  "buy_probability_pct": 58,
+  "read_footer": "yes",
+  "read_footer_why": "한국의 개인사업자 사이트에 카드(PayPal)를 쓰고 셀카까지 보내야 해서 합법 업체인지 먼저 확인함. 재무 분석가라 사업자 정보나 이메일이 없으면 바로 나가는 타입. 그래서 푸터의 상호, 사업자번호, 주소를 훑고 Privacy 링크도 한 번 눌러봄. 다만 약관 전문을 읽지는 않고 사진 정책 페이지만 확인.",
+  "drop_point": "none",
+  "reasons_to_buy": [
+    "$6.99 일회성, 구독 없음. 틀려도 손해가 작아서 호기심으로 살 만한 가격",
+    "TikTok에서 본 K-컬러 분석을 인도 사진 없이도 집에서 해볼 수 있음",
+    "무료 퀴즈로 시즌부터 먼저 보여주고 풀리포트는 선택이라 압박이 없음",
+    "8개 시즌이라 4계절보다 깊이(Deep)를 따로 구분해 줘서 내 피부톤에는 더 맞을 것 같음",
+    "립·블러시 제품 링크와 미국에서 살 수 있는 제품(Ulta 등)이 들어 있음",
+    "7일 환불(사진 올리기 전)과 PayPal 결제라 신뢰가 감"
+  ],
+  "hesitations": [
+    "갈색 피부에도 이 AI 판정이 맞는지 의심됨. 히어로 모델 사진도 피부가 밝은 쪽이라 나 같은 사람이 대상인지 불분명",
+    "후기가 2개뿐이고 둘 다 한국어 번역, 마켓 앱(Karrot) 후기라 미국에서 확인할 방법이 없음",
+    "내 셀카를 Anthropic(AI 회사)에 보낸다는 점. 30일 내 삭제라고 하지만 신경 쓰임",
+    "한국 개인사업자라서 문제 생기면 대응이 어려울 것 같음. 환불은 리포트 생성 뒤에는 기술 오류만 가능",
+    "퀴즈가 자기 보고식이라 'Deep Winter'가 나와도 근거가 약해 보일 수 있음",
+    "인도계 피부톤에서 금 장신구가 어울리는지 같은, 내가 제일 궁금한 부분에 답이 있을지 모름"
+  ],
+  "alternatives": [
+    {"name": "TikTok/YouTube 무료 드레이핑 영상", "why_used_or_preferred": "무료지만 내 피부에 맞는 기준을 스스로 판단해야 해서 결과가 흔들림"},
+    {"name": "Sephora 매장 파운데이션 매칭", "why_used_or_preferred": "공짜이고 실제 피부에 시험해 볼 수 있지만 계절 팔레트나 옷 색은 안 알려 줌"},
+    {"name": "대면 컬러 분석 (미국 스튜디오)", "why_used_or_preferred": "대략 $100~300 정도로 알고 있음. 정확하겠지만 가격 때문에 첫 시도로는 부담"},
+    {"name": "무료 퀴즈 앱/사이트", "why_used_or_preferred": "무료지만 결과가 얕고 광고가 많음"}
+  ],
+  "what_would_change_mind": [
+    "랜딩에 갈색·짙은 피부 모델이나 실제 사례가 보이면 확률이 올라감",
+    "리포트에 금/은 장신구 추천이 포함되어 있다는 안내",
+    "미국 구매자 후기 한두 개",
+    "셀카를 보낸 뒤 결과가 틀리면 어떻게 되는지 더 분명한 보장 (무료 재실행이 있다는 점은 좋음)"
+  ],
+  "quote_en": "Seven bucks is basically nothing, so I'll try it. But if it tells me I'm a Summer because the AI doesn't get brown skin, I'm done.",
+  "quote_ko": "7달러면 거의 공짜나 마찬가지라서 해볼 거예요. 그런데 AI가 갈색 피부를 몰라서 서머라고 하면 바로 접을 거예요."
+ },
+ "stage2": {
+  "satisfaction_0_10": 7,
+  "liked": [
+    "샘플이 짙은 갈색 피부 얼굴인데 'deep, even brown'이라고 정확히 읽고 Deep Winter로 판정해서 '브라운 스킨은 안 맞을 것 같다'는 걱정이 줄었음",
+    "팔레트가 헥스코드와 이름으로 구체적이고, 피할 색(파스텔 피치, 머스터드, 낙타색)이 이유와 함께 나와서 바로 쇼핑에 쓸 수 있음",
+    "조합 3가지와 사계절 코디가 실용적. 보석색 + 차콜/네이비 중심으로 옷장을 짜라는 조언이 납득됨",
+    "립, 블러시, 아이섀도, 파운데이션이 가격과 링크까지 있어 바로 사러 갈 수 있음. 가격이 '마지막 확인 시점의 정가'이고 커미션이 없다고 밝힌 것도 신뢰가 감",
+    "파운데이션 페이지에 Maybelline Fit Me(Ulta 40개 shade), TIRTIR 47N Ebony처럼 깊은 shade가 있는 제품을 골라줌",
+    "'How sure we are: Medium'처럼 확신도를 숨기지 않아서 솔직하다고 느낌",
+    "14페이지가 폰에서 읽기 쉬운 크기"
+  ],
+  "disappointed": [
+    "장신구(금 vs 은) 추천이 PDF에 없음. 후기에서는 jewelry 이야기가 있었는데 내 문화권에서는 금이 중요해서 아쉬움",
+    "Undertone이 '60% cool'인데 skin 페이지에서는 'Neutral Base'로 나와서 약간 헷갈림. 한 번에 어느 쪽인지 말해 주면 좋겠음",
+    "깊은 피부에 'Medium contrast'라는 해석이 맞는지 의문",
+    "Maybelline Fit Me Dewy는 '5개 shade만 표시'라고 되어 있어서 깊은 피부에는 쓸모없는 추천",
+    "Olive Young Global 링크가 많아서 배송과 관세가 걱정됨. 내가 평소 쓰는 Sephora 링크는 없음",
+    "'An answer to your own question'이 있다고 했는데 샘플에서는 눈에 띄지 않았음",
+    "문장이 조금 템플릿 같다는 인상 ('beautifully', 'confidently' 반복)"
+  ],
+  "celebs_recognized": ["Priyanka Chopra Jonas", "Kim Kardashian", "Jisoo (BLACKPINK)"],
+  "celebs_unknown": ["Kim Hye-soo"],
+  "celeb_reaction": "Priyanka Chopra Jonas가 있어서 확 와닿았음. 인도계로서 '나랑 비슷한 사람이 Deep Winter로 분류되네'라는 점이 신뢰를 올려 줌. 지수는 블랙핑크 팬이라 반가웠고 그 자체로 공유 포인트. 김혜수는 이름만 어렴풋이 알거나 잘 모름. 다만 근거가 기사 몇 개에 불과하고 '의견일 뿐'이라고 적혀 있어서 과학적 증거로는 안 받아들임.",
+  "recommend": "yes",
+  "nps_0_10": 7,
+  "share_how": "Instagram 스토리나 친구 그룹채팅에 '나 Deep Winter 나왔어, Priyanka랑 Jisoo랑 같대' 하면서 팔레트 페이지 캡처를 공유. 링크는 같은 K-팝/뷰티 친구들에게만. 직장 동료에게는 안 보냄.",
+  "buy_via_link": "maybe",
+  "buy_via_link_detail": "립(Ruby Woo처럼 이미 아는 제품)이나 Ulta에서 파는 Maybelline은 링크로 살 수 있음. rom&nd, dasique는 Olive Young Global이라 배송비와 시간이 걱정이어서 먼저 Sephora나 Ulta에 같은 제품이 있는지 찾아보고 판단함.",
+  "search_elsewhere": "yes",
+  "search_elsewhere_detail": "Sephora와 Ulta 앱에서 같은 색 이름으로 검색하고, 배송 빠른 쪽으로 구매. 파운데이션은 깊은 shade 리뷰(Reddit, YouTube)를 먼저 확인하고 결정. 어차피 한 번 직접 발라보고 사는 편.",
+  "would_use_free_rerun": "no",
+  "quote_en": "I came in expecting a Summer or some pastel nonsense, and it actually read my skin as deep brown and gave me jewel tones. Priyanka being in there sold me. I just wish it said gold or silver.",
+  "quote_ko": "파스텔 같은 엉뚱한 결과가 나올 줄 알았는데, 실제로 짙은 갈색 피부로 읽고 보석색을 추천해 줬어요. 프리양카가 있어서 믿음이 갔고요. 금이냐 은이냐만 알려줬으면 완벽했을 것 같아요."
+ }
+}
