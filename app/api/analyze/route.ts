@@ -153,7 +153,7 @@ export async function POST(request: Request) {
             typeName:   TYPE_EN[colorType] ?? colorType,
             typeNameKr: colorType,
             reportUrl:  `${base}/report/${sessionId}`,
-            pdfUrl:     `${base}/api/pdf/${sessionId}`,
+            pdfUrl:     `${base}/report/${sessionId}/pdf`,
           });
           // 3일 뒤 후기 요청 1통 예약 — 실패해도 리포트에는 영향 없음
           const reviewEmailId = await scheduleReviewRequest(email, {
