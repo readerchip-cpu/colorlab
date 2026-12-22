@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         title: `My personal color is ${TYPE_EN[type]}!`,
         description: `Personal color result: ${display}`,
         url: `${process.env.NEXT_PUBLIC_BASE_URL}/result/${params.id}`,
+        images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'ColorLab personal color analysis' }],
       },
     };
   } catch {

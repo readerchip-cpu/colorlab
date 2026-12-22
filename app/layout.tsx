@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     description: 'Find the colors that actually suit you, the Korean 8-season way.',
     images: [
       {
-        url: '/og-image.svg',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'ColorLab personal color analysis',
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ColorLab | Korean-Style Personal Color Analysis',
     description: 'Find the colors that actually suit you, the Korean 8-season way.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,
