@@ -198,7 +198,9 @@ function BaseContrast({ data }: Ctx) {
       <Text style={[S.body, { marginBottom: 30 }]}>
         {base.includes('Yellow')
           ? 'A warm, golden undertone sits under your skin. Colors with a little yellow in them look natural on you.'
-          : 'A cool, rosy undertone sits under your skin. Colors with a little blue in them look natural on you.'}
+          : base.includes('Pink')
+            ? 'A cool, rosy undertone sits under your skin. Colors with a little blue in them look natural on you.'
+            : `Your undertone sits close to neutral, so depth and softness matter more than warm or cool. Your season leans ${warmSeason(data) ? 'warm' : 'cool'}, so start there.`}
       </Text>
 
       <Text style={S.h2}>{cap(contrast.replace(/\s*contrast/i, ''))} contrast</Text>
@@ -439,6 +441,14 @@ function Seasons({ data, fabric }: Ctx) {
   );
 }
 
+// 웜/쿨 판단은 시즌 기준 — Neutral Base 를 쿨 문장으로 보내던 문제(2026-12-22 시뮬레이션에서 발견)
+function warmSeason(data: ReportData): boolean {
+  const t = data.meta.typeNameKr ?? '';
+  if (/^(봄|가을)/.test(t)) return true;
+  if (/^(여름|겨울)/.test(t)) return false;
+  return data.analysis.base.includes('Yellow');
+}
+
 // ── 연예인·마무리 ────────────────────────────────────────
 function Closing({ data, name }: Ctx) {
   const { celebrities, customAdvice, fashion, hair, palette } = data;
@@ -446,7 +456,7 @@ function Closing({ data, name }: Ctx) {
     `Start each outfit with your main colors: ${fashion.main.slice(0, 2).join(', ')}.`,
     `Layer in ${fashion.sub.slice(0, 2).join(', ')} for combinations that feel effortless.`,
     fashion.accent[0] ? `Try ${fashion.accent[0]} on accessories or a bag.` : '',
-    data.analysis.base.includes('Yellow') ? 'Gold and brass jewelry suits your skin tone best.' : 'Silver and white-gold jewelry brings out your cool skin tone.',
+    warmSeason(data) ? 'Gold and brass jewelry suits your coloring best.' : 'Silver and white-gold jewelry suits your coloring best.',
     hair.recommended[0]?.name ? `Top hair color pick: ${hair.recommended[0].name}.` : '',
   ];
   const sig = palette.best.slice(0, 3).map((c) => c.hex);
