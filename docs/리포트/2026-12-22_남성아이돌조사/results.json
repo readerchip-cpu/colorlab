@@ -1,0 +1,40 @@
+[
+  {
+    "id": "kim-taerae-zerobaseone",
+    "name": "Kim Taerae (ZEROBASEONE)",
+    "profession": "Singer",
+    "colorType": "여름 라이트",
+    "sources": [
+      {
+        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=805788",
+        "outlet": "SPOTV News (스포티비뉴스)",
+        "quote": "김태래는 '여름 쿨 라이트' 타입으로 맑고 청량한 색감이 강점으로 분석됐고, 석매튜는 '봄 웜 화이티쉬'로 따뜻하고 밝은 톤이 잘 어울리는 것으로 나타났다."
+      },
+      {
+        "url": "https://www.mksports.co.kr/news/entertain/11998942",
+        "outlet": "MK Sports (MK스포츠)",
+        "quote": "김태래는 ‘여름 쿨 라이트’ 타입으로 맑고 청량한 색감이 강점으로 분석됐고, 석매튜는 ‘봄 웜 화이티쉬’로 따뜻하고 밝은 톤이 잘 어울리는 것으로 나타났다."
+      }
+    ],
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "id": "kim-jiwoong-zerobaseone",
+    "name": "Kim Jiwoong (ZEROBASEONE)",
+    "profession": "Singer",
+    "colorType": "여름 뮤트",
+    "sources": [
+      {
+        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=805788",
+        "outlet": "SPOTV News (스포티비뉴스)",
+        "quote": "특히 전문가는 '여름 쿨 뮤트'인 김지웅을 향해 \"부드러운 왕자님 같은 느낌\"이라고 칭하자, 그는 '볼하트'와 '루피피스' 등 팬들을 위한 포즈를 연습하며 반전매력을 뽐냈다."
+      },
+      {
+        "url": "https://www.mksports.co.kr/news/entertain/11998942",
+        "outlet": "MK Sports (MK스포츠)",
+        "quote": "특히 전문가는 ‘여름 쿨 뮤트’인 김지웅을 향해 “부드러운 왕자님 같은 느낌”이라고 칭하자, 그는 ‘볼하트’와 ‘루피피스’ 등 팬들을 위한 포즈를 연습하며 반전매력을 뽐내 나머지 멤버들의 폭소를 자아냈다."
+      }
+    ],
+    "checkedAt": "2026-12-22"
+  }
+]

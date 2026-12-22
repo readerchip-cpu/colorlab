@@ -438,6 +438,8 @@ Their question: "${freeConcern}"
     : 'Omit the "customAdvice" field.';
 
   const who = name ? `${name}` : 'the reader';
+  // 웜/쿨 방향은 진단 타입으로 정한다 — 본문끼리 웜·쿨이 엇갈린다는 지적(2026-12-22 시뮬레이션)
+  const lean = /^(봄|가을)/.test(colorType) ? 'warm' : 'cool';
 
   const prompt = `⚠️ Output rules (must follow):
 1. Output pure JSON only. First character '{', last character '}'.
@@ -458,6 +460,11 @@ Generate personal color analysis data that follows this JSON structure exactly.
 Hex values must be real '#RRGGBB' codes. Color names in English (e.g. "Peach Beige", "Dusty Rose").
 ${name ? `Address ${name} by name naturally in a few fields, otherwise use "you".` : 'Address the reader as "you".'}
 Use the color terms (hue/value/chroma/clarity, Yellow/Pink/Neutral Base, contrast level) accurately.
+
+Conclusion first, and keep it consistent (readers lose trust when pages disagree):
+- ${typeEn} is a ${lean}-leaning type. Every text field must agree with that: never call the undertone ${lean === 'warm' ? 'cool or rosy' : 'warm or golden'} anywhere, and keep quadrant.warmCool on the ${lean} side (${lean === 'warm' ? 'above 50' : 'below 50'}).
+- "base" must be ${lean === 'warm' ? 'Yellow Base or Neutral Base' : 'Pink Base or Neutral Base'}.
+- Open photoImpression, keyFinding and analysis.summary with the verdict in plain words (e.g. "You sit on the ${lean} side: ..."). If the photo and the quiz disagree, give the verdict first, then at most one short sentence on why the photo looked different (e.g. warm indoor light). Never open with a hedge like "may be" or "could be the lighting".
 
 {
   "meta": {

@@ -1,0 +1,291 @@
+[
+ {
+  "brand": "rom&nd",
+  "product": "The Juicy Lasting Tint",
+  "retailer": "Target",
+  "url": "https://www.target.com/p/rom-nd-the-juicy-lasting-lip-tint-0-12oz-beauty-studio/-/A-1012336474",
+  "price_usd": 15.0,
+  "shades_seen": {
+   "23 Peach Peach Me": "no",
+   "11 Papaya Jam": "no",
+   "04 Fig Fig": "yes",
+   "30 Bare Marron": "no"
+  },
+  "evidence": "Fetched through Target's product API (redsky pdp_client_v1, tcin 1010120002, parent A-1012336474). Title: 'Rom&nd The Juicy Lasting Lip Tint - 0.12oz - Beauty Studio', $15.00, sold by Target, not a marketplace seller. 8 shades: Bare Grape, Nucadamia, Grape Bomb, Peeling Angdoo, Fig Fig, Cherry Bomb, Plum Coke, Dark Coconut. The Ulta page (ulta.com/p/juicy-lasting-tint-pimprod2053474) still appears in search results, but fetching it now returns 'Page Not Found', and ulta.com/brand/rom-nd is 404 too.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "rom&nd",
+  "product": "Zero Velvet Tint",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {
+   "#05 Witty": "unknown",
+   "#03 Persired": "unknown",
+   "#21 Villain Vest": "unknown"
+  },
+  "evidence": "Not on Ulta (brand page 404) or Target (redsky search returns no Zero Velvet). Amazon listings under the rom&nd brand store do exist, e.g. amazon.com/dp/B09244S2QH, B0G76KKGQ3, B09243MB79, B0HMHHFXG1, B08DHF7BNY. Fetching them showed 'Currently unavailable. We don't know when or if this item will be back in stock' and no seller, so none can be bought now. romandbeauty.com returned HTTP 429 and could not be checked.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "rom&nd",
+  "product": "Better Than Cheek",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0BGKT8622",
+  "price_usd": 10.0,
+  "shades_seen": {
+   "C01 Peach Chip": "yes",
+   "N02 Vine Nude": "yes"
+  },
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title '[rom&nd] NEW Better Than Cheek 9 colors ... (C01 PEACH CHIP)', byline 'Visit the rom&nd Store', sold by 'Rom&nd Beauty', ships from Amazon, In Stock, $10.00. The variation list includes C01 PEACH CHIP and '02 VINE NUDE'. Caution: the C03 Fig Chip child (B0BGL3B1RT) is sold by a third party (Pure&Life), so the seller differs by shade. Not on Ulta or Target.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "peripera",
+  "product": "Ink the Velvet",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0DHRR5GTY",
+  "price_usd": 9.9,
+  "shades_seen": {
+   "#039 Sunny Orange": "no"
+  },
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Brand store 'Peripera Store', sold by CLUBCLIO (peripera's parent company), ships from Amazon, $9.90. 30 shades are listed, including 047 Sunny Coral but not 039 Sunny Orange. Target also lists it (target.com/p/peripera-ink-the-velvet-longwear-lip-tint-0-14-fl-oz/-/A-88349443, $14.20), but the API shows a marketplace seller (Stride Leader Corp.) with 13 shades and no Sunny Orange, so the brand-sold Amazon listing was chosen.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "peripera",
+  "product": "Ink Airy Velvet",
+  "retailer": "Target",
+  "url": "https://www.target.com/p/peripera-ink-airy-velvet-high-pigmentation-lip-tint-0-14-fl-oz/-/A-88349442",
+  "price_usd": 14.2,
+  "shades_seen": {},
+  "evidence": "Fetched through Target's redsky API (tcin 88339477, parent A-88349442). Title 'Peripera Ink Airy Velvet High Pigmentation Lip Tint - 0.14 fl oz', $14.20. Caution: is_marketplace=true and the seller is the third-party Stride Leader Corp., not Target. Only 3 shades: Cartoon Coral, Fluffy Peach, In The Peachlight. Not on Ulta. Amazon searches turned up no Airy Velvet listing.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "peripera",
+  "product": "Ink Mood Glowy Tint",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0GFGRKPQ2",
+  "price_usd": 8.88,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'Peripera Mood Glowy Tint | Watery Glow Finish ... (14 ROSY WISH)', 'Peripera Store', sold by CLUBCLIO, ships from Amazon, $8.88, 24 shades (01 Tiny Strawberry to 30 Drip Rose). Caution: the US title drops 'Ink'. The older 'Peripera Ink Mood Glowy Tint' listing (B09ZKFPDNB) is currently unavailable. The two appear to be the same line under a newer name, but this is not confirmed. Target only shows odd marketplace listings, so it was not used.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "ETUDE",
+  "product": "Fixing Tint",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0CNCPVPJJ",
+  "price_usd": 14.99,
+  "shades_seen": {
+   "02 Coral-ish": "no",
+   "05 Rose Whisper": "no"
+  },
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'ETUDE Fixing Tint, #01 Analog Rose, Matte Liquid Lipstick, Long-Lasting, 4g', 'ETUDE Store', sold by 'ETUDE Official', ships from Amazon, In Stock, $14.99. Fixing shades listed: Analog Rose, Vintage Red(#02), Midnight Mauve(#05), Coral Breeze, Mellow Peach, Melange Rose, Rose Lilac, and others. Neither 'Coral-ish' nor 'Rose Whisper' appears; on this page #02 is Vintage Red and #05 is Midnight Mauve, so ColorLab's shade names should be re-checked. Ulta's ETUDE page has no Fixing Tint, and Target lists only ETUDE skincare.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "3CE",
+  "product": "Blur Water Tint",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {
+   "#NIGHT TALK": "unknown",
+   "#PLUM BITE": "unknown"
+  },
+  "evidence": "Not at Ulta (brand page 404) or Target (redsky search found no 3CE). The Amazon listings (e.g. B08XYKFLCB) show 'Brand: 3CE' with no brand store and are sold by the third-party YouthFormula at $21.99 to $26.50, so they were rejected as resellers. No official 3CE US site was found.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "3CE",
+  "product": "Velvet Lip Tint Plush",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "No 'Plush' listing at Ulta, Target or Amazon. Amazon only has the older, different 3CE Velvet Lip Tint (B0795G72YX and others) from third-party sellers.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "3CE",
+  "product": "Mood Recipe Face Blush",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {
+   "Rose Beige": "unknown"
+  },
+  "evidence": "Not at Ulta or Target. The Amazon listing B07P5WGQ8C ('3CE Mood Recipe Face Blush 5.5g #NUDE PEACH', $26.14) is sold by the third-party getessentialshub, so it was rejected. No Rose Beige listing from the brand was found.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "BANILA CO",
+  "product": "Dew Glow Tint",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "Ulta's Banila Co brand page (12 products, fetched) is skincare only. Target redsky found nothing. Amazon searches ('banila co dew glow tint', 'b.by banila dew glow tint') returned no listing.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "BBIA",
+  "product": "Last Velvet Tint",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0F9937JN8",
+  "price_usd": 14.9,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'BBIA Last Velvet Tint, Soft Creamy Matte Lip Stain, V21 REAL NOTE', brand store 'BBI@ BBIA Store', sold by 'BBIA & ABOUT TONE & EGLIPS' (the brand's own combined seller account, not a reseller), ships from Amazon, In Stock, 32 shades V01 to V56. Not at Ulta (404) or Target.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "dasique",
+  "product": "Juicy Dewy Glow Tint",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0GH7F8CYM",
+  "price_usd": 14.9,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'dasique Juicy Dewy Glow Tint #17 Sugar Angel 0.19 oz', 'dasique Store', sold by 'dasique official', ships from Amazon, In Stock, 21 shades. Not at Ulta or Target.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "dasique",
+  "product": "Blending Mood Cheek",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0BZPCH7J7",
+  "price_usd": 15.98,
+  "shades_seen": {
+   "06 Berry Smoothie": "yes",
+   "16 Brown Bear": "no"
+  },
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'Dasique Blending Mood Cheek #06 Berry Smoothie | 4 Blendable Shades', sold by 'dasique official', ships from Amazon, In Stock. Shades 01-10, 15 and 20 are listed; 16 Brown Bear is not.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "fwee",
+  "product": "3D Voluming Tint",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0FPMFTLRX",
+  "price_usd": 13.6,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'fwee 3D Voluming Tint | 03 withDEWout ...', 'fwee Store', sold by 'fwee Official', ships from Amazon, In Stock, 12 shades. Ulta's fwee brand page (fetched) carries only 3D Voluming Gloss 30%/70%, not the Tint, and Target found nothing.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "MilkTouch",
+  "product": "Glow Fit Color Stain Lip Tint",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "No 'Glow Fit' listing found. Target and Amazon carry other MilkTouch lines (Jelly Fit Tinted Glow Tint, Spread Fit Blur Tint, Jelly Fit Lip Tint), which are different products and so not a match.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "Portré",
+  "product": "Tint Glow Jour",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "No US listing found at Ulta, Target or Amazon, and no web search results for it.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "TIRTIR",
+  "product": "Glow Pop Tinted Lip Oil",
+  "retailer": "Ulta",
+  "url": "https://www.ulta.com/p/glow-pop-tinted-lip-oil-pimprod2059138",
+  "price_usd": 18.0,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl. Title 'TIRTIR - Glow Pop Tinted Lip Oil | Ulta Beauty', $18.00 (sale price $17.10 also shown). The description says 8 shades; the default swatch is PEACH MELT. Also listed on ulta.com/brand/tirtir.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "CLIO",
+  "product": "Essential Blush Tap",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "Not found. The Amazon listing 'CLIO Essential Lip & Cheek Tap' (B0DT91YG15, sold by CLUBCLIO) is a separate CLIO product (cream lip & cheek, 6 shades) according to retailer listings, so it is not a match. Not on Ulta (404) or Target.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "AMUSE",
+  "product": "Dew Serum Liquid Blush",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0HG12YLY1",
+  "price_usd": 17.99,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'Amuse SEOUL Dew Serum Liquid Blush (S01 MARMALADE)', 'Amuse Store', sold by 'AMUSE Seoul Official', ships from Amazon, In Stock, 8 shades (P01-P03, S01-S05).",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "ENTROPY",
+  "product": "Slide Up Dough Cheek",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0FXY8JV39",
+  "price_usd": 26.35,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'ENTROPY MAKEUP Slide-Up Dough Cheek Jelly Cream Blush, Any Pink 0.14 oz', 'ENTROPY MAKE UP Store', sold by 'ENTROPY Makeup', ships from Amazon, In Stock, 11 shades.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "hince",
+  "product": "True Dimension Glow Cheek",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B07VD13LWH",
+  "price_usd": 17.59,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'hince True Dimension Glow Cheek 9g ... (BLUSH ON)', 'HINCE Store', sold by 'hince official', ships from Amazon, In Stock. Only the BLUSH ON shade is in the variation list. Ulta's hince page (7 products, fetched) has True Dimension Radiance Balm but not Glow Cheek.",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "Holika Holika",
+  "product": "Jelly Dough Blusher",
+  "retailer": "Amazon",
+  "url": "https://www.amazon.com/dp/B0FXG6JNS1",
+  "price_usd": 13.0,
+  "shades_seen": {},
+  "evidence": "Fetched the page with curl (US-English, USD cookie; delivery location shown as Korea). Title 'HOLIKA HOLIKA Jelly Dough Blusher, Gel-to-Powder Blush, 01 Peach Jelly', 'HOLIKA HOLIKA Store', sold by 'Holika_Holika', ships from Amazon, In Stock, 4 shades (01, 04, 05, 06).",
+  "checkedAt": "2026-12-22",
+  "in_stock": true
+ },
+ {
+  "brand": "TWO SLASH FOUR",
+  "product": "All Over Face Blush",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "No listing at Ulta, Target or Amazon. Only Olive Young US, Amoremall global and K-beauty resellers came up.",
+  "checkedAt": "2026-12-22"
+ },
+ {
+  "brand": "VDL",
+  "product": "Cheek Stain Blusher Balm",
+  "retailer": null,
+  "url": null,
+  "price_usd": null,
+  "shades_seen": {},
+  "evidence": "No listing at Ulta, Target or Amazon. Web results show only VDL Cheek Stain Blusher (powder) and Cheekstain Liquid Blusher at resellers, and no product named 'Blusher Balm', so ColorLab's product name should be checked.",
+  "checkedAt": "2026-12-22"
+ }
+]

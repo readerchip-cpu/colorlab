@@ -340,7 +340,10 @@ function Product({ p, fabric }: { p: CosmeticProduct; fabric: FabricImages }) {
         <SkinBadge p={p} />
         {p.shadeRange ? <Text style={[S.small, { marginTop: 3 }]}>Shade range: {p.shadeRange}. Pick your own depth.</Text> : null}
         {p.purchaseLink ? (
-          <Link src={p.purchaseLink} style={{ fontSize: 10, color: INK, marginTop: 4 }}>Shop at {p.retailer ?? 'store'}</Link>
+          <Link src={p.purchaseLink} style={{ fontSize: 10, color: INK, marginTop: 4 }}>Shop at {p.retailer ?? 'store'}{p.retailer === 'Olive Young Global' ? ' (ships from Korea)' : ''}</Link>
+        ) : null}
+        {p.usLink ? (
+          <Link src={p.usLink.url} style={{ fontSize: 10, color: INK, marginTop: 2 }}>Also in the US: {p.usLink.retailer}</Link>
         ) : null}
       </View>
       <Text style={{ fontFamily: 'InstrumentSerif', fontSize: 18, paddingLeft: 8 }}>${p.price.toFixed(2)}</Text>

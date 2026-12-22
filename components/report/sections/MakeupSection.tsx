@@ -131,7 +131,16 @@ function MakeupCategory({
               )}
               <p className="text-xs text-fog">
                 ${item.price.toFixed(2)}{item.retailer ? ` · ${item.retailer}` : ''}
+                {item.retailer === 'Olive Young Global' ? ' (ships from Korea)' : ''}
               </p>
+              {item.usLink && (
+                <p className="text-xs text-fog">
+                  Also in the US:{' '}
+                  <a href={item.usLink.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
+                    {item.usLink.retailer}
+                  </a>
+                </p>
+              )}
             </div>
             {item.purchaseLink && (
               <a

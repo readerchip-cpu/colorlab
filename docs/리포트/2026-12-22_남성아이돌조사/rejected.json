@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Cha Eun-woo (ASTRO)",
+    "candidateType": "여름 라이트",
+    "reason": "Only one explicit acceptable source: Koreaboo ('Other summer light celebrities include IVE's Jang Wonyoung, OH MY GIRL's Arin, and ASTRO's Cha Eunwoo.' — writer's opinion, not a diagnosis). Colozart (오콜로르, color firm) analysis leans summer and captions its best styling '여름라이트 착장' but its conclusion only says '은우는 전체적으로 겨울보다는 여름 색의 활용도가 훨씬 높다' — no explicit sub-type. Insight (2020) and Cosmopolitan Korea (2020) say only '여름 쿨톤'. Postype hobbyist blog and personalcolorai (True Winter) not acceptable. Nearest miss.",
+    "urls": [
+      "https://www.koreaboo.com/stories/certain-kpop-idols-look-extra-good-in-platinum-blonde-understanding-personal-colors/",
+      "https://colozart.com/72/?bmode=view&idx=14217444",
+      "https://www.insight.co.kr/news/290688"
+    ]
+  },
+  {
+    "name": "Soobin (TXT)",
+    "candidateType": "여름 라이트",
+    "reason": "Diagnosed on TXT official 'NOT TO DO 〈퍼스널 컬러〉 편' (2025-11-10, consultant 이세령). Only Tonemoa states the sub-type; Weverse Magazine confirms the episode but gives no result; other mention is Namuwiki (fan wiki). 1 acceptable source.",
+    "urls": [
+      "https://tonemoa.com/guide/celebrities",
+      "https://magazine.weverse.io/article/view/1661"
+    ]
+  },
+  {
+    "name": "Taehyun (TXT)",
+    "candidateType": "가을 딥 (diagnosed '가을 다크')",
+    "reason": "Same episode; only Tonemoa ('베스트는 가을 다크, 세컨드는 겨울 다크로 정리됐어요.') + Namuwiki. 1 acceptable source.",
+    "urls": [
+      "https://tonemoa.com/guide/celebrities"
+    ]
+  },
+  {
+    "name": "Beomgyu (TXT)",
+    "candidateType": "겨울 (no sub-type)",
+    "reason": "Sources give only 'winter' with no sub-type.",
+    "urls": [
+      "https://tonemoa.com/guide/celebrities"
+    ]
+  },
+  {
+    "name": "Felix (Stray Kids)",
+    "candidateType": "봄 라이트?",
+    "reason": "RACHA LOG ep.9 diagnosis. Sportskeeda (2024-02-04): 'Felix was finally revealed to have a light spring tone.' KpopChart (Indonesia, 2024-05-03): 'Felix cocok dengan warna musim semi yang hangat dan cerah' (warm, bright spring) — sub-type unclear/possibly bright. No second source naming 봄 라이트.",
+    "urls": [
+      "https://www.sportskeeda.com/pop-culture/news-felix-midlife-crisis-fans-react-hilariously-stray-kids-member-s-devastation-blue-ideal-color-goes-viral",
+      "https://kpopchart.net/k-update/91612578536/personal-color-felix-stray-kids-terungkap-hyunjin-sarankan-hal-ini-saat-lihat-hasilnya-apa-itu/"
+    ]
+  },
+  {
+    "name": "Hyunjin, I.N (Stray Kids)",
+    "candidateType": "unknown",
+    "reason": "Took the same RACHA LOG test but no press reports their results (only AI-listicle sites).",
+    "urls": []
+  },
+  {
+    "name": "V (BTS)",
+    "candidateType": "봄 브라이트 vs autumn",
+    "reason": "Insight (2020): '봄 웜톤 중에서도 브라이트 웜톤에 해당된다' — writer opinion; Cosmopolitan Korea (2020) only '웜 톤 봄 타입'; other sites say Warm/Deep Autumn. No diagnosis, no 2nd source for sub-type, sources disagree.",
+    "urls": [
+      "https://www.insight.co.kr/news/290688",
+      "https://www.cosmopolitan.co.kr/article/45357"
+    ]
+  },
+  {
+    "name": "Jin (BTS)",
+    "candidateType": "여름 (no sub-type)",
+    "reason": "Cosmopolitan Korea (2020) only 'Cool Summer' as writer guess; no diagnosis found.",
+    "urls": [
+      "https://www.cosmopolitan.co.kr/article/45357"
+    ]
+  },
+  {
+    "name": "Jimin, Jungkook, RM, Suga, J-Hope (BTS)",
+    "candidateType": "unknown",
+    "reason": "No diagnosis or press source; only AI/fan listicles and TikTok.",
+    "urls": []
+  },
+  {
+    "name": "Baekhyun, Sehun, Kai (EXO)",
+    "candidateType": "season only",
+    "reason": "Insight/Cosmopolitan Korea give only 여름 쿨톤 / 쿨톤 / 가을 웜 without sub-type; writer opinion.",
+    "urls": [
+      "https://www.insight.co.kr/news/290688",
+      "https://www.cosmopolitan.co.kr/article/45357"
+    ]
+  },
+  {
+    "name": "Doyoung, Jaehyun (NCT)",
+    "candidateType": "season only",
+    "reason": "Cosmopolitan Korea: Doyoung self-identified 겨울 쿨 on radio (no sub-type); Jaehyun '가을 타입' writer opinion.",
+    "urls": [
+      "https://www.cosmopolitan.co.kr/article/45357"
+    ]
+  },
+  {
+    "name": "Key (SHINee)",
+    "candidateType": "여름 라이트",
+    "reason": "Own-content test reported only on Namuwiki (fan wiki); Sportskeeda mentions he took a test but gives no result. 0 acceptable sources.",
+    "urls": []
+  },
+  {
+    "name": "ENHYPEN members (Sunoo etc.)",
+    "candidateType": "Sunoo cool/summer, others warm",
+    "reason": "EN-O'CLOCK ep.51 (2023-02-16) diagnosis confirmed by Singlelist/Daum, but results only on Namuwiki (season level). No sub-types in press.",
+    "urls": [
+      "https://www.slist.kr/news/articleView.html?idxno=425804"
+    ]
+  },
+  {
+    "name": "SEVENTEEN, ATEEZ, BIGBANG, RIIZE, BOYNEXTDOOR",
+    "candidateType": "unknown",
+    "reason": "No on-camera diagnosis or press/expert source found.",
+    "urls": []
+  },
+  {
+    "name": "Sung Hanbin (ZEROBASEONE)",
+    "candidateType": "겨울 '화이티쉬'",
+    "reason": "2 press sources but '겨울 쿨 화이티쉬' does not map to any of the 8 types.",
+    "urls": [
+      "https://www.spotvnews.co.kr/news/articleView.html?idxno=805788",
+      "https://www.mksports.co.kr/news/entertain/11998942"
+    ]
+  },
+  {
+    "name": "Park Gunwook (ZEROBASEONE)",
+    "candidateType": "겨울 '스트롱'",
+    "reason": "2 press sources but '겨울 쿨 스트롱' is not in the mapping (could be bright or deep depending on system) — excluded rather than guessed.",
+    "urls": [
+      "https://www.spotvnews.co.kr/news/articleView.html?idxno=805788",
+      "https://www.mksports.co.kr/news/entertain/11998942"
+    ]
+  },
+  {
+    "name": "Seok Matthew (ZEROBASEONE)",
+    "candidateType": "봄 '화이티쉬'",
+    "reason": "2 press sources but '봄 웜 화이티쉬' is not one of the 8 types (closest 봄 라이트, not mapped by rule).",
+    "urls": [
+      "https://www.spotvnews.co.kr/news/articleView.html?idxno=805788",
+      "https://www.mksports.co.kr/news/entertain/11998942"
+    ]
+  },
+  {
+    "name": "New, Younghoon (THE BOYZ)",
+    "candidateType": "겨울 브라이트 / 여름 뮤트",
+    "reason": "Results only in the official YouTube video description ([또보이즈] Ep.06, 2025-10-24) per search snippet; page not readable and no press coverage found.",
+    "urls": [
+      "https://www.youtube.com/watch?v=abXDB1zQG5c"
+    ]
+  },
+  {
+    "name": "Ha Sung-woon",
+    "candidateType": "여름 브라이트",
+    "reason": "Not one of the 8 types; also only Tonemoa.",
+    "urls": [
+      "https://tonemoa.com/guide/celebrities"
+    ]
+  }
+]

@@ -5,6 +5,8 @@ export interface CelebrityEntry {
   name: string;
   profession: string;
   origin?: 'KR' | 'West';
+  /** 남성 아이돌 — 4명 중 마지막 1자리(2026-12-22 사용자 결정) */
+  male?: true;
   /** 이 타입으로 분류한 공개 기사(2곳 이상). 근거 원문은 docs/리포트/2026-12-17_유명인DB조사/ */
   sources?: Array<{ outlet: string; url: string }>;
 }
@@ -32,12 +34,14 @@ const CELEBRITY_DB: Record<PersonalColorType, CelebrityEntry[]> = {
     { id: 'liz-ive', name: 'Liz (IVE)', profession: 'Singer', origin: 'KR', sources: [{ outlet: 'Koreaboo', url: 'https://www.koreaboo.com/stories/certain-kpop-idols-look-extra-good-in-platinum-blonde-understanding-personal-colors/' }, { outlet: 'Delivered Korea blog', url: 'https://blog.delivered.co.kr/k-beauty/korean-beauty-trends/personal-color-introduction-analysis-with-k-pop-idols-examples/' }] },
     { id: 'dahyun-twice', name: 'Dahyun (TWICE)', profession: 'Singer', origin: 'KR', sources: [{ outlet: 'Koreaboo', url: 'https://www.koreaboo.com/stories/certain-kpop-idols-look-extra-good-in-platinum-blonde-understanding-personal-colors/' }, { outlet: 'Delivered Korea blog', url: 'https://blog.delivered.co.kr/k-beauty/korean-beauty-trends/personal-color-introduction-analysis-with-k-pop-idols-examples/' }] },
     { id: 'han-gain', name: 'Han Ga-in', profession: 'Actress', origin: 'KR', sources: [{ outlet: 'OSEN', url: 'https://www.osen.co.kr/article/G1112514995' }, { outlet: 'Tonemoa', url: 'https://tonemoa.com/guide/celebrities' }] },
+    { id: 'kim-taerae-zerobaseone', name: 'Kim Taerae (ZEROBASEONE)', profession: 'Singer', origin: 'KR', male: true, sources: [{ outlet: 'SPOTV News', url: 'https://www.spotvnews.co.kr/news/articleView.html?idxno=805788' }, { outlet: 'MK Sports', url: 'https://www.mksports.co.kr/news/entertain/11998942' }] },
   ],
   '여름 뮤트': [
     { id: 'jennifer-aniston', name: 'Jennifer Aniston', profession: 'Actress', origin: 'West', sources: [{ outlet: 'Mamamia', url: 'https://www.mamamia.com.au/soft-summer-palette' }, { outlet: 'Mystylebox', url: 'https://www.mystylebox.com/pages/soft-summer' }, { outlet: 'Gabrielle Arruda', url: 'https://gabriellearruda.com/soft-summer-the-ultimate-guide/' }, { outlet: 'Marie Claire Australia', url: 'https://www.marieclaire.com.au/fashion/what-colour-suits-me/' }, { outlet: 'Spicemarket Colour', url: 'https://www.spicemarketcolour.com.au/soft-summer-celebrities' }] },
     { id: 'sarah-jessica-parker', name: 'Sarah Jessica Parker', profession: 'Actress', origin: 'West', sources: [{ outlet: 'Mamamia', url: 'https://www.mamamia.com.au/soft-summer-palette' }, { outlet: 'Mystylebox', url: 'https://www.mystylebox.com/pages/soft-summer' }, { outlet: 'Marie Claire Australia', url: 'https://www.marieclaire.com.au/fashion/what-colour-suits-me/' }, { outlet: 'Spicemarket Colour', url: 'https://www.spicemarketcolour.com.au/soft-summer-celebrities' }] },
     { id: 'dakota-johnson', name: 'Dakota Johnson', profession: 'Actress', origin: 'West', sources: [{ outlet: 'Mamamia', url: 'https://www.mamamia.com.au/soft-summer-palette' }, { outlet: 'Stylight Magazine', url: 'https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette' }, { outlet: 'Spicemarket Colour', url: 'https://www.spicemarketcolour.com.au/soft-summer-celebrities' }] },
     { id: 'leona-lewis', name: 'Leona Lewis', profession: 'Singer', origin: 'West', sources: [{ outlet: 'Mystylebox', url: 'https://www.mystylebox.com/pages/soft-summer' }, { outlet: 'Stylight Magazine', url: 'https://www.stylight.com/Magazine/Fashion/Outfits-For-Summer-Color-Palette' }, { outlet: 'Spicemarket Colour', url: 'https://www.spicemarketcolour.com.au/soft-summer-celebrities' }] },
+    { id: 'kim-jiwoong-zerobaseone', name: 'Kim Jiwoong (ZEROBASEONE)', profession: 'Singer', origin: 'KR', male: true, sources: [{ outlet: 'SPOTV News', url: 'https://www.spotvnews.co.kr/news/articleView.html?idxno=805788' }, { outlet: 'MK Sports', url: 'https://www.mksports.co.kr/news/entertain/11998942' }] },
   ],
   '가을 뮤트': [
     { id: 'gisele-bundchen', name: 'Gisele Bündchen', profession: 'Model', origin: 'West', sources: [{ outlet: 'Mystylebox', url: 'https://www.mystylebox.com/pages/soft-autumn-seasonal-color-guide' }, { outlet: 'Gabrielle Arruda', url: 'https://gabriellearruda.com/soft-autumn-the-ultimate-guide/' }, { outlet: 'Stylight Magazine', url: 'https://www.stylight.com/Magazine/Fashion/Outfits-For-Autumn-Colour-Palette/' }, { outlet: 'Spicemarket Colour', url: 'https://www.spicemarketcolour.com.au/soft-autumn-celebrities' }] },
@@ -83,12 +87,16 @@ export function pickCelebrities(colorType: PersonalColorType, seed: string, coun
   const rand = () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296;
   const shuffle = <T,>(a: T[]) => a.map(v => [rand(), v] as const).sort((x, y) => x[0] - y[0]).map(([, v]) => v);
   const pool = getCelebritiesByType(colorType);
-  const kr = shuffle(pool.filter(c => c.origin !== 'West'));
-  const west = shuffle(pool.filter(c => c.origin === 'West'));
+  // 남성 아이돌이 있으면 마지막 1자리를 그에게 준다(서양·한국 여성·서양·남성 아이돌 순)
+  const male = shuffle(pool.filter(c => c.male));
+  const slots = male.length ? count - 1 : count;
+  const kr = shuffle(pool.filter(c => c.origin !== 'West' && !c.male));
+  const west = shuffle(pool.filter(c => c.origin === 'West' && !c.male));
   const out: CelebrityEntry[] = [];
-  while (out.length < count && (kr.length || west.length)) {
+  while (out.length < slots && (kr.length || west.length)) {
     const from = (out.length % 2 === 0 ? west : kr).length ? (out.length % 2 === 0 ? west : kr) : (kr.length ? kr : west);
     out.push(from.shift()!);
   }
+  if (male.length) out.push(male[0]);
   return out;
 }
