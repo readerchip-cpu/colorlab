@@ -1,5 +1,7 @@
 # 컬러랩 — 전체 현황
 
+> **2026-12-29 밤 — 서비스 일시 중지(사용자 「컬러랩 완전히 정리할게」).** Vercel 프로젝트 `colorlab` pause(colorlab.ai.kr 은 503), Supabase 프로젝트 `colorlab`(oajkiyftcrfgmllawfne) pause. 실고객 결제 0건 확인(payments 6행 = 대기 4·샌드박스 1·내부 시연 1), DB 백업 `Documents\_backup\colorlab_supabase_2026-12-29\db_all_tables.json`(git 에 넣지 않는다). 되돌리기: Vercel 프로젝트 설정 Resume, Supabase 대시보드 Restore(90일 안). 영구 삭제·도메인·PayPal 해제·레포 보관은 사용자 결정 대기.
+
 **최종 수정일:** 2026-12-22
 
 > 상세 기록은 부서 파일에 있다. 이 문서는 **한 장 요약**만 유지한다(50줄 이내).
